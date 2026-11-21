@@ -21,6 +21,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 from parallax.public_feed import export_completed_scan
+from parallax.football_scan_health import publish_league_notification
 
 HEALTH_FILENAME = "parallax_unattended_health.json"
 LOCK_FILENAME = "parallax_unattended.lock"
@@ -396,6 +397,18 @@ class UnattendedScheduler:
                         "last_successful_scan": self.last_success[lane],
                         **(self._coverage_diagnostics(decoded_output) if partial else {}),
                     }
+                if lane in {"nfl", "cfb"}:
+                    try:
+                        delivery, http_status = publish_league_notification(
+                            lane.upper(), decoded_output,
+                            completed_at=self.last_success[lane],
+                            state=self.lane_health[lane]["state"],
+                            state_dir=self.state_dir,
+                        )
+                        if delivery not in {"DEDUPLICATED", "DISABLED"}:
+                            print(f"[football-info] lane={lane} status={delivery} http_status={http_status}", flush=True)
+                    except Exception as exc:
+                        print(f"[WARN] {lane} informational notification failed: {type(exc).__name__}", file=sys.stderr, flush=True)
             except Exception as exc:  # Each lane must not prevent later lanes.
                 message = f"{lane}: {type(exc).__name__}: {exc}"
                 errors.append(message)
