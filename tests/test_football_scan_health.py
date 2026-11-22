@@ -1,5 +1,6 @@
 """The fallback notification is factual, complete, and inert."""
 
+import json
 import pytest
 
 from parallax.alerts import AlertConfig, DeliveryResult
@@ -88,6 +89,49 @@ def test_publish_is_persistently_capped_per_league(tmp_path):
                 transport=Transport())
     assert publish_league_notification("CFB", _scan("CFB", ["WATCH"]), **args) == ("SENT", 200)
     assert publish_league_notification("CFB", _scan("CFB", ["WATCH"]), **args) == ("DEDUPLICATED", None)
+    assert len(sent) == 1
+
+
+@pytest.mark.parametrize("sequence", [("CFB", "NFL", "CFB"), ("NFL", "CFB", "NFL")])
+def test_cross_league_notification_state_keeps_both_cooldowns(tmp_path, sequence):
+    sent = []
+
+    class Transport:
+        def post_json(self, url, payload):
+            sent.append(payload["title"])
+            return DeliveryResult("SENT", http_status=200)
+
+    config = AlertConfig(mode="ntfy", ntfy_topic="local-test", ntfy_server="https://example.invalid")
+    outcomes = [
+        publish_league_notification(
+            league, _scan(league, ["WATCH"]), completed_at="2026-11-22T00:00:00Z",
+            state="RUNNING", state_dir=tmp_path, config=config, transport=Transport(),
+        )[0]
+        for league in sequence
+    ]
+    assert outcomes == ["SENT", "SENT", "DEDUPLICATED"]
+    assert len(sent) == 2
+    assert set(json.loads((tmp_path / "football_info_notifications.json").read_text())) == {"NFL", "CFB"}
+
+
+@pytest.mark.parametrize("league", ["NFL", "CFB"])
+def test_same_league_repeat_remains_suppressed(tmp_path, league):
+    sent = []
+
+    class Transport:
+        def post_json(self, url, payload):
+            sent.append(payload)
+            return DeliveryResult("SENT", http_status=200)
+
+    config = AlertConfig(mode="ntfy", ntfy_topic="local-test", ntfy_server="https://example.invalid")
+    outcomes = [
+        publish_league_notification(
+            league, _scan(league, ["WATCH"]), completed_at="2026-11-22T00:00:00Z",
+            state="RUNNING", state_dir=tmp_path, config=config, transport=Transport(),
+        )[0]
+        for _ in range(3)
+    ]
+    assert outcomes == ["SENT", "DEDUPLICATED", "DEDUPLICATED"]
     assert len(sent) == 1
 
 

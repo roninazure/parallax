@@ -204,13 +204,18 @@ def publish_league_notification(
     now = datetime.fromisoformat(completed_at.replace("Z", "+00:00")).astimezone(UTC)
     try:
         prior = json.loads(path.read_text(encoding="utf-8"))
-        last = datetime.fromisoformat(prior.get(league, ""))
-        if now - last < MIN_INTERVAL:
-            return "DEDUPLICATED", None
-    except (OSError, ValueError, TypeError, AttributeError):
+    except (OSError, ValueError):
         prior = {}
     if not isinstance(prior, dict):
         prior = {}
+    last_value = prior.get(league)
+    if isinstance(last_value, str):
+        try:
+            last = datetime.fromisoformat(last_value.replace("Z", "+00:00"))
+            if now - last < MIN_INTERVAL:
+                return "DEDUPLICATED", None
+        except (ValueError, TypeError):
+            pass
     prior[league] = now.isoformat()
     path.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.NamedTemporaryFile("w", dir=path.parent, prefix=".football-info.", delete=False) as handle:

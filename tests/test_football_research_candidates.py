@@ -107,7 +107,9 @@ def test_research_candidate_uses_existing_capped_info_transport(tmp_path):
         transport=FakeTransport(),
     )
     assert publish_league_notification("NFL", _scan("NFL", row), **args) == ("SENT", 200)
-    assert publish_league_notification("NFL", _scan("NFL", row), **args) == ("DEDUPLICATED", None)
+    another_research_row = {**row, "selected_team": "Other current research side"}
+    second_args = {**args, "completed_at": (_utc_timestamp(args["completed_at"]) + timedelta(seconds=1)).isoformat()}
+    assert publish_league_notification("NFL", _scan("NFL", another_research_row), **second_args) == ("DEDUPLICATED", None)
     assert len(delivered) == 1
     assert delivered[0]["title"] == "PARALLAX NFL research scan"
     assert "RESEARCH CANDIDATE" in delivered[0]["message"]
