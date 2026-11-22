@@ -5,8 +5,9 @@ import json
 import re
 import sys
 from collections import Counter
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
@@ -98,27 +99,161 @@ def _is_cfb(row: dict, *parents: dict) -> bool:
     return bool(re.search(r"\b(?:cfb|ncaaf|college football)\b|kx(?:ncaaf|cfb)", text, re.I))
 
 
+def _scope_pmus(client: PolymarketUSPublicClient, games) -> tuple[list[dict], dict]:
+    """Query exact schedule-derived PMUS aec-cfb full-game winner slugs.
+
+    Unlike the highest-volume global market search, this cannot be displaced
+    by 1,000 derivative/futures contracts. Unknown team codes fail closed.
+    Every returned slug is still independently normalized and mapped below.
+    """
+    code_path = Path(__file__).resolve().parents[1] / "parallax/data/cfb_pmus_team_codes.json"
+    source_codes = json.loads(code_path.read_text(encoding="utf-8"))
+    team_codes: dict[str, str] = {}
+    ambiguous: set[str] = set()
+    for name, code in source_codes.items():
+        canonical = _canonical_team(name)
+        if canonical in team_codes and team_codes[canonical] != code:
+            ambiguous.add(canonical)
+        else:
+            team_codes[canonical] = code
+    for name in ambiguous:
+        team_codes.pop(name, None)
+
+    now = utcnow()
+    horizon = now + timedelta(days=8)
+    slugs: list[str] = []
+    unknown_games = 0
+    scheduled = 0
+    for game in games:
+        kickoff = datetime.fromisoformat(game.kickoff.replace("Z", "+00:00")).astimezone(UTC)
+        if not now < kickoff <= horizon or (
+            game.home_classification != "fbs" or game.away_classification != "fbs"
+        ):
+            continue
+        scheduled += 1
+        away = team_codes.get(_canonical_team(game.away_team))
+        home = team_codes.get(_canonical_team(game.home_team))
+        if not away or not home or away == home:
+            unknown_games += 1
+            continue
+        local_date = kickoff.astimezone(ZoneInfo("America/New_York")).date().isoformat()
+        slugs.append(f"aec-cfb-{away}-{home}-{local_date}")
+    slugs = list(dict.fromkeys(slugs))
+    limited = len(slugs) > 100
+    slugs = slugs[:100]
+    if not slugs:
+        return [], {
+            "state": "PARTIAL" if scheduled else "COMPLETE",
+            "reason": "no supported schedule-derived PMUS game-winner slugs",
+            "scheduled_games": scheduled, "unknown_team_games": unknown_games,
+            "candidate_slugs": 0, "request_count": 0,
+        }
+
+    rows = client.markets_page(
+        limit=len(slugs), offset=0, slugs=slugs,
+        retry_transport_errors=False,
+    )
+    unexpected = [r for r in rows if str(r.get("slug") or "") not in slugs]
+    if unexpected:
+        raise ValueError("PMUS exact CFB discovery response escaped requested slug scope")
+    supported = [
+        row for row in rows
+        if row.get("active") and not row.get("closed") and _is_cfb(row, row.get("raw", {}))
+    ]
+    return supported, {
+        "state": "PARTIAL" if limited or unknown_games else "TARGETED",
+        "reason": "exact schedule-derived PMUS CFB winner slugs queried",
+        "scheduled_games": scheduled, "unknown_team_games": unknown_games,
+        "candidate_slugs": len(slugs),
+        "markets_returned": len(rows), "moneyline_candidates": len(supported),
+        "request_count": 1,
+    }
+
+
 def _scope_kalshi(client: KalshiPublicClient) -> tuple[list[dict], dict]:
-    series, coverage = paginate_collection(client.series_page, key="series", max_pages=100)
-    cfb_series = [s for s in series if str(s.get("ticker") or "").upper() in {"KXNCAAFGAME", "KXCFBGAME"}]
+    """Reserve Kalshi's existing per-client request budget for executable books.
+
+    Discovery is intentionally partial: exhausting the entire public-call budget
+    during enumeration would guarantee zero fresh CFB scoring.
+    """
+    # Keep initial launchd acceptance bounded: no more than eight discovery
+    # calls; retain the original per-client ceiling for the whole scan.
+    discovery_budget = min(8, max(2, client.max_requests // 2))
+    series, coverage = paginate_collection(
+        client.series_page, key="series", max_pages=1
+    )
+    cfb_series = [
+        item for item in series
+        if str(item.get("ticker") or "").upper() in {"KXNCAAFGAME", "KXCFBGAME"}
+    ]
     rows: list[dict] = []
     failures: list[str] = []
+    budget_reached = False
     for series_row in cfb_series:
+        if client.request_count >= discovery_budget:
+            budget_reached = True
+            break
         sid = str(series_row.get("ticker") or series_row.get("id") or "")
         try:
-            events, _ = paginate_collection(lambda *, limit, cursor, sid=sid: client.events_page(series_ticker=sid, limit=limit, cursor=cursor), key="events", max_pages=100, max_rows=MAX_ACTIVE_MARKETS_PER_VENUE)
-            for event in events:
-                eid = str(event.get("ticker") or event.get("event_ticker") or event.get("id") or "")
-                markets, _ = paginate_collection(lambda *, limit, cursor, eid=eid: client.event_markets_page(event_ticker=eid, limit=limit, cursor=cursor), key="markets", max_pages=100, max_rows=max(1, MAX_ACTIVE_MARKETS_PER_VENUE - len(rows)))
-                rows.extend({**market, "_discovery_event": event, "_discovery_series": series_row} for market in markets)
-                if len(rows) >= MAX_ACTIVE_MARKETS_PER_VENUE:
-                    break
-        except Exception as exc:  # bounded failure summary only
-            failures.append(type(exc).__name__)
-        if len(rows) >= MAX_ACTIVE_MARKETS_PER_VENUE:
-            break
-    return rows, {"state": "BOUNDED" if len(rows) >= MAX_ACTIVE_MARKETS_PER_VENUE else ("PARTIAL" if failures else "COMPLETE"), "series_pages": coverage.pages, "cfb_series": len(cfb_series), "failed_scopes": Counter(failures)}
+            events = list(client.events_page(series_ticker=sid, limit=100).get("events", []))
+            local_today = utcnow().astimezone(ZoneInfo("America/New_York")).date()
 
+            def game_date(event):
+                ticker = str(event.get("ticker") or event.get("event_ticker") or "").upper()
+                found = re.search(r"-(\d{2}[A-Z]{3}\d{2})", ticker)
+                if found:
+                    try:
+                        return datetime.strptime(found.group(1), "%y%b%d").date()
+                    except ValueError:
+                        pass
+                value = event.get("scheduled_start") or event.get("start_time")
+                if value:
+                    try:
+                        parsed = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+                        if parsed.tzinfo is None:
+                            return None
+                        return parsed.astimezone(ZoneInfo("America/New_York")).date()
+                    except ValueError:
+                        pass
+                return None
+
+            # Prefer upcoming games before consuming the bounded discovery pool.
+            events.sort(key=lambda event: (
+                game_date(event) is None,
+                game_date(event) is not None and game_date(event) < local_today,
+                game_date(event) or local_today,
+            ))
+            for event in events:
+                date = game_date(event)
+                if date is not None and date < local_today:
+                    continue
+                if client.request_count >= discovery_budget:
+                    budget_reached = True
+                    break
+                eid = str(event.get("ticker") or event.get("event_ticker") or event.get("id") or "")
+                markets = client.event_markets_page(event_ticker=eid, limit=100).get("markets", [])
+                rows.extend(
+                    {**market, "_discovery_event": event, "_discovery_series": series_row}
+                    for market in markets
+                )
+                if len(rows) >= MAX_ACTIVE_MARKETS_PER_VENUE:
+                    budget_reached = True
+                    break
+        except Exception as exc:
+            failures.append(type(exc).__name__)
+        if budget_reached:
+            break
+    # Deliberately report partial coverage, even if the first page appeared complete.
+    # Uninspected event pages and scopes must never be counted as complete.
+    return rows, {
+        "state": "PARTIAL" if budget_reached or failures or cfb_series else "COMPLETE",
+        "reason": "bounded discovery reserves public requests for executable books",
+        "series_pages": coverage.pages,
+        "cfb_series": len(cfb_series),
+        "discovery_requests": client.request_count,
+        "reserved_book_requests": max(0, client.max_requests - client.request_count),
+        "failed_scopes": dict(Counter(failures)),
+    }
 
 def _scan(*, alert_dispatcher=None) -> dict:
     seasons = (active_cfb_season(datetime.now(UTC)),)
@@ -134,9 +269,8 @@ def _scan(*, alert_dispatcher=None) -> dict:
             alert_dispatcher = None
     pmus_client = PolymarketUSPublicClient()
     try:
-        raw_pmus, coverage = paginate(pmus_client.markets_page, page_size=100, max_pages=10, max_rows=CFB_MARKET_DISCOVERY_LIMIT)
-        pmus_rows = [r for r in raw_pmus if r.get("active") and not r.get("closed") and _is_cfb(r, r.get("raw", {}))]
-        result["venues"]["PMUS"] = {"coverage": coverage.__dict__, "discovered": len(pmus_rows)}
+        pmus_rows, coverage = _scope_pmus(pmus_client, games)
+        result["venues"]["PMUS"] = {"coverage": coverage, "discovered": len(pmus_rows)}
     finally:
         pmus_client.close()
     kalshi_client = KalshiPublicClient()
@@ -177,8 +311,11 @@ def _scan(*, alert_dispatcher=None) -> dict:
                     finally:
                         client.close()
                     market = normalize_pmus(raw, book, utcnow().isoformat())
-                    market = attach_fees(market, utcnow(), football=True)
+                    market = attach_fees(market, utcnow())
                 else:
+                    if kalshi_client.request_count >= kalshi_client.max_requests:
+                        statuses[venue_name]["ACQUISITION_BUDGET_EXHAUSTED"] += 1
+                        continue
                     book = kalshi_client.book(raw["ticker"])
                     market = attach_fees(normalize_kalshi(raw, book, utcnow().isoformat(), event=event), utcnow(), event=event, series=series)
                 statuses[venue_name]["EXECUTABLE_BOOK"] += 1
@@ -198,7 +335,7 @@ def _scan(*, alert_dispatcher=None) -> dict:
                         ex = play.retail_examples[index]
                         example_rows[f"net_ev_{stake}"] = (play.model_probability * ex.estimated_payout_if_correct - ex.total_cost) if play.model_probability is not None and ex.available and ex.total_cost is not None else None
                     selected_team = _selected_team(mapping, side)
-                    cfb_safety = play.edge_points is not None and play.edge_points > VALIDATION_ECE + 1e-9
+                    cfb_safety = play.edge_points is not None and play.edge_points > VALIDATION_ECE * 100 + 1e-9
                     evidence_certified = bool(
                         play.evidence
                         and play.evidence.source == "CollegeFootballData"
