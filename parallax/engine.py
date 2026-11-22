@@ -136,13 +136,17 @@ def qualify(
         fair - price if fair is not None and valid_quote and price is not None else None
     )
     fee_until = timestamp(market.mechanics.fee_valid_until)
-    # Football PMUS BUY is a model recommendation using the reviewed exchange
-    # ceiling. Account-specific costs remain unknown and are not certified.
-    pmus_exchange_recommendation = bool(
-        market.venue.value == "POLYMARKET"
+    # Football exchange-fee BUYs are model recommendations. Account-specific
+    # costs remain unknown and are not certified.
+    football_exchange_recommendation = bool(
+        market.venue.value in {"POLYMARKET", "KALSHI"}
         and market.mechanics.fee_status == "EXCHANGE_ONLY_ACCOUNT_UNKNOWN"
         and market.original_metadata.get("fee_provenance", {}).get("account_costs")
         == "UNKNOWN: intermediary and account charges are not bounded"
+        and (
+            market.venue.value == "POLYMARKET"
+            or market.original_metadata.get("fee_provenance", {}).get("verified_series") == "KXNFLGAME"
+        )
     )
     fees_known = bool(
         market.mechanics.fee_rate is not None
@@ -152,7 +156,7 @@ def qualify(
         and (
             market.mechanics.fee_status
             in {"REVIEWED", "VERIFIED_SCHEDULE", "VERIFIED_UPPER_BOUND"}
-            or pmus_exchange_recommendation
+            or football_exchange_recommendation
         )
         and fee_until
         and now < fee_until

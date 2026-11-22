@@ -1134,7 +1134,7 @@ def _scored_buy_item(
         "verdict": f"BUY {play.side}",
         "actionability": (
             "MODEL_RECOMMENDATION"
-            if str(play.venue) == "POLYMARKET"
+            if str(play.venue) in {"POLYMARKET", "KALSHI"}
             and market.mechanics.fee_status == "EXCHANGE_ONLY_ACCOUNT_UNKNOWN"
             else "ACTIONABLE"
         ),
@@ -1242,8 +1242,13 @@ def _scored_buy_message(item: dict[str, Any]) -> str:
         f"Liquidity: {_format_liquidity(item.get('liquidity'))}",
     ]
     if item.get("actionability") == "MODEL_RECOMMENDATION":
+        fee_line = (
+            "Model-based recommendation; Kalshi exchange-fee estimate uses the published KXNFLGAME 1× taker multiplier with conservative balance rounding."
+            if item.get("venue") == "KALSHI"
+            else "Model-based recommendation; exchange-fee estimate uses the standard 0.095 ceiling without rebates."
+        )
         lines.extend((
-            "Model-based recommendation; exchange-fee estimate uses the standard 0.095 ceiling without rebates.",
+            fee_line,
             "Intermediary/account charges are unknown. All-in profitability and executable return are not certified.",
         ))
     if item.get("contract_url"):

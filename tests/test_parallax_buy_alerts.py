@@ -163,6 +163,29 @@ def test_pmus_football_buy_keeps_original_format_and_discloses_account_costs(tmp
     assert alert_dispatcher.status()["sent"] == 1
 
 
+def test_kalshi_nfl_buy_uses_fake_ntfy_and_discloses_exchange_only_estimate(tmp_path):
+    transport = FakeTransport()
+    alert_dispatcher = dispatcher(tmp_path, transport)
+    kalshi_market = replace(
+        market(), mechanics=Mechanics(fee_status="EXCHANGE_ONLY_ACCOUNT_UNKNOWN")
+    )
+    kwargs = dict(
+        sport="NFL", matchup="Baltimore at Kansas City",
+        detected_at="2026-09-23T15:01:02+00:00",
+    )
+    first = dispatch_scored_buy(alert_dispatcher, play(), kalshi_market, **kwargs)
+    second = dispatch_scored_buy(alert_dispatcher, play(), kalshi_market, **kwargs)
+    assert first["status"] == "SENT"
+    assert second["deduplicated"] is True
+    assert len(transport.calls) == 1
+    url, payload = transport.calls[0]
+    assert url == "https://ntfy.example.test/"
+    assert payload["title"] == "PARALLAX BUY"
+    assert "KXNFLGAME 1× taker multiplier" in payload["message"]
+    assert "All-in profitability and executable return are not certified" in payload["message"]
+    assert "Selected side: Kansas City" in payload["message"]
+
+
 def test_identical_buy_and_price_change_dedupe_same_active_position(tmp_path):
     transport = FakeTransport()
     alert_dispatcher = dispatcher(tmp_path, transport)

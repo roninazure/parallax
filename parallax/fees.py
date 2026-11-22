@@ -16,6 +16,8 @@ REVIEWED_AT = "2026-10-16T04:39:00+00:00"
 REVIEW_EXPIRES = "2026-11-15T04:39:00+00:00"
 PMUS_FOOTBALL_REVIEWED_AT = "2026-11-22T14:12:00+00:00"
 PMUS_FOOTBALL_REVIEW_EXPIRES = "2026-11-29T14:12:00+00:00"
+KALSHI_NFL_REVIEWED_AT = "2026-11-22T16:25:00+00:00"
+KALSHI_NFL_REVIEW_EXPIRES = "2026-11-29T16:25:00+00:00"
 PMUS_STANDARD_EFFECTIVE = "2026-11-14T05:00:00+00:00"
 REVIEW_WARNING_LEAD = timedelta(days=14)
 _expiry_warning_emitted = False
@@ -25,13 +27,14 @@ logger = logging.getLogger(__name__)
 def attach_fees(market: NormalizedMarket, now: datetime, *, event=None, series=None, football=False):
     global _expiry_warning_emitted
     pmus_football = football and market.venue == Venue.POLYMARKET
-    review_at = PMUS_FOOTBALL_REVIEWED_AT if pmus_football else REVIEWED_AT
-    review_expires = PMUS_FOOTBALL_REVIEW_EXPIRES if pmus_football else REVIEW_EXPIRES
+    kalshi_nfl = football and market.venue == Venue.KALSHI and market.venue_market_id.startswith("KXNFLGAME-")
+    review_at = PMUS_FOOTBALL_REVIEWED_AT if pmus_football else KALSHI_NFL_REVIEWED_AT if kalshi_nfl else REVIEWED_AT
+    review_expires = PMUS_FOOTBALL_REVIEW_EXPIRES if pmus_football else KALSHI_NFL_REVIEW_EXPIRES if kalshi_nfl else REVIEW_EXPIRES
     expires = timestamp(review_expires)
     if (
         expires is not None
         and not _expiry_warning_emitted
-        and expires - (timedelta(days=2) if pmus_football else REVIEW_WARNING_LEAD) <= now < expires
+        and expires - (timedelta(days=2) if pmus_football or kalshi_nfl else REVIEW_WARNING_LEAD) <= now < expires
     ):
         logger.warning(
             "PARALLAX fee policy review expires at %s; renew documented venue evidence before expiry",
@@ -95,6 +98,46 @@ def attach_fees(market: NormalizedMarket, now: datetime, *, event=None, series=N
                     fee_valid_until=expires.isoformat(),
                 )
                 reason = "Standard straight app-tier ceiling 0.095; no rebates; account costs unknown" if pmus_football else "Standard taker theta 0.0695; half-even cumulative order cap; maker rebate recorded separately"
+        elif kalshi_nfl:
+            raw = market.original_metadata.get("market", {})
+            observed = timestamp(market.data_timestamp)
+            bound = (
+                isinstance(raw, dict)
+                and raw.get("ticker") == market.venue_market_id
+                and raw.get("event_ticker") == market.event
+                and market.event.startswith("KXNFLGAME-")
+                and market.venue_market_id.startswith(f"{market.event}-")
+                and observed is not None
+                and 0 <= (now - observed).total_seconds() < 60
+            )
+            overrides = [
+                key for key, value in raw.items()
+                if key.startswith("fee_") and value is not None
+            ] if isinstance(raw, dict) else []
+            if not bound:
+                reason = "KXNFLGAME market identity mismatched or stale"
+            elif overrides:
+                reason = "Market-specific fee fields require separate verification"
+            else:
+                assert observed is not None
+                mechanics = replace(
+                    mechanics,
+                    fee_rate=0.07,
+                    fee_rounding="KALSHI_BALANCE",
+                    fee_status="EXCHANGE_ONLY_ACCOUNT_UNKNOWN",
+                    fee_valid_until=min(expires, observed + timedelta(seconds=60)).isoformat(),
+                    fee_balance_precision=0.01,
+                )
+                proof.update({
+                    "verified_series": "KXNFLGAME",
+                    "schedule_effective_at": "2026-07-07",
+                    "effective_multiplier": 1,
+                    "rounding_source": KALSHI_ROUNDING,
+                    "account_precision": "Unknown account: conservative $0.01 alignment",
+                    "account_costs": "UNKNOWN: intermediary and account charges are not bounded",
+                    "estimate_kind": "Published exchange taker schedule; conservative balance rounding; no rebates",
+                })
+                reason = "Published KXNFLGAME taker multiplier 1; no market-specific fee fields observed"
         elif (
             event
             and series

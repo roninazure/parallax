@@ -265,8 +265,8 @@ def _publication_venue(value: object) -> str:
 
 
 def _attach_nfl_kalshi_fees(market, now):
-    """Keep fees unknown until exchange-origin event/series metadata is observed."""
-    return attach_fees(market, now)
+    """Apply the published KXNFLGAME exchange schedule to fresh winner books."""
+    return attach_fees(market, now, football=True)
 
 
 def _buy_candidate_publication_eligible(
