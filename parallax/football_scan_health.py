@@ -2,6 +2,7 @@
 
 from collections import Counter
 from datetime import UTC, datetime, timedelta
+from decimal import Decimal, InvalidOperation, ROUND_CEILING
 import json
 import os
 from pathlib import Path
@@ -11,6 +12,89 @@ from parallax.alerts import AlertConfig, WebhookTransport, ntfy_publish_url
 
 MIN_INTERVAL = timedelta(hours=6)
 LABEL = "RESEARCH ONLY — NOT AN ACTIONABLE BUY"
+PMUS_RESEARCH_THETA = Decimal("0.095")
+PMUS_FEE_SOURCE = "https://docs.polymarket.us/fees"
+KALSHI_FEE_SOURCE = "https://kalshi.com/docs/kalshi-fee-schedule.pdf"
+KALSHI_ROUNDING_SOURCE = "https://docs.kalshi.com/getting_started/fee_rounding"
+# A research-only review window; it never changes the expired BUY fee policy.
+RESEARCH_REVIEW_START = datetime(2026, 11, 21, 5, 1, tzinfo=UTC)
+RESEARCH_REVIEW_EXPIRES = datetime(2026, 11, 28, 5, 0, tzinfo=UTC)
+
+
+def _utc_timestamp(value: object) -> datetime | None:
+    try:
+        parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except (AttributeError, TypeError, ValueError):
+        return None
+    return parsed.astimezone(UTC) if parsed.tzinfo else None
+
+
+def _research_candidates(league: str, scan: dict, completed_at: datetime) -> list[str]:
+    """Find fresh PMUS WATCH rows passing an exchange-only fee screen.
+
+    This screen cannot certify all-in costs or produce an actionable BUY.
+    Kalshi rows are excluded until venue-origin market override metadata exists.
+    """
+    if not RESEARCH_REVIEW_START <= completed_at < RESEARCH_REVIEW_EXPIRES:
+        return []
+    rows = scan.get("summary", {}).get("rows", []) if league == "NFL" else scan.get("rows", [])
+    candidates: list[str] = []
+    seen_games: set[str] = set()
+    for row in rows:
+        gates = row.get("failed_gates")
+        if (
+            row.get("venue") != "PMUS"
+            or row.get("verdict") != "WATCH"
+            or row.get("publication_eligible") is not False
+            or row.get("status") != "CURRENT"
+            or row.get("data_freshness") != "FRESH"
+            or row.get("acquisition_status") != "ACQUIRED"
+            or (league == "CFB" and row.get("market_status") != "OPEN")
+            or row.get("mapping_status") not in {"MAPPED", "MAPPED_GAME_WINNER"}
+            or not isinstance(gates, list)
+            or any(not isinstance(gate, str) for gate in gates)
+            or "fees_unknown" not in gates
+            or not set(gates) <= {"fees_unknown", "risk_reward"}
+        ):
+            continue
+        game_id = row.get("game_id")
+        updated = _utc_timestamp(row.get("updated_at"))
+        expires = _utc_timestamp(row.get("expires_at"))
+        starts = _utc_timestamp(row.get("game_start"))
+        if (
+            not isinstance(game_id, str) or not game_id or game_id in seen_games
+            or updated is None or expires is None or starts is None
+            or not updated <= completed_at < expires
+            or completed_at - updated > timedelta(seconds=60)
+            or starts <= completed_at
+        ):
+            continue
+        try:
+            price = Decimal(str(row["executable_price"]))
+            raw_edge = Decimal(str(row["raw_edge"])) / 100
+            liquidity = Decimal(str(row["liquidity"]))
+            if not (price.is_finite() and raw_edge.is_finite() and liquidity.is_finite()):
+                continue
+            if not (0 < price < 1 and liquidity > 0):
+                continue
+            # Round upward to a full cent per contract, above the documented
+            # half-even order fee. Rebates never lower this research screen.
+            fee = (PMUS_RESEARCH_THETA * price * (1 - price) * 100).to_integral_value(rounding=ROUND_CEILING) / 100
+            if raw_edge <= fee:
+                continue
+        except (KeyError, TypeError, InvalidOperation):
+            continue
+        label = row.get("matchup") if league == "CFB" else game_id.replace("_", " ")
+        selected = row.get("selected_team")
+        if not isinstance(label, str) or not label or len(label) > 100:
+            continue
+        if isinstance(selected, str) and selected and len(selected) <= 50:
+            label += f" ({selected})"
+        candidates.append(label)
+        seen_games.add(game_id)
+        if len(candidates) == 2:
+            break
+    return candidates
 
 
 def _summary(league: str, scan: dict, completed_at: str) -> str:
@@ -58,6 +142,7 @@ def draft_league_notification(league: str, scan: dict, *, completed_at: str, sta
         raise ValueError("invalid football lane state")
     summary = _summary(league, scan, completed_at)
     now = datetime.fromisoformat(completed_at.replace("Z", "+00:00"))
+    research_candidates = _research_candidates(league, scan, now.astimezone(UTC))
     watch_games: list[str] = []
     if league == "CFB":
         for row in scan["rows"]:
@@ -71,7 +156,13 @@ def draft_league_notification(league: str, scan: dict, *, completed_at: str, sta
                 expires = datetime.fromisoformat(row["expires_at"].replace("Z", "+00:00"))
             except (KeyError, AttributeError, ValueError, TypeError):
                 continue
-            if updated.tzinfo and expires.tzinfo and updated <= now < expires and matchup not in watch_games:
+            starts = _utc_timestamp(row.get("game_start"))
+            if (
+                updated.tzinfo and expires.tzinfo and updated <= now < expires
+                and now - updated <= timedelta(seconds=60)
+                and starts is not None and starts > now.astimezone(UTC)
+                and matchup not in watch_games
+            ):
                 watch_games.append(matchup)
             if len(watch_games) == 2:
                 break
@@ -82,6 +173,19 @@ def draft_league_notification(league: str, scan: dict, *, completed_at: str, sta
             "BUY eligibility fee-blocked: account-specific all-in taker fees remain unverified. "
             "BUY/WATCH/PASS are scanner verdict counts, not trade instructions."
             + ("\nCurrent WATCH matchups (research): " + "; ".join(watch_games) if watch_games else "")
+            + (
+                "\nRESEARCH CANDIDATE — exchange-fee screen only at scan time: "
+                + "; ".join(research_candidates)
+                + ". PMUS straight taker theta 0.095 (Nov 14, 2026 app tier ceiling); "
+                "API theta 0.0695 effective Nov 21, 2026; 70% rebate through Dec 31 excluded. "
+                f"Source: {PMUS_FEE_SOURCE}. Intermediary, broker, FCM and other account costs UNKNOWN; "
+                "no executable or all-in net-profit claim. Recheck live quotes. "
+                "Kalshi NFL/CFB game series list base 0.07 × multiplier 1 (Jul 7, 2026); "
+                "market overrides and account costs are unverified, so Kalshi is excluded. "
+                f"Sources: {KALSHI_FEE_SOURCE}; {KALSHI_ROUNDING_SOURCE}. "
+                "Research fee review expires Nov 28, 2026 at 00:00 ET."
+                if research_candidates else ""
+            )
         ),
         "priority": "NORMAL",
     }

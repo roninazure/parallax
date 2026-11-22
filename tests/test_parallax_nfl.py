@@ -207,8 +207,6 @@ def test_kalshi_nfl_discovery_uses_one_series_request_and_schedule(monkeypatch):
         == {
             "ticker": "KXNFLGAME",
             "sport": "NFL",
-            "fee_type": "quadratic",
-            "fee_multiplier": 1,
         }
         for row in rows
     )
@@ -216,7 +214,7 @@ def test_kalshi_nfl_discovery_uses_one_series_request_and_schedule(monkeypatch):
     assert coverage["request_count"] == 1
 
 
-def test_discovered_kalshi_nfl_fee_policy_is_verified_and_bounded(monkeypatch):
+def test_discovered_kalshi_nfl_synthetic_metadata_never_verifies_fees(monkeypatch):
     reviewed_at = timestamp(REVIEWED_AT)
     expires_at = timestamp(REVIEW_EXPIRES)
     assert reviewed_at is not None and expires_at is not None
@@ -250,21 +248,15 @@ def test_discovered_kalshi_nfl_fee_policy_is_verified_and_bounded(monkeypatch):
         row, {}, now.isoformat(), event=row["_discovery_event"]
     )
 
-    verified = attach_fees(
-        market,
-        now,
-        event=row["_discovery_event"],
-        series=row["_discovery_series"],
-    )
-
-    assert verified.mechanics.fee_rate == 0.07
-    assert verified.mechanics.fee_status == "VERIFIED_UPPER_BOUND"
-    assert timestamp(verified.mechanics.fee_valid_until) == now + timedelta(seconds=60)
-    assert verified.original_metadata["fee_provenance"]["effective_multiplier"] == 1
-    assert verified.original_metadata["fee_provenance"]["verified_series"] == "KXNFLGAME"
+    unverified = nfl_live_scan._attach_nfl_kalshi_fees(market, now)
+    assert unverified.mechanics.fee_rate is None
+    assert unverified.mechanics.fee_status == "UNVERIFIED"
+    assert unverified.mechanics.fee_valid_until is None
 
     event = row["_discovery_event"]
     series = row["_discovery_series"]
+    assert "fee_type" not in series and "fee_multiplier" not in series
+    assert attach_fees(market, now, event=event, series=series).mechanics.fee_rate is None
     assert attach_fees(
         market, now, event={**event, "event_ticker": "WRONG"}, series=series
     ).mechanics.fee_rate is None
@@ -277,9 +269,7 @@ def test_discovered_kalshi_nfl_fee_policy_is_verified_and_bounded(monkeypatch):
         event={**event, "fee_type_override": "unsupported"},
         series=series,
     ).mechanics.fee_rate is None
-    assert attach_fees(
-        market, now + timedelta(seconds=60), event=event, series=series
-    ).mechanics.fee_rate is None
+    assert nfl_live_scan._attach_nfl_kalshi_fees(market, now + timedelta(seconds=60)).mechanics.fee_rate is None
     assert attach_fees(
         replace(market, data_timestamp=expires_at.isoformat()),
         expires_at,

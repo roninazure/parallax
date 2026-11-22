@@ -264,6 +264,11 @@ def _publication_venue(value: object) -> str:
     return "PMUS" if venue == "POLYMARKET" else venue
 
 
+def _attach_nfl_kalshi_fees(market, now):
+    """Keep fees unknown until exchange-origin event/series metadata is observed."""
+    return attach_fees(market, now)
+
+
 def _buy_candidate_publication_eligible(
     candidate,
     *,
@@ -502,8 +507,6 @@ def _scope_kalshi(client: KalshiPublicClient, scheduled: list[dict]) -> tuple[li
     series_row = {
         "ticker": KALSHI_NFL_SERIES_TICKER,
         "sport": "NFL",
-        "fee_type": "quadratic",
-        "fee_multiplier": 1,
     }
     request_count = 0
 
@@ -918,7 +921,12 @@ def _scan(
                             kalshi_book_requests += 1
                             book = kalshi.book(raw["ticker"])
                             book_observed_at = utcnow()
-                            market = attach_fees(normalize_kalshi(raw, book, book_observed_at.isoformat(), event=event), utcnow(), event=event, series=raw.get("_discovery_series"))
+                            # Schedule-derived event/series rows are identity
+                            # enrichment, not authoritative fee metadata.
+                            market = _attach_nfl_kalshi_fees(
+                                normalize_kalshi(raw, book, book_observed_at.isoformat(), event=event),
+                                utcnow(),
+                            )
                             evidence = NFLEvidenceProvider(lambda: games).assess(market)
                         if evidence is None:
                             statuses["EVIDENCE_MISSING"] += 1

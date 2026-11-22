@@ -1,0 +1,69 @@
+{
+  "cfb_pmus_watch": {
+    "acquisition_status": "ACQUIRED",
+    "data_freshness": "FRESH",
+    "executable_price": 0.1,
+    "expires_at": "2026-11-21T23:14:40.366266+00:00",
+    "failed_gates": [
+      "fees_unknown",
+      "risk_reward"
+    ],
+    "fee_status": "UNVERIFIED",
+    "game_id": "401858307",
+    "game_start": "2026-11-22T00:30:00+00:00",
+    "liquidity": 353071.95,
+    "mapping_status": "MAPPED",
+    "market_status": "OPEN",
+    "matchup": "SMU at Notre Dame",
+    "publication_eligible": false,
+    "raw_edge": 55.59498897,
+    "selected_team": "Notre Dame",
+    "status": "CURRENT",
+    "updated_at": "2026-11-21T23:13:40.369592+00:00",
+    "venue": "PMUS",
+    "verdict": "WATCH"
+  },
+  "nfl_kalshi_watch": {
+    "acquisition_status": "ACQUIRED",
+    "data_freshness": "FRESH",
+    "executable_price": 0.28,
+    "expires_at": "2026-11-21T23:59:25.338215+00:00",
+    "failed_gates": [
+      "fees_unknown",
+      "risk_reward"
+    ],
+    "game_id": "2026_11_CIN_WAS",
+    "game_start": "2026-11-24T01:15:00+00:00",
+    "liquidity": 69460.14,
+    "mapping_status": "MAPPED_GAME_WINNER",
+    "publication_eligible": false,
+    "raw_edge": 14.53214268,
+    "selected_team": "Washington Commanders",
+    "status": "CURRENT",
+    "updated_at": "2026-11-21T23:58:25.350554+00:00",
+    "venue": "KALSHI",
+    "verdict": "WATCH"
+  },
+  "nfl_pmus_watch": {
+    "acquisition_status": "ACQUIRED",
+    "data_freshness": "FRESH",
+    "executable_price": 0.4275,
+    "expires_at": "2026-11-21T23:59:24.885717+00:00",
+    "failed_gates": [
+      "fees_unknown",
+      "risk_reward"
+    ],
+    "game_id": "2026_11_BAL_CAR",
+    "game_start": "2026-11-22T18:00:00+00:00",
+    "liquidity": 775605.23,
+    "mapping_status": "MAPPED_GAME_WINNER",
+    "publication_eligible": false,
+    "raw_edge": 18.73094036,
+    "selected_team": "Baltimore Ravens",
+    "status": "CURRENT",
+    "updated_at": "2026-11-21T23:58:25.005689+00:00",
+    "venue": "PMUS",
+    "verdict": "WATCH"
+  },
+  "provenance": "Saved production scanner stdout, 2026-11-21 UTC; selected fields only; no provider request"
+}

@@ -94,9 +94,11 @@ def test_publish_is_persistently_capped_per_league(tmp_path):
 def test_watch_matchup_requires_current_unexpired_data():
     scan = _scan("CFB", ["WATCH", "WATCH"])
     scan["rows"][0].update(matchup="Georgia at Alabama", status="CURRENT", data_freshness="FRESH",
-                            updated_at="2026-11-21T01:30:00Z", expires_at="2026-11-21T02:00:00Z")
+                            updated_at="2026-11-21T01:39:30Z", expires_at="2026-11-21T02:00:00Z",
+                            game_start="2026-11-22T02:00:00Z")
     scan["rows"][1].update(matchup="Expired at Stale", status="CURRENT", data_freshness="FRESH",
-                            updated_at="2026-11-20T01:30:00Z", expires_at="2026-11-20T02:00:00Z")
+                            updated_at="2026-11-20T01:30:00Z", expires_at="2026-11-20T02:00:00Z",
+                            game_start="2026-11-22T02:00:00Z")
     notice = draft_league_notification("CFB", scan, completed_at="2026-11-21T01:39:47Z", state="RUNNING")
     assert "Georgia at Alabama" in notice["message"]
     assert "Expired at Stale" not in notice["message"]
