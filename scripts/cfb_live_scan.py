@@ -177,7 +177,7 @@ def _scan(*, alert_dispatcher=None) -> dict:
                     finally:
                         client.close()
                     market = normalize_pmus(raw, book, utcnow().isoformat())
-                    market = attach_fees(market, utcnow())
+                    market = attach_fees(market, utcnow(), football=True)
                 else:
                     book = kalshi_client.book(raw["ticker"])
                     market = attach_fees(normalize_kalshi(raw, book, utcnow().isoformat(), event=event), utcnow(), event=event, series=series)

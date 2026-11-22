@@ -914,6 +914,7 @@ def _scan(
                                     raw, book, observed_at
                                 ),
                                 utcnow(),
+                                football=True,
                             )
                         else:
                             # Kalshi discovery rows are normalized with their public book

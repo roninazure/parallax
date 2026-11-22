@@ -1132,7 +1132,12 @@ def _scored_buy_item(
         "headline": "PARALLAX BUY",
         "market": play.market_title,
         "verdict": f"BUY {play.side}",
-        "actionability": "ACTIONABLE",
+        "actionability": (
+            "MODEL_RECOMMENDATION"
+            if str(play.venue) == "POLYMARKET"
+            and market.mechanics.fee_status == "EXCHANGE_ONLY_ACCOUNT_UNKNOWN"
+            else "ACTIONABLE"
+        ),
         "trade_confidence": str(play.confidence_band),
         "detected_at": detected_at,
         "alert_kind": "SCORED_BUY",
@@ -1236,6 +1241,11 @@ def _scored_buy_message(item: dict[str, Any]) -> str:
         f"Edge: {_format_edge(item.get('edge_points'))}",
         f"Liquidity: {_format_liquidity(item.get('liquidity'))}",
     ]
+    if item.get("actionability") == "MODEL_RECOMMENDATION":
+        lines.extend((
+            "Model-based recommendation; exchange-fee estimate uses the standard 0.095 ceiling without rebates.",
+            "Intermediary/account charges are unknown. All-in profitability and executable return are not certified.",
+        ))
     if item.get("contract_url"):
         lines.append(f"Contract: {item['contract_url']}")
     lines.append(f"Timestamp: {item['detected_at']}")

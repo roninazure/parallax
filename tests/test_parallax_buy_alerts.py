@@ -135,6 +135,34 @@ def test_fresh_buy_dispatches_exactly_one_complete_ntfy_alert(tmp_path):
     assert alert_dispatcher.status()["sent"] == 1
 
 
+@pytest.mark.parametrize("sport", ["NFL", "CFB"])
+def test_pmus_football_buy_keeps_original_format_and_discloses_account_costs(tmp_path, sport):
+    transport = FakeTransport()
+    alert_dispatcher = dispatcher(tmp_path, transport)
+    scored = play()
+    scored.venue = Venue.POLYMARKET
+    pmus_market = replace(
+        market(),
+        venue=Venue.POLYMARKET,
+        mechanics=Mechanics(fee_status="EXCHANGE_ONLY_ACCOUNT_UNKNOWN"),
+    )
+    result = dispatch_scored_buy(
+        alert_dispatcher, scored, pmus_market,
+        sport=sport, matchup="Baltimore at Kansas City",
+        detected_at="2026-09-23T15:01:02+00:00",
+    )
+    assert result["status"] == "SENT"
+    assert transport.calls[0][1]["title"] == "PARALLAX BUY"
+    message = transport.calls[0][1]["message"]
+    assert f"Sport: {sport}" in message
+    assert "Model probability: 61.0%" in message
+    assert "Edge: 17.0 pp" in message
+    assert "standard 0.095 ceiling" in message
+    assert "Intermediary/account charges are unknown" in message
+    assert "All-in profitability and executable return are not certified" in message
+    assert alert_dispatcher.status()["sent"] == 1
+
+
 def test_identical_buy_and_price_change_dedupe_same_active_position(tmp_path):
     transport = FakeTransport()
     alert_dispatcher = dispatcher(tmp_path, transport)

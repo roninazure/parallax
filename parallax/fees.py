@@ -14,33 +14,39 @@ KALSHI_ROUNDING = "https://docs.kalshi.com/getting_started/fee_rounding"
 # Fixed review window: refreshing books must not renew a static policy review.
 REVIEWED_AT = "2026-10-16T04:39:00+00:00"
 REVIEW_EXPIRES = "2026-11-15T04:39:00+00:00"
+PMUS_FOOTBALL_REVIEWED_AT = "2026-11-22T14:12:00+00:00"
+PMUS_FOOTBALL_REVIEW_EXPIRES = "2026-11-29T14:12:00+00:00"
+PMUS_STANDARD_EFFECTIVE = "2026-11-14T05:00:00+00:00"
 REVIEW_WARNING_LEAD = timedelta(days=14)
 _expiry_warning_emitted = False
 logger = logging.getLogger(__name__)
 
 
-def attach_fees(market: NormalizedMarket, now: datetime, *, event=None, series=None):
+def attach_fees(market: NormalizedMarket, now: datetime, *, event=None, series=None, football=False):
     global _expiry_warning_emitted
-    expires = timestamp(REVIEW_EXPIRES)
+    pmus_football = football and market.venue == Venue.POLYMARKET
+    review_at = PMUS_FOOTBALL_REVIEWED_AT if pmus_football else REVIEWED_AT
+    review_expires = PMUS_FOOTBALL_REVIEW_EXPIRES if pmus_football else REVIEW_EXPIRES
+    expires = timestamp(review_expires)
     if (
         expires is not None
         and not _expiry_warning_emitted
-        and expires - REVIEW_WARNING_LEAD <= now < expires
+        and expires - (timedelta(days=2) if pmus_football else REVIEW_WARNING_LEAD) <= now < expires
     ):
         logger.warning(
             "PARALLAX fee policy review expires at %s; renew documented venue evidence before expiry",
-            REVIEW_EXPIRES,
+            review_expires,
         )
         _expiry_warning_emitted = True
     source = PMUS_SCHEDULE if market.venue == Venue.POLYMARKET else KALSHI_SCHEDULE
     proof = {
         "schedule": source,
-        "reviewed_at": REVIEWED_AT,
-        "review_expires": REVIEW_EXPIRES,
+        "reviewed_at": review_at,
+        "review_expires": review_expires,
         "event": event,
         "series": series,
         "scope": "taker entry, hold to binary settlement; no rebates or funding charges",
-        "verification_timestamp": REVIEWED_AT,
+        "verification_timestamp": review_at,
     }
     mechanics = replace(
         market.mechanics,
@@ -51,14 +57,18 @@ def attach_fees(market: NormalizedMarket, now: datetime, *, event=None, series=N
         fee_valid_until=None,
         fee_buffer_per_contract=0,
     )
-    reviewed, expires = timestamp(REVIEWED_AT), timestamp(REVIEW_EXPIRES)
+    reviewed, expires = timestamp(review_at), timestamp(review_expires)
     assert reviewed and expires
     reason = "Fee policy review expired or not yet effective"
     if reviewed <= now < expires:
         if market.venue == Venue.POLYMARKET:
-            proof["effective_at"] = "2026-10-07T10:00:00-04:00"
-            proof["market_scope"] = "Standard Polymarket US markets; Table Tennis has theta 0.10 and remains unverified"
-            proof["maker_rebate_coefficient"] = -0.0125
+            proof["effective_at"] = PMUS_STANDARD_EFFECTIVE if pmus_football else "2026-10-07T10:00:00-04:00"
+            proof["market_scope"] = "Standard straight football markets" if pmus_football else "Standard Polymarket US markets; Table Tennis has theta 0.10 and remains unverified"
+            if pmus_football:
+                proof["account_costs"] = "UNKNOWN: intermediary and account charges are not bounded"
+                proof["api_promotion_applied"] = False
+            else:
+                proof["maker_rebate_coefficient"] = -0.0125
             scope_text = " ".join(
                 str(value or "")
                 for value in (
@@ -68,17 +78,23 @@ def attach_fees(market: NormalizedMarket, now: datetime, *, event=None, series=N
                     market.event_title,
                 )
             ).casefold()
-            if "table tennis" in scope_text:
-                reason = "Table Tennis uses theta 0.10; market-specific fee model is not enabled"
+            if pmus_football and now < timestamp(PMUS_STANDARD_EFFECTIVE):
+                reason = "November 14 standard schedule not yet effective"
+            elif "table tennis" in scope_text or (pmus_football and "combo" in scope_text):
+                reason = (
+                    "Market-specific fee curve is not enabled"
+                    if pmus_football
+                    else "Table Tennis uses theta 0.10; market-specific fee model is not enabled"
+                )
             else:
                 mechanics = replace(
                     mechanics,
-                    fee_rate=0.0695,
+                    fee_rate=0.095 if pmus_football else 0.0695,
                     fee_rounding="HALF_EVEN",
-                    fee_status="VERIFIED_UPPER_BOUND",
+                    fee_status="EXCHANGE_ONLY_ACCOUNT_UNKNOWN" if pmus_football else "VERIFIED_UPPER_BOUND",
                     fee_valid_until=expires.isoformat(),
                 )
-                reason = "Standard taker theta 0.0695; half-even cumulative order cap; maker rebate recorded separately"
+                reason = "Standard straight app-tier ceiling 0.095; no rebates; account costs unknown" if pmus_football else "Standard taker theta 0.0695; half-even cumulative order cap; maker rebate recorded separately"
         elif (
             event
             and series
