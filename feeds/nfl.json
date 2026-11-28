@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-11-28T20:11:28.144318+00:00",
+  "generated_at": "2026-11-28T20:17:09.206427+00:00",
   "lane": "NFL",
   "plays": [
     {
       "contract_side": "YES",
       "edge_pp": 17.76439443,
-      "market_id": "2555509",
+      "market_id": "KXNFLGAME-26NOV29BALHOU-BAL",
       "matchup": "BAL at HOU",
       "model_probability": 0.4476439442539646,
       "price": 0.27,
       "sport": "NFL",
       "start_time": "2026-11-29T18:00:00+00:00",
-      "venue": "POLYMARKET"
+      "venue": "KALSHI"
     },
     {
       "contract_side": "YES",
       "edge_pp": 8.49208121,
-      "market_id": "2555510",
+      "market_id": "KXNFLGAME-26NOV29NOCIN-NO",
       "matchup": "NO at CIN",
       "model_probability": 0.254920812147292,
       "price": 0.17,
       "sport": "NFL",
       "start_time": "2026-11-29T18:00:00+00:00",
-      "venue": "POLYMARKET"
+      "venue": "KALSHI"
     },
     {
       "contract_side": "NO",
@@ -47,42 +47,42 @@
       "venue": "POLYMARKET"
     },
     {
-      "contract_side": "NO",
-      "edge_pp": 12.17194083,
-      "market_id": "2555513",
-      "matchup": "SEA at SF",
-      "model_probability": 0.5992194083014697,
-      "price": 0.4775,
+      "contract_side": "YES",
+      "edge_pp": 9.95635181,
+      "market_id": "KXNFLGAME-26NOV29NELAC-LAC",
+      "matchup": "NE at LAC",
+      "model_probability": 0.5095635181319521,
+      "price": 0.41,
       "sport": "NFL",
-      "start_time": "2026-11-29T21:25:00+00:00",
-      "venue": "POLYMARKET"
+      "start_time": "2026-11-29T21:05:00+00:00",
+      "venue": "KALSHI"
     },
     {
       "contract_side": "YES",
+      "edge_pp": 11.92194083,
+      "market_id": "KXNFLGAME-26NOV29SEASF-SF",
+      "matchup": "SEA at SF",
+      "model_probability": 0.5992194083014697,
+      "price": 0.48,
+      "sport": "NFL",
+      "start_time": "2026-11-29T21:25:00+00:00",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
       "edge_pp": 20.1749933,
-      "market_id": "KXNFLGAME-26NOV29WASARI-ARI",
+      "market_id": "2555514",
       "matchup": "WAS at ARI",
       "model_probability": 0.4617499330208197,
       "price": 0.26,
       "sport": "NFL",
       "start_time": "2026-11-29T21:25:00+00:00",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "edge_pp": 7.58681598,
-      "market_id": "KXNFLGAME-26DEC03KCLAR-KC",
-      "matchup": "KC at LA",
-      "model_probability": 0.5558681598252927,
-      "price": 0.48,
-      "sport": "NFL",
-      "start_time": "2026-12-04T01:15:00+00:00",
-      "venue": "KALSHI"
+      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-11-28T20:10:35.639143+00:00",
+  "source_feed_generated_at": "2026-11-28T20:16:33.645954+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
