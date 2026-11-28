@@ -1,13 +1,146 @@
 {
-  "generated_at": "2026-11-28T22:04:41.907205+00:00",
+  "generated_at": "2026-11-28T22:40:06.510889+00:00",
   "lane": "CFB",
-  "plays": [],
+  "plays": [
+    {
+      "contract_side": "YES",
+      "edge_pp": 66.93668756,
+      "market_id": "2799680",
+      "matchup": "Purdue at Indiana",
+      "model_probability": 0.7293668756183264,
+      "price": 0.06,
+      "sport": "CFB",
+      "start_time": "2026-11-29T00:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "contract_side": "NO",
+      "edge_pp": 48.55377524,
+      "market_id": "2811873",
+      "matchup": "Boise State at Colorado State",
+      "model_probability": 0.5605377524194439,
+      "price": 0.075,
+      "sport": "CFB",
+      "start_time": "2026-11-28T23:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "contract_side": "YES",
+      "edge_pp": 47.28658683,
+      "market_id": "2799689",
+      "matchup": "Auburn at Alabama",
+      "model_probability": 0.6428658683059865,
+      "price": 0.17,
+      "sport": "CFB",
+      "start_time": "2026-11-29T00:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "contract_side": "YES",
+      "edge_pp": 44.34270393,
+      "market_id": "2799692",
+      "matchup": "Washington at Oregon",
+      "model_probability": 0.6234270393458189,
+      "price": 0.18,
+      "sport": "CFB",
+      "start_time": "2026-11-29T00:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "contract_side": "NO",
+      "edge_pp": 36.09994982,
+      "market_id": "2799686",
+      "matchup": "Tennessee at Vanderbilt",
+      "model_probability": 0.5309994982338051,
+      "price": 0.17,
+      "sport": "CFB",
+      "start_time": "2026-11-29T00:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "contract_side": "YES",
+      "edge_pp": 33.00302408,
+      "market_id": "2609614",
+      "matchup": "Kansas at Oklahoma State",
+      "model_probability": 0.670030240808901,
+      "price": 0.34,
+      "sport": "CFB",
+      "start_time": "2026-11-28T23:15:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "contract_side": "YES",
+      "edge_pp": 26.28545862,
+      "market_id": "2556699",
+      "matchup": "Nevada at UNLV",
+      "model_probability": 0.632854586207245,
+      "price": 0.37,
+      "sport": "CFB",
+      "start_time": "2026-11-29T02:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "contract_side": "YES",
+      "edge_pp": 23.77760788,
+      "market_id": "2609616",
+      "matchup": "Baylor at Houston",
+      "model_probability": 0.647776078816327,
+      "price": 0.41,
+      "sport": "CFB",
+      "start_time": "2026-11-29T02:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "contract_side": "NO",
+      "edge_pp": 22.83676524,
+      "market_id": "2607519",
+      "matchup": "Pittsburgh at California",
+      "model_probability": 0.4733676524317023,
+      "price": 0.245,
+      "sport": "CFB",
+      "start_time": "2026-11-29T00:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "contract_side": "NO",
+      "edge_pp": 17.30388908,
+      "market_id": "2811876",
+      "matchup": "Texas State at Utah State",
+      "model_probability": 0.4530388908021544,
+      "price": 0.28,
+      "sport": "CFB",
+      "start_time": "2026-11-29T02:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "contract_side": "YES",
+      "edge_pp": 12.79924553,
+      "market_id": "2811878",
+      "matchup": "Oregon State at Fresno State",
+      "model_probability": 0.6029924552942273,
+      "price": 0.475,
+      "sport": "CFB",
+      "start_time": "2026-11-29T03:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "contract_side": "YES",
+      "edge_pp": 10.17497181,
+      "market_id": "2811875",
+      "matchup": "San Diego State at Washington State",
+      "model_probability": 0.49174971813002233,
+      "price": 0.39,
+      "sport": "CFB",
+      "start_time": "2026-11-28T23:30:00+00:00",
+      "venue": "POLYMARKET"
+    }
+  ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-11-28T20:33:58.754863+00:00",
-  "source_schedule_state": "STALE",
-  "state": "STALE",
+  "source_feed_generated_at": "2026-11-28T22:39:09.314097+00:00",
+  "source_schedule_state": "UNVERIFIED",
+  "state": "LIVE",
   "summary": {
-    "buy": 0
+    "buy": 12
   }
 }
