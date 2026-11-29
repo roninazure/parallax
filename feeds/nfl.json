@@ -1,13 +1,91 @@
 {
-  "generated_at": "2026-11-29T07:49:02.077068+00:00",
+  "generated_at": "2026-11-29T07:50:05.966173+00:00",
   "lane": "NFL",
-  "plays": [],
+  "plays": [
+    {
+      "contract_side": "NO",
+      "edge_pp": 13.45635181,
+      "market_id": "2555515",
+      "matchup": "NE at LAC",
+      "model_probability": 0.5095635181319521,
+      "price": 0.375,
+      "sport": "NFL",
+      "start_time": "2026-11-29T21:05:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "contract_side": "NO",
+      "edge_pp": 40.61472786,
+      "market_id": "2555511",
+      "matchup": "NYJ at MIA",
+      "model_probability": 0.7011472785961826,
+      "price": 0.295,
+      "sport": "NFL",
+      "start_time": "2026-11-29T18:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "contract_side": "NO",
+      "edge_pp": 12.42194083,
+      "market_id": "2555513",
+      "matchup": "SEA at SF",
+      "model_probability": 0.5992194083014697,
+      "price": 0.475,
+      "sport": "NFL",
+      "start_time": "2026-11-29T21:25:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "contract_side": "YES",
+      "edge_pp": 19.1749933,
+      "market_id": "KXNFLGAME-26NOV29WASARI-ARI",
+      "matchup": "WAS at ARI",
+      "model_probability": 0.4617499330208197,
+      "price": 0.27,
+      "sport": "NFL",
+      "start_time": "2026-11-29T21:25:00+00:00",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "edge_pp": 13.25903744,
+      "market_id": "KXNFLGAME-26DEC06CINCLE-CLE",
+      "matchup": "CIN at CLE",
+      "model_probability": 0.4525903744325824,
+      "price": 0.32,
+      "sport": "NFL",
+      "start_time": "2026-12-06T18:00:00+00:00",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "edge_pp": 8.58681598,
+      "market_id": "KXNFLGAME-26DEC03KCLAR-LAR",
+      "matchup": "KC at LA",
+      "model_probability": 0.5558681598252927,
+      "price": 0.47,
+      "sport": "NFL",
+      "start_time": "2026-12-04T01:15:00+00:00",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "edge_pp": 11.44620275,
+      "market_id": "KXNFLGAME-26DEC06LACTB-LAC",
+      "matchup": "LAC at TB",
+      "model_probability": 0.424462027464908,
+      "price": 0.31,
+      "sport": "NFL",
+      "start_time": "2026-12-06T18:00:00+00:00",
+      "venue": "KALSHI"
+    }
+  ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-11-29T07:49:03.058317+00:00",
-  "source_schedule_state": "STALE",
-  "state": "STALE",
+  "source_feed_generated_at": "2026-11-29T07:50:03.120628+00:00",
+  "source_schedule_state": "INCOMPLETE",
+  "state": "LIVE",
   "summary": {
-    "buy": 0
+    "buy": 7
   }
 }
