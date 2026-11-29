@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:36:23.321037+00:00",
+  "generated_at": "2026-11-29T15:37:27.532317+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -11,17 +11,6 @@
       "price": 0.28,
       "sport": "NFL",
       "start_time": "2026-11-29T18:00:00+00:00",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "edge_pp": 12.95635181,
-      "market_id": "KXNFLGAME-26NOV29NELAC-LAC",
-      "matchup": "NE at LAC",
-      "model_probability": 0.5095635181319521,
-      "price": 0.38,
-      "sport": "NFL",
-      "start_time": "2026-11-29T21:05:00+00:00",
       "venue": "KALSHI"
     },
     {
@@ -44,6 +33,17 @@
       "price": 0.29,
       "sport": "NFL",
       "start_time": "2026-11-29T18:00:00+00:00",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "edge_pp": 12.95635181,
+      "market_id": "KXNFLGAME-26NOV29NELAC-LAC",
+      "matchup": "NE at LAC",
+      "model_probability": 0.5095635181319521,
+      "price": 0.38,
+      "sport": "NFL",
+      "start_time": "2026-11-29T21:05:00+00:00",
       "venue": "KALSHI"
     },
     {
@@ -71,7 +71,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-11-29T15:36:20.296501+00:00",
+  "source_feed_generated_at": "2026-11-29T15:36:26.043317+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
