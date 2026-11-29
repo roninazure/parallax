@@ -80,7 +80,7 @@
       "home_team": "CHI",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-06T18:00:00+00:00",
-      "status": "WATCH"
+      "status": "PASS"
     },
     {
       "away_team": "LAC",
@@ -147,7 +147,7 @@
       "status": "WATCH"
     }
   ],
-  "generated_at": "2026-11-29T19:45:41.515824+00:00",
+  "generated_at": "2026-11-29T19:53:03.007822+00:00",
   "lane": "NFL",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -348,6 +348,7 @@
     {
       "contract_side": "NO",
       "failed_gates": [
+        "liquidity",
         "fees_unknown",
         "risk_reward"
       ],
@@ -362,6 +363,7 @@
     {
       "contract_side": "NO",
       "failed_gates": [
+        "liquidity",
         "fees_unknown",
         "risk_reward"
       ],
@@ -372,34 +374,6 @@
       "resolution_time": "2026-12-06T18:00:00+00:00",
       "sport": "NFL",
       "venue": "PMUS"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC06CINCLE-CIN",
-      "market_title": "Cincinnati wins",
-      "resolution_time": "2026-12-06T18:00:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC06CINCLE-CLE",
-      "market_title": "Cleveland wins",
-      "resolution_time": "2026-12-06T18:00:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
     },
     {
       "contract_side": "NO",
@@ -417,23 +391,6 @@
       "resolution_time": "2026-12-06T18:00:00+00:00",
       "sport": "NFL",
       "venue": "PMUS"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "liquidity",
-        "fees_unknown",
-        "edge",
-        "nfl_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC06DETATL-DET",
-      "market_title": "Detroit wins",
-      "resolution_time": "2026-12-06T18:00:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
     },
     {
       "contract_side": "NO",
@@ -461,11 +418,28 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "2798890",
-      "market_title": "Who will win in the upcoming football event Jacksonville Jaguars vs Chicago Bears scheduled for December 6, 2026 at 6:00 PM UTC?",
+      "market_id": "KXNFLGAME-26DEC06GBNO-GB",
+      "market_title": "Green Bay wins",
       "resolution_time": "2026-12-06T18:00:00+00:00",
       "sport": "NFL",
-      "venue": "PMUS"
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "liquidity",
+        "fees_unknown",
+        "edge",
+        "nfl_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC06GBNO-NO",
+      "market_title": "New Orleans wins",
+      "resolution_time": "2026-12-06T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
     },
     {
       "contract_side": "YES",
@@ -481,6 +455,35 @@
       "resolution_time": "2026-12-06T18:00:00+00:00",
       "sport": "NFL",
       "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "liquidity",
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC06LACTB-LAC",
+      "market_title": "Los Angeles C wins",
+      "resolution_time": "2026-12-06T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC06LACTB-TB",
+      "market_title": "Tampa Bay wins",
+      "resolution_time": "2026-12-06T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
     },
     {
       "contract_side": "YES",
@@ -520,6 +523,7 @@
       "failed_gates": [
         "liquidity",
         "fees_unknown",
+        "nfl_calibration_safety",
         "risk_reward"
       ],
       "fees_status": "UNCERTIFIED",
@@ -533,7 +537,6 @@
     {
       "contract_side": "YES",
       "failed_gates": [
-        "liquidity",
         "fees_unknown",
         "nfl_calibration_safety",
         "risk_reward"
@@ -549,7 +552,6 @@
     {
       "contract_side": "NO",
       "failed_gates": [
-        "liquidity",
         "fees_unknown",
         "risk_reward"
       ],
@@ -592,7 +594,7 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-11-29T19:45:21.223699+00:00",
+  "source_feed_generated_at": "2026-11-29T19:52:48.335118+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
