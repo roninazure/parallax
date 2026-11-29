@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 900,
   "games": [],
-  "generated_at": "2026-11-29T07:14:42.012732+00:00",
+  "generated_at": "2026-11-29T09:06:19.173270+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -11,13 +11,13 @@
   "read_only": true,
   "research_candidates": [],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-11-29T06:58:51.084899+00:00",
-  "state": "STALE",
+  "source_feed_generated_at": "2026-11-29T09:05:37.298804+00:00",
+  "state": "LIVE",
   "summary": {
     "buy": 1,
     "games": 0,
-    "pass": 4,
+    "pass": 1,
     "research_candidates": 0,
-    "watch": 3
+    "watch": 0
   }
 }
