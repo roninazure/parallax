@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T06:47:07.201779+00:00",
+  "generated_at": "2026-11-29T07:51:10.263313+00:00",
   "lane": "MLB",
   "plays": [],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-11-29T06:46:20.872742+00:00",
+  "source_feed_generated_at": "2026-11-29T07:50:22.521248+00:00",
   "source_schedule_state": "COMPLETE",
   "state": "LIVE",
   "summary": {
