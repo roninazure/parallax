@@ -147,7 +147,7 @@
       "status": "WATCH"
     }
   ],
-  "generated_at": "2026-11-29T18:53:35.828992+00:00",
+  "generated_at": "2026-11-29T19:00:47.551189+00:00",
   "lane": "NFL",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -348,6 +348,7 @@
     {
       "contract_side": "NO",
       "failed_gates": [
+        "liquidity",
         "fees_unknown",
         "risk_reward"
       ],
@@ -393,7 +394,6 @@
     {
       "contract_side": "NO",
       "failed_gates": [
-        "liquidity",
         "fees_unknown",
         "edge",
         "nfl_calibration_safety",
@@ -459,39 +459,7 @@
     {
       "contract_side": "NO",
       "failed_gates": [
-        "fees_unknown",
-        "edge",
-        "nfl_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC06SFNYG-NYG",
-      "market_title": "New York G wins",
-      "resolution_time": "2026-12-06T18:00:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
         "liquidity",
-        "fees_unknown",
-        "edge",
-        "nfl_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC06SFNYG-SF",
-      "market_title": "San Francisco wins",
-      "resolution_time": "2026-12-06T18:00:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
         "fees_unknown",
         "edge",
         "nfl_calibration_safety",
@@ -510,32 +478,30 @@
       "failed_gates": [
         "liquidity",
         "fees_unknown",
-        "edge",
         "nfl_calibration_safety",
         "risk_reward"
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC06WASTEN-TEN",
-      "market_title": "Tennessee wins",
-      "resolution_time": "2026-12-06T18:00:00+00:00",
+      "market_id": "2798895",
+      "market_title": "Who will win in the upcoming football event Miami Dolphins vs Denver Broncos scheduled for December 6, 2026 at 9:05 PM UTC?",
+      "resolution_time": "2026-12-06T21:05:00+00:00",
       "sport": "NFL",
-      "venue": "KALSHI"
+      "venue": "PMUS"
     },
     {
       "contract_side": "NO",
       "failed_gates": [
         "liquidity",
         "fees_unknown",
-        "edge",
         "nfl_calibration_safety",
         "risk_reward"
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC06WASTEN-WAS",
-      "market_title": "Washington wins",
-      "resolution_time": "2026-12-06T18:00:00+00:00",
+      "market_id": "KXNFLGAME-26DEC06MIADEN-DEN",
+      "market_title": "Denver wins",
+      "resolution_time": "2026-12-06T21:05:00+00:00",
       "sport": "NFL",
       "venue": "KALSHI"
     },
@@ -549,11 +515,11 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "2798895",
-      "market_title": "Who will win in the upcoming football event Miami Dolphins vs Denver Broncos scheduled for December 6, 2026 at 9:05 PM UTC?",
+      "market_id": "KXNFLGAME-26DEC06MIADEN-MIA",
+      "market_title": "Miami wins",
       "resolution_time": "2026-12-06T21:05:00+00:00",
       "sport": "NFL",
-      "venue": "PMUS"
+      "venue": "KALSHI"
     },
     {
       "contract_side": "YES",
@@ -569,6 +535,37 @@
       "resolution_time": "2026-12-06T21:05:00+00:00",
       "sport": "NFL",
       "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "liquidity",
+        "fees_unknown",
+        "nfl_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC06PHIARI-ARI",
+      "market_title": "Arizona wins",
+      "resolution_time": "2026-12-06T21:05:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "nfl_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC06PHIARI-PHI",
+      "market_title": "Philadelphia wins",
+      "resolution_time": "2026-12-06T21:05:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
     },
     {
       "contract_side": "NO",
@@ -616,7 +613,7 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-11-29T18:52:49.740711+00:00",
+  "source_feed_generated_at": "2026-11-29T19:00:14.836604+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
