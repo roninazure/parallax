@@ -1,69 +1,13 @@
 {
-  "generated_at": "2026-11-29T14:08:57.793450+00:00",
+  "generated_at": "2026-11-29T14:14:35.823655+00:00",
   "lane": "NFL",
-  "plays": [
-    {
-      "contract_side": "YES",
-      "edge_pp": 19.1749933,
-      "market_id": "KXNFLGAME-26NOV29WASARI-ARI",
-      "matchup": "WAS at ARI",
-      "model_probability": 0.4617499330208197,
-      "price": 0.27,
-      "sport": "NFL",
-      "start_time": "2026-11-29T21:25:00+00:00",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "edge_pp": 9.58681598,
-      "market_id": "KXNFLGAME-26DEC03KCLAR-KC",
-      "matchup": "KC at LA",
-      "model_probability": 0.5558681598252927,
-      "price": 0.46,
-      "sport": "NFL",
-      "start_time": "2026-12-04T01:15:00+00:00",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "edge_pp": 11.44620275,
-      "market_id": "KXNFLGAME-26DEC06LACTB-TB",
-      "matchup": "LAC at TB",
-      "model_probability": 0.424462027464908,
-      "price": 0.31,
-      "sport": "NFL",
-      "start_time": "2026-12-06T18:00:00+00:00",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "edge_pp": 9.61498439,
-      "market_id": "KXNFLGAME-26DEC06MIADEN-DEN",
-      "matchup": "MIA at DEN",
-      "model_probability": 0.19614984385791356,
-      "price": 0.1,
-      "sport": "NFL",
-      "start_time": "2026-12-06T21:05:00+00:00",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "edge_pp": 10.7819936,
-      "market_id": "2798897",
-      "matchup": "CAR at MIN",
-      "model_probability": 0.8053199360482315,
-      "price": 0.6975,
-      "sport": "NFL",
-      "start_time": "2026-12-06T21:25:00+00:00",
-      "venue": "POLYMARKET"
-    }
-  ],
+  "plays": [],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-11-29T14:08:19.403033+00:00",
-  "source_schedule_state": "INCOMPLETE",
-  "state": "LIVE",
+  "source_feed_generated_at": "2026-11-29T14:14:36.008516+00:00",
+  "source_schedule_state": "STALE",
+  "state": "STALE",
   "summary": {
-    "buy": 5
+    "buy": 0
   }
 }
