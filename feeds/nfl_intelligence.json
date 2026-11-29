@@ -147,12 +147,9 @@
       "status": "WATCH"
     }
   ],
-  "generated_at": "2026-11-29T18:30:38.268047+00:00",
+  "generated_at": "2026-11-29T18:36:51.705449+00:00",
   "lane": "NFL",
-  "market_coverage": {
-    "KALSHI": "PARTIAL",
-    "PMUS": "COMPLETE"
-  },
+  "market_coverage": {},
   "read_only": true,
   "research_candidates": [
     {
@@ -591,7 +588,7 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-11-29T18:29:48.302907+00:00",
+  "source_feed_generated_at": "2026-11-29T18:36:50.555054+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
