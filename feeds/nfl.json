@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:28:16.854473+00:00",
+  "generated_at": "2026-11-29T12:34:04.320039+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -89,14 +89,25 @@
       "sport": "NFL",
       "start_time": "2026-12-06T21:25:00+00:00",
       "venue": "POLYMARKET"
+    },
+    {
+      "contract_side": "NO",
+      "edge_pp": 29.53178738,
+      "market_id": "2798898",
+      "matchup": "HOU at PIT",
+      "model_probability": 0.6728178738123,
+      "price": 0.3775,
+      "sport": "NFL",
+      "start_time": "2026-12-07T01:20:00+00:00",
+      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-11-29T12:27:34.926895+00:00",
+  "source_feed_generated_at": "2026-11-29T12:33:43.286960+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 8
+    "buy": 9
   }
 }
