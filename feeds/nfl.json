@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-29T07:06:36.803759+00:00",
+  "generated_at": "2026-11-29T07:12:22.558547+00:00",
   "lane": "NFL",
   "plays": [
     {
       "contract_side": "YES",
-      "edge_pp": 17.76439443,
-      "market_id": "KXNFLGAME-26NOV29BALHOU-BAL",
+      "edge_pp": 17.51439443,
+      "market_id": "2555509",
       "matchup": "BAL at HOU",
       "model_probability": 0.4476439442539646,
-      "price": 0.27,
+      "price": 0.2725,
       "sport": "NFL",
       "start_time": "2026-11-29T18:00:00+00:00",
-      "venue": "KALSHI"
+      "venue": "POLYMARKET"
     },
     {
       "contract_side": "YES",
@@ -81,33 +81,22 @@
     },
     {
       "contract_side": "NO",
-      "edge_pp": 12.00903744,
-      "market_id": "2798893",
-      "matchup": "CIN at CLE",
-      "model_probability": 0.4525903744325823,
-      "price": 0.3325,
+      "edge_pp": 8.83681598,
+      "market_id": "2698589",
+      "matchup": "KC at LA",
+      "model_probability": 0.5558681598252927,
+      "price": 0.4675,
       "sport": "NFL",
-      "start_time": "2026-12-06T18:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "contract_side": "NO",
-      "edge_pp": 10.5319936,
-      "market_id": "2798897",
-      "matchup": "CAR at MIN",
-      "model_probability": 0.8053199360482315,
-      "price": 0.7,
-      "sport": "NFL",
-      "start_time": "2026-12-06T21:25:00+00:00",
+      "start_time": "2026-12-04T01:15:00+00:00",
       "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-11-29T07:05:39.282026+00:00",
+  "source_feed_generated_at": "2026-11-29T07:11:58.349522+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 9
+    "buy": 8
   }
 }
