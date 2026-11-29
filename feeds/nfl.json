@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:06:49.580759+00:00",
+  "generated_at": "2026-11-29T11:18:13.679671+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -11,6 +11,17 @@
       "price": 0.275,
       "sport": "NFL",
       "start_time": "2026-11-29T18:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "contract_side": "NO",
+      "edge_pp": 13.45635181,
+      "market_id": "2555515",
+      "matchup": "NE at LAC",
+      "model_probability": 0.5095635181319521,
+      "price": 0.375,
+      "sport": "NFL",
+      "start_time": "2026-11-29T21:05:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -48,17 +59,6 @@
     },
     {
       "contract_side": "NO",
-      "edge_pp": 13.45635181,
-      "market_id": "2555515",
-      "matchup": "NE at LAC",
-      "model_probability": 0.5095635181319521,
-      "price": 0.375,
-      "sport": "NFL",
-      "start_time": "2026-11-29T21:05:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "contract_side": "NO",
       "edge_pp": 12.42194083,
       "market_id": "2555513",
       "matchup": "SEA at SF",
@@ -78,36 +78,14 @@
       "sport": "NFL",
       "start_time": "2026-11-29T21:25:00+00:00",
       "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "edge_pp": 8.58681598,
-      "market_id": "2698589",
-      "matchup": "KC at LA",
-      "model_probability": 0.5558681598252927,
-      "price": 0.47,
-      "sport": "NFL",
-      "start_time": "2026-12-04T01:15:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "contract_side": "NO",
-      "edge_pp": 10.5319936,
-      "market_id": "2798897",
-      "matchup": "CAR at MIN",
-      "model_probability": 0.8053199360482315,
-      "price": 0.7,
-      "sport": "NFL",
-      "start_time": "2026-12-06T21:25:00+00:00",
-      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-11-29T11:05:55.514899+00:00",
+  "source_feed_generated_at": "2026-11-29T11:18:12.932443+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 9
+    "buy": 7
   }
 }
