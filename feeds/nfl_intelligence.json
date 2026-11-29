@@ -147,7 +147,7 @@
       "status": "WATCH"
     }
   ],
-  "generated_at": "2026-11-29T18:06:46.298074+00:00",
+  "generated_at": "2026-11-29T18:14:13.849136+00:00",
   "lane": "NFL",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -349,38 +349,6 @@
       "contract_side": "NO",
       "failed_gates": [
         "fees_unknown",
-        "edge",
-        "nfl_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26NOV30CARTB-CAR",
-      "market_title": "Carolina wins",
-      "resolution_time": "2026-12-01T01:15:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "edge",
-        "nfl_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26NOV30CARTB-TB",
-      "market_title": "Tampa Bay wins",
-      "resolution_time": "2026-12-01T01:15:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
         "risk_reward"
       ],
       "fees_status": "UNCERTIFIED",
@@ -399,9 +367,24 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC03KCLAR-KC",
-      "market_title": "Kansas City wins",
-      "resolution_time": "2026-12-04T01:15:00+00:00",
+      "market_id": "2798893",
+      "market_title": "Who will win in the upcoming football event Cincinnati Bengals vs Cleveland Browns scheduled for December 6, 2026 at 6:00 PM UTC?",
+      "resolution_time": "2026-12-06T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "liquidity",
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC06CINCLE-CIN",
+      "market_title": "Cincinnati wins",
+      "resolution_time": "2026-12-06T18:00:00+00:00",
       "sport": "NFL",
       "venue": "KALSHI"
     },
@@ -413,25 +396,11 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC03KCLAR-LAR",
-      "market_title": "Los Angeles R wins",
-      "resolution_time": "2026-12-04T01:15:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "2798893",
-      "market_title": "Who will win in the upcoming football event Cincinnati Bengals vs Cleveland Browns scheduled for December 6, 2026 at 6:00 PM UTC?",
+      "market_id": "KXNFLGAME-26DEC06CINCLE-CLE",
+      "market_title": "Cleveland wins",
       "resolution_time": "2026-12-06T18:00:00+00:00",
       "sport": "NFL",
-      "venue": "PMUS"
+      "venue": "KALSHI"
     },
     {
       "contract_side": "NO",
@@ -450,8 +419,43 @@
       "venue": "PMUS"
     },
     {
+      "contract_side": "YES",
+      "failed_gates": [
+        "liquidity",
+        "fees_unknown",
+        "edge",
+        "nfl_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC06DETATL-ATL",
+      "market_title": "Atlanta wins",
+      "resolution_time": "2026-12-06T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
       "contract_side": "NO",
       "failed_gates": [
+        "liquidity",
+        "fees_unknown",
+        "edge",
+        "nfl_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC06DETATL-DET",
+      "market_title": "Detroit wins",
+      "resolution_time": "2026-12-06T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "liquidity",
         "fees_unknown",
         "edge",
         "nfl_calibration_safety",
@@ -484,7 +488,6 @@
     {
       "contract_side": "YES",
       "failed_gates": [
-        "liquidity",
         "fees_unknown",
         "risk_reward"
       ],
@@ -548,7 +551,6 @@
       "contract_side": "YES",
       "failed_gates": [
         "fees_unknown",
-        "edge",
         "nfl_calibration_safety",
         "risk_reward"
       ],
@@ -563,7 +565,6 @@
     {
       "contract_side": "NO",
       "failed_gates": [
-        "liquidity",
         "fees_unknown",
         "risk_reward"
       ],
@@ -592,6 +593,7 @@
     {
       "contract_side": "NO",
       "failed_gates": [
+        "liquidity",
         "fees_unknown",
         "risk_reward"
       ],
@@ -605,7 +607,7 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-11-29T18:06:14.023423+00:00",
+  "source_feed_generated_at": "2026-11-29T18:13:39.109940+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
