@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:39:43.789015+00:00",
+  "generated_at": "2026-11-29T12:40:47.975035+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -56,14 +56,58 @@
       "sport": "NFL",
       "start_time": "2026-11-29T21:05:00+00:00",
       "venue": "POLYMARKET"
+    },
+    {
+      "contract_side": "NO",
+      "edge_pp": 12.42194083,
+      "market_id": "2555513",
+      "matchup": "SEA at SF",
+      "model_probability": 0.5992194083014697,
+      "price": 0.475,
+      "sport": "NFL",
+      "start_time": "2026-11-29T21:25:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "contract_side": "YES",
+      "edge_pp": 19.1749933,
+      "market_id": "KXNFLGAME-26NOV29WASARI-ARI",
+      "matchup": "WAS at ARI",
+      "model_probability": 0.4617499330208197,
+      "price": 0.27,
+      "sport": "NFL",
+      "start_time": "2026-11-29T21:25:00+00:00",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "edge_pp": 10.7819936,
+      "market_id": "2798897",
+      "matchup": "CAR at MIN",
+      "model_probability": 0.8053199360482315,
+      "price": 0.6975,
+      "sport": "NFL",
+      "start_time": "2026-12-06T21:25:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "contract_side": "NO",
+      "edge_pp": 29.53178738,
+      "market_id": "2798898",
+      "matchup": "HOU at PIT",
+      "model_probability": 0.6728178738123,
+      "price": 0.3775,
+      "sport": "NFL",
+      "start_time": "2026-12-07T01:20:00+00:00",
+      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-11-29T12:39:43.502917+00:00",
+  "source_feed_generated_at": "2026-11-29T12:39:53.283428+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 5
+    "buy": 9
   }
 }
