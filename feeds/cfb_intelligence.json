@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 900,
   "games": [],
-  "generated_at": "2026-11-29T01:49:19.527410+00:00",
+  "generated_at": "2026-11-29T02:00:48.389729+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -10,20 +10,6 @@
   },
   "read_only": true,
   "research_candidates": [
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "2556699",
-      "matchup": "Nevada at UNLV",
-      "resolution_time": "2026-11-29T02:00:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
     {
       "contract_side": "YES",
       "failed_gates": [
@@ -104,7 +90,7 @@
     "buy": 0,
     "games": 0,
     "pass": 6,
-    "research_candidates": 6,
+    "research_candidates": 5,
     "watch": 6
   }
 }
