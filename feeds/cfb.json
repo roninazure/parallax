@@ -1,25 +1,13 @@
 {
-  "generated_at": "2026-11-29T12:15:47.682764+00:00",
+  "generated_at": "2026-11-29T13:18:06.711170+00:00",
   "lane": "CFB",
-  "plays": [
-    {
-      "contract_side": "YES",
-      "edge_pp": 16.26912226,
-      "market_id": "KXNCAAFGAME-26DEC05TOLBUFF-BUFF",
-      "matchup": "Toledo at Buffalo",
-      "model_probability": 0.47269122258668944,
-      "price": 0.31,
-      "sport": "CFB",
-      "start_time": "2026-12-05T17:00:00+00:00",
-      "venue": "KALSHI"
-    }
-  ],
+  "plays": [],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-11-29T12:14:50.756171+00:00",
+  "source_feed_generated_at": "2026-11-29T13:17:34.622342+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 1
+    "buy": 0
   }
 }

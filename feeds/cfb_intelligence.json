@@ -1,23 +1,39 @@
 {
-  "fees_status": "SEE_CERTIFIED_BUY_FEED",
+  "fees_status": "UNCERTIFIED",
   "freshness_seconds": 900,
   "games": [],
-  "generated_at": "2026-11-29T12:30:36.102944+00:00",
+  "generated_at": "2026-11-29T13:18:06.711170+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
     "PMUS": "TARGETED"
   },
   "read_only": true,
-  "research_candidates": [],
+  "research_candidates": [
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "liquidity",
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3043472",
+      "matchup": "Louisiana Tech at Georgia Southern",
+      "resolution_time": "2026-12-05T00:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    }
+  ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-11-29T12:14:50.756171+00:00",
-  "state": "STALE",
+  "source_feed_generated_at": "2026-11-29T13:17:34.622342+00:00",
+  "state": "LIVE",
   "summary": {
-    "buy": 1,
+    "buy": 0,
     "games": 0,
-    "pass": 6,
-    "research_candidates": 0,
+    "pass": 1,
+    "research_candidates": 1,
     "watch": 1
   }
 }
