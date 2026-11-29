@@ -2,22 +2,37 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 900,
   "games": [],
-  "generated_at": "2026-11-29T11:27:14.655276+00:00",
+  "generated_at": "2026-11-29T12:15:47.682764+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
     "PMUS": "TARGETED"
   },
   "read_only": true,
-  "research_candidates": [],
+  "research_candidates": [
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "liquidity",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC05TOLBUFF-TOL",
+      "matchup": "Toledo at Buffalo",
+      "resolution_time": "2026-12-05T17:00:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    }
+  ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-11-29T11:11:39.206026+00:00",
-  "state": "STALE",
+  "source_feed_generated_at": "2026-11-29T12:14:50.756171+00:00",
+  "state": "LIVE",
   "summary": {
     "buy": 1,
     "games": 0,
-    "pass": 7,
-    "research_candidates": 0,
-    "watch": 2
+    "pass": 6,
+    "research_candidates": 1,
+    "watch": 1
   }
 }

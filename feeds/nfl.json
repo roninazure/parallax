@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:10:04.522091+00:00",
+  "generated_at": "2026-11-29T12:15:47.682764+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -81,6 +81,17 @@
     },
     {
       "contract_side": "NO",
+      "edge_pp": 8.83681598,
+      "market_id": "2698589",
+      "matchup": "KC at LA",
+      "model_probability": 0.5558681598252927,
+      "price": 0.4675,
+      "sport": "NFL",
+      "start_time": "2026-12-04T01:15:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "contract_side": "NO",
       "edge_pp": 10.7819936,
       "market_id": "2798897",
       "matchup": "CAR at MIN",
@@ -93,10 +104,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-11-29T12:09:06.793147+00:00",
+  "source_feed_generated_at": "2026-11-29T12:15:17.714760+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 8
+    "buy": 9
   }
 }
