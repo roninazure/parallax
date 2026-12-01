@@ -2,22 +2,81 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 900,
   "games": [],
-  "generated_at": "2026-12-01T00:44:50.720575+00:00",
+  "generated_at": "2026-12-01T01:32:38.730305+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
     "PMUS": "TARGETED"
   },
   "read_only": true,
-  "research_candidates": [],
+  "research_candidates": [
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "liquidity",
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3043480",
+      "matchup": "North Texas at UTSA",
+      "resolution_time": "2026-12-06T01:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3053744",
+      "matchup": "North Dakota State at New Mexico",
+      "resolution_time": "2026-12-05T02:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3005074",
+      "matchup": "Toledo at Buffalo",
+      "resolution_time": "2026-12-05T17:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "liquidity",
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3043472",
+      "matchup": "Louisiana Tech at Georgia Southern",
+      "resolution_time": "2026-12-05T00:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    }
+  ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-01T00:29:25.684030+00:00",
-  "state": "STALE",
+  "source_feed_generated_at": "2026-12-01T01:31:50.742341+00:00",
+  "state": "LIVE",
   "summary": {
     "buy": 0,
     "games": 0,
-    "pass": 3,
-    "research_candidates": 0,
-    "watch": 3
+    "pass": 4,
+    "research_candidates": 4,
+    "watch": 4
   }
 }
