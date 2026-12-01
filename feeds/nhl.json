@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T03:32:33.883085+00:00",
+  "generated_at": "2026-12-01T03:33:39.474921+00:00",
   "lane": "NHL",
   "plays": [],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
   "source_feed_generated_at": "2026-12-01T03:32:34.570129+00:00",
-  "source_schedule_state": "STALE",
-  "state": "STALE",
+  "source_schedule_state": "INCOMPLETE",
+  "state": "LIVE",
   "summary": {
     "buy": 0
   }
