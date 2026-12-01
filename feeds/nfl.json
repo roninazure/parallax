@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T07:54:08.939970+00:00",
+  "generated_at": "2026-12-01T07:55:14.300116+00:00",
   "lane": "NFL",
   "plays": [],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-01T07:54:09.057420+00:00",
-  "source_schedule_state": "STALE",
-  "state": "STALE",
+  "source_feed_generated_at": "2026-12-01T07:54:18.799649+00:00",
+  "source_schedule_state": "INCOMPLETE",
+  "state": "LIVE",
   "summary": {
     "buy": 0
   }
