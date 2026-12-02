@@ -5,13 +5,14 @@ import json
 import re
 import sys
 from collections import Counter
+from dataclasses import replace
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from maker_spread_economics.polymarket_us import PolymarketUSPublicClient
+from maker_spread_economics.polymarket_us import PolymarketUSPublicClient, PolymarketUSRateLimit, PolymarketUSDiscoveryFailure
 from parallax.alerts import AlertDeliveryStore, AlertDispatcher, dispatch_scored_buy
 from parallax.cfb import MODEL_VERSION, VALIDATION_ECE, VALIDATION_REFERENCE, CFBEvidenceProvider, _canonical_team, active_cfb_season, fetch_games, is_supported_market, map_market_to_game, probability_for_game
 from parallax.discovery import MAX_ACTIVE_MARKETS_PER_VENUE, paginate, paginate_collection
@@ -27,6 +28,115 @@ from parallax.track_record import TrackRecord
 CFB_MARKET_DISCOVERY_LIMIT = 1_000
 PROSPECTIVE_DB = Path("data/parallax-commercial/prospective.sqlite")
 
+# Reviewed directly against https://docs.polymarket.us/fees on 2026-11-22.
+# Effective 2026-11-14: tier 1 has the highest taker coefficient (0.095).
+# Exclude API/onboarding rebates to produce an account-independent upper bound.
+# Short-lived CFB-only policy: do not mutate the NFL/global fee schedule.
+CFB_PMUS_FEE_REVIEWED = datetime.fromisoformat("2026-11-22T00:00:00+00:00")
+CFB_PMUS_FEE_EXPIRES = datetime.fromisoformat("2026-11-29T00:00:00+00:00")
+
+
+def _attach_cfb_pmus_fees(market, now):
+    """Apply a documented worst-tier CFB-only taker fee; expire closed."""
+    if not CFB_PMUS_FEE_REVIEWED <= now < CFB_PMUS_FEE_EXPIRES:
+        return attach_fees(market, now)
+    source = "https://docs.polymarket.us/fees"
+    mechanics = replace(
+        market.mechanics,
+        fee_rate=0.095,
+        fee_source=source,
+        fee_rounding="HALF_EVEN",
+        fee_status="VERIFIED_UPPER_BOUND",
+        fee_observed_at=now.isoformat(),
+        fee_valid_until=CFB_PMUS_FEE_EXPIRES.isoformat(),
+        fee_buffer_per_contract=0,
+    )
+    provenance = {
+        "schedule": source,
+        "reviewed_at": CFB_PMUS_FEE_REVIEWED.isoformat(),
+        "review_expires": CFB_PMUS_FEE_EXPIRES.isoformat(),
+        "reason": "2026-11-14 tier-1 taker theta 0.095; excludes API and onboarding rebates",
+        "status": "VERIFIED_UPPER_BOUND",
+        "scope": "CFB full-game standard taker entry; no rebates assumed",
+    }
+    return replace(market, mechanics=mechanics,
+                   original_metadata={**market.original_metadata, "fee_provenance": provenance})
+
+
+
+# Independent, expiring CFB-only Kalshi review. Never refresh this date from a quote.
+# Source: https://kalshi.com/fee-schedule, reviewed 2026-11-24.
+CFB_KALSHI_FEE_REVIEWED = datetime.fromisoformat("2026-11-24T00:00:00+00:00")
+CFB_KALSHI_FEE_EXPIRES = datetime.fromisoformat("2026-12-01T00:00:00+00:00")
+
+
+def _attach_cfb_kalshi_fees(market, now, *, event, series):
+    """Conservative quadratic taker estimate only for proven live CFB metadata.
+
+    Unknown fee overrides, stale quotes, unsupported types and missing per-series
+    metadata retain the global fail-closed UNVERIFIED status.
+    """
+    fallback = attach_fees(market, now, event=event, series=series)
+    if not CFB_KALSHI_FEE_REVIEWED <= now < CFB_KALSHI_FEE_EXPIRES:
+        return fallback
+    raw = market.original_metadata.get("market") or {}
+    sid = (series or {}).get("ticker")
+    eid = (event or {}).get("event_ticker") or (event or {}).get("ticker")
+    if not sid or sid not in {"KXNCAAFGAME", "KXCFBGAME"}:
+        return fallback
+    if not eid or market.event != eid or raw.get("event_ticker") != eid:
+        return fallback
+    if raw.get("ticker") != market.venue_market_id:
+        return fallback
+    try:
+        observed = datetime.fromisoformat(market.data_timestamp.replace("Z", "+00:00"))
+        if observed.tzinfo is None or not 0 <= (now - observed).total_seconds() < 60:
+            return fallback
+    except (AttributeError, TypeError, ValueError):
+        return fallback
+    if any(k.startswith("fee_") and v is not None for k, v in raw.items()):
+        return fallback  # waiver/market-specific exceptions require independent verification
+    kind = (event or {}).get("fee_type_override")
+    if kind is None:
+        kind = series.get("fee_type")
+    multiplier = (event or {}).get("fee_multiplier_override")
+    if multiplier is None:
+        multiplier = series.get("fee_multiplier")
+    try:
+        from decimal import Decimal
+        if isinstance(multiplier, bool):
+            return fallback
+        m = Decimal(str(multiplier))
+        if not m.is_finite() or m < 0 or m > 10:
+            return fallback
+    except (TypeError, ValueError, ArithmeticError):
+        return fallback
+    if kind not in {"quadratic", "quadratic_with_maker_fees"}:
+        return fallback
+    mechanics = replace(
+        market.mechanics,
+        fee_rate=float(Decimal("0.07") * m),
+        fee_source="https://kalshi.com/fee-schedule",
+        fee_rounding="KALSHI_BALANCE",
+        fee_status="VERIFIED_UPPER_BOUND",
+        fee_observed_at=now.isoformat(),
+        fee_valid_until=min(CFB_KALSHI_FEE_EXPIRES, observed + timedelta(seconds=60)).isoformat(),
+        fee_buffer_per_contract=0,
+        fee_balance_precision=0.01,
+    )
+    return replace(market, mechanics=mechanics, original_metadata={
+        **market.original_metadata,
+        "fee_provenance": {
+            "schedule": "https://kalshi.com/fee-schedule",
+            "reviewed_at": CFB_KALSHI_FEE_REVIEWED.isoformat(),
+            "review_expires": CFB_KALSHI_FEE_EXPIRES.isoformat(),
+            "verified_series": sid,
+            "effective_multiplier": str(m),
+            "fee_type": kind,
+            "status": "VERIFIED_UPPER_BOUND",
+            "scope": "CFB quadratic taker entry; no rebates or waivers",
+        },
+    })
 
 def _dispatch_eligible_buy_alert(
     dispatcher,
@@ -170,6 +280,32 @@ def _scope_pmus(client: PolymarketUSPublicClient, games) -> tuple[list[dict], di
     }
 
 
+
+def _unique_kalshi_discoveries(rows: list[dict]) -> tuple[list[dict], int, int]:
+    """Deduplicate identical contracts and fail closed on conflicting identities.
+
+    A ticker is the contract identity, not an event or selected team. A conflict
+    across discovery paths disqualifies that ticker from acquisition entirely.
+    """
+    selected: dict[str, dict] = {}
+    conflicts: set[str] = set()
+    duplicates = 0
+    for row in rows:
+        ticker = str(row.get("ticker") or "").strip()
+        if not ticker:
+            continue
+        if ticker in conflicts:
+            continue
+        previous = selected.get(ticker)
+        if previous is None:
+            selected[ticker] = row
+        elif previous == row:
+            duplicates += 1
+        else:
+            conflicts.add(ticker)
+            selected.pop(ticker, None)
+    return list(selected.values()), duplicates, len(conflicts)
+
 def _scope_kalshi(client: KalshiPublicClient) -> tuple[list[dict], dict]:
     """Reserve Kalshi's existing per-client request budget for executable books.
 
@@ -186,6 +322,12 @@ def _scope_kalshi(client: KalshiPublicClient) -> tuple[list[dict], dict]:
         item for item in series
         if str(item.get("ticker") or "").upper() in {"KXNCAAFGAME", "KXCFBGAME"}
     ]
+    # The /series first page is not an exhaustive index. If no CFB series
+    # appears there, query the two known full-game series directly rather than
+    # incorrectly reporting complete coverage and zero available markets.
+    direct_series_fallback = not cfb_series
+    if direct_series_fallback:
+        cfb_series = [{"ticker": ticker} for ticker in ("KXNCAAFGAME", "KXCFBGAME")]
     rows: list[dict] = []
     failures: list[str] = []
     budget_reached = False
@@ -195,6 +337,15 @@ def _scope_kalshi(client: KalshiPublicClient) -> tuple[list[dict], dict]:
             break
         sid = str(series_row.get("ticker") or series_row.get("id") or "")
         try:
+            # Direct-series fallback lacks fee metadata; retrieve its live series document.
+            if not series_row.get("fee_type") or series_row.get("fee_multiplier") is None:
+                if client.request_count + 1 >= discovery_budget:
+                    budget_reached = True
+                    break
+                series_row = client.series(sid)
+                if series_row.get("ticker") != sid:
+                    failures.append("SERIES_METADATA_MISMATCH")
+                    continue
             events = list(client.events_page(series_ticker=sid, limit=100).get("events", []))
             local_today = utcnow().astimezone(ZoneInfo("America/New_York")).date()
 
@@ -243,16 +394,22 @@ def _scope_kalshi(client: KalshiPublicClient) -> tuple[list[dict], dict]:
             failures.append(type(exc).__name__)
         if budget_reached:
             break
+    # A contract discovered by multiple paths must only be scored once.
+    # Conflicting discovery metadata is excluded rather than guessed.
+    rows, duplicate_contracts, conflicting_contracts = _unique_kalshi_discoveries(rows)
     # Deliberately report partial coverage, even if the first page appeared complete.
     # Uninspected event pages and scopes must never be counted as complete.
     return rows, {
-        "state": "PARTIAL" if budget_reached or failures or cfb_series else "COMPLETE",
-        "reason": "bounded discovery reserves public requests for executable books",
+        "state": "PARTIAL" if budget_reached or failures or direct_series_fallback or cfb_series else "COMPLETE",
+        "reason": "bounded discovery with direct known-series fallback and reserved book budget",
+        "direct_series_fallback": direct_series_fallback,
         "series_pages": coverage.pages,
         "cfb_series": len(cfb_series),
         "discovery_requests": client.request_count,
         "reserved_book_requests": max(0, client.max_requests - client.request_count),
         "failed_scopes": dict(Counter(failures)),
+        "duplicate_contracts_skipped": duplicate_contracts,
+        "conflicting_contracts_excluded": conflicting_contracts,
     }
 
 def _scan(*, alert_dispatcher=None) -> dict:
@@ -271,6 +428,14 @@ def _scan(*, alert_dispatcher=None) -> dict:
     try:
         pmus_rows, coverage = _scope_pmus(pmus_client, games)
         result["venues"]["PMUS"] = {"coverage": coverage, "discovered": len(pmus_rows)}
+    except (PolymarketUSRateLimit, PolymarketUSDiscoveryFailure) as exc:
+        # Provider outage/rate limit must not suppress the independent Kalshi lane.
+        # Never turn unavailable PMUS quotes into fabricated or cached BUYs.
+        pmus_rows = []
+        result["venues"]["PMUS"] = {
+            "coverage": {"state": "UNAVAILABLE", "reason": "provider_discovery_failure", "error_type": type(exc).__name__},
+            "discovered": 0,
+        }
     finally:
         pmus_client.close()
     kalshi_client = KalshiPublicClient()
@@ -283,6 +448,12 @@ def _scan(*, alert_dispatcher=None) -> dict:
 
     statuses: dict[str, Counter] = {"PMUS": Counter(), "KALSHI": Counter()}
     scored: list[dict] = []
+    result["scoring_sqlite_errors"] = Counter()
+    # One client across all PMUS public books preserves the per-minute meter.
+    pmus_book_client = PolymarketUSPublicClient(timeout_seconds=8)
+    pmus_book_limit = 12
+    pmus_book_count = 0
+    pmus_provider_limited = False
     for venue_name, raw_rows in (("PMUS", pmus_rows), ("KALSHI", kalshi_rows)):
         for raw in raw_rows:
             event = raw.get("_discovery_event") if venue_name == "KALSHI" else None
@@ -305,19 +476,22 @@ def _scan(*, alert_dispatcher=None) -> dict:
                 continue
             try:
                 if venue_name == "PMUS":
-                    client = PolymarketUSPublicClient(timeout_seconds=8)
-                    try:
-                        book = client.book(raw["slug"])
-                    finally:
-                        client.close()
+                    if pmus_provider_limited:
+                        statuses[venue_name]["ACQUISITION_PROVIDER_RATE_LIMIT"] += 1
+                        continue
+                    if pmus_book_count >= pmus_book_limit:
+                        statuses[venue_name]["ACQUISITION_BUDGET_EXHAUSTED"] += 1
+                        continue
+                    pmus_book_count += 1
+                    book = pmus_book_client.book(raw["slug"])
                     market = normalize_pmus(raw, book, utcnow().isoformat())
-                    market = attach_fees(market, utcnow())
+                    market = _attach_cfb_pmus_fees(market, utcnow())
                 else:
                     if kalshi_client.request_count >= kalshi_client.max_requests:
                         statuses[venue_name]["ACQUISITION_BUDGET_EXHAUSTED"] += 1
                         continue
                     book = kalshi_client.book(raw["ticker"])
-                    market = attach_fees(normalize_kalshi(raw, book, utcnow().isoformat(), event=event), utcnow(), event=event, series=series)
+                    market = _attach_cfb_kalshi_fees(normalize_kalshi(raw, book, utcnow().isoformat(), event=event), utcnow(), event=event, series=series)
                 statuses[venue_name]["EXECUTABLE_BOOK"] += 1
                 evidence = CFBEvidenceProvider(lambda games=games: games).assess(market)
                 if evidence is None:
@@ -377,6 +551,16 @@ def _scan(*, alert_dispatcher=None) -> dict:
                             statuses[venue_name]["ALERT_ERROR"] += 1
             except Exception as exc:
                 statuses[venue_name][f"SCORING_{type(exc).__name__}"] += 1
+                if venue_name == "PMUS" and type(exc).__name__ == "PolymarketUSRateLimit":
+                    pmus_provider_limited = True
+                if type(exc).__name__ == "OperationalError":
+                    # SQLite symbolic error names contain no query or secrets.
+                    code = getattr(exc, "sqlite_errorname", None) or "UNCLASSIFIED"
+                    result["scoring_sqlite_errors"][str(code)[:48]] += 1
+    pmus_book_client.close()
+    result["scoring_sqlite_errors"] = dict(result["scoring_sqlite_errors"])
+    result["venues"]["PMUS"]["book_request_budget"] = pmus_book_limit
+    result["venues"]["PMUS"]["book_requests_made"] = pmus_book_count
     for venue, data in result["venues"].items():
         counts = statuses[venue]
         result["venues"][venue].update({"eligible": counts["ELIGIBLE_MONEYLINE"], "mapped": counts["MAPPED"], "evidence": counts["EVIDENCE"], "model_probability": counts["EVIDENCE"], "executable_book": counts["EXECUTABLE_BOOK"], "fee": sum(1 for row in scored if row["venue"] == venue and row["fee_status"] in {"VERIFIED_UPPER_BOUND", "VERIFIED_SCHEDULE", "REVIEWED"}), "edge": sum(1 for row in scored if row["venue"] == venue and row["raw_edge"] is not None), "economics": sum(1 for row in scored if row["venue"] == venue and row["net_ev_25"] is not None), "fully_scored_sides": counts["FULLY_SCORED_SIDES"], "BUY": counts["BUY"], "WATCH": counts["WATCH"], "PASS": counts["PASS"], "status_counts": dict(counts)})
