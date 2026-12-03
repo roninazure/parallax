@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 900,
   "games": [],
-  "generated_at": "2026-12-03T20:55:28.161783+00:00",
+  "generated_at": "2026-12-03T22:55:27.823304+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -18,9 +18,23 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "2811879",
-      "matchup": "Jacksonville State at Liberty",
-      "resolution_time": "2026-12-04T23:00:00+00:00",
+      "market_id": "2811881",
+      "matchup": "San Diego State at Boise State",
+      "resolution_time": "2026-12-05T01:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3053744",
+      "matchup": "North Dakota State at New Mexico",
+      "resolution_time": "2026-12-05T02:00:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -33,35 +47,49 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3043480",
-      "matchup": "North Texas at UTSA",
-      "resolution_time": "2026-12-06T01:00:00+00:00",
+      "market_id": "3043472",
+      "matchup": "Louisiana Tech at Georgia Southern",
+      "resolution_time": "2026-12-05T00:00:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
     {
-      "contract_side": "NO",
+      "contract_side": "YES",
       "failed_gates": [
         "fees_unknown",
         "risk_reward"
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3005074",
-      "matchup": "Toledo at Buffalo",
+      "market_id": "2984371",
+      "matchup": "Texas Tech at Utah",
+      "resolution_time": "2026-12-05T01:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "2811883",
+      "matchup": "Wake Forest at Miami",
       "resolution_time": "2026-12-05T17:00:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-03T20:55:07.576926+00:00",
+  "source_feed_generated_at": "2026-12-03T22:54:50.534058+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
     "games": 0,
-    "pass": 3,
-    "research_candidates": 3,
-    "watch": 3
+    "pass": 5,
+    "research_candidates": 5,
+    "watch": 5
   }
 }
