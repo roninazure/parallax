@@ -8,7 +8,71 @@
       "home_team": "LA",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-04T01:15:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
+      "status": "WATCH"
+    },
+    {
+      "away_team": "CIN",
+      "game_id": "2026_13_CIN_CLE",
+      "home_team": "CLE",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-06T18:00:00+00:00",
+      "status": "WATCH"
+    },
+    {
+      "away_team": "DET",
+      "game_id": "2026_13_DET_ATL",
+      "home_team": "ATL",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-06T18:00:00+00:00",
+      "status": "WATCH"
+    },
+    {
+      "away_team": "GB",
+      "game_id": "2026_13_GB_NO",
+      "home_team": "NO",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-06T18:00:00+00:00",
+      "status": "WATCH"
+    },
+    {
+      "away_team": "JAX",
+      "game_id": "2026_13_JAX_CHI",
+      "home_team": "CHI",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-06T18:00:00+00:00",
+      "status": "WATCH"
+    },
+    {
+      "away_team": "LAC",
+      "game_id": "2026_13_LAC_TB",
+      "home_team": "TB",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-06T18:00:00+00:00",
+      "status": "WATCH"
+    },
+    {
+      "away_team": "SF",
+      "game_id": "2026_13_SF_NYG",
+      "home_team": "NYG",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-06T18:00:00+00:00",
+      "status": "WATCH"
+    },
+    {
+      "away_team": "WAS",
+      "game_id": "2026_13_WAS_TEN",
+      "home_team": "TEN",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-06T18:00:00+00:00",
+      "status": "WATCH"
+    },
+    {
+      "away_team": "MIA",
+      "game_id": "2026_13_MIA_DEN",
+      "home_team": "DEN",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-06T21:05:00+00:00",
+      "status": "WATCH"
     },
     {
       "away_team": "PHI",
@@ -43,70 +107,6 @@
       "status": "WATCH"
     },
     {
-      "away_team": "CIN",
-      "game_id": "2026_13_CIN_CLE",
-      "home_team": "CLE",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-06T18:00:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
-    },
-    {
-      "away_team": "DET",
-      "game_id": "2026_13_DET_ATL",
-      "home_team": "ATL",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-06T18:00:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
-    },
-    {
-      "away_team": "GB",
-      "game_id": "2026_13_GB_NO",
-      "home_team": "NO",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-06T18:00:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
-    },
-    {
-      "away_team": "JAX",
-      "game_id": "2026_13_JAX_CHI",
-      "home_team": "CHI",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-06T18:00:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
-    },
-    {
-      "away_team": "LAC",
-      "game_id": "2026_13_LAC_TB",
-      "home_team": "TB",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-06T18:00:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
-    },
-    {
-      "away_team": "SF",
-      "game_id": "2026_13_SF_NYG",
-      "home_team": "NYG",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-06T18:00:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
-    },
-    {
-      "away_team": "WAS",
-      "game_id": "2026_13_WAS_TEN",
-      "home_team": "TEN",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-06T18:00:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
-    },
-    {
-      "away_team": "MIA",
-      "game_id": "2026_13_MIA_DEN",
-      "home_team": "DEN",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-06T21:05:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
-    },
-    {
       "away_team": "DAL",
       "game_id": "2026_13_DAL_SEA",
       "home_team": "SEA",
@@ -123,11 +123,274 @@
       "status": "WATCH"
     }
   ],
-  "generated_at": "2026-12-03T14:18:59.485319+00:00",
+  "generated_at": "2026-12-03T14:20:05.063532+00:00",
   "lane": "NFL",
-  "market_coverage": {},
+  "market_coverage": {
+    "KALSHI": "PARTIAL",
+    "PMUS": "COMPLETE"
+  },
   "read_only": true,
   "research_candidates": [
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "2698589",
+      "market_title": "Who will win in the upcoming football event Kansas City Chiefs vs Los Angeles Rams scheduled for December 4, 2026 at 1:15 AM UTC?",
+      "resolution_time": "2026-12-04T01:15:00+00:00",
+      "sport": "NFL",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC03KCLAR-KC",
+      "market_title": "Kansas City wins",
+      "resolution_time": "2026-12-04T01:15:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC03KCLAR-LAR",
+      "market_title": "Los Angeles R wins",
+      "resolution_time": "2026-12-04T01:15:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "2798893",
+      "market_title": "Who will win in the upcoming football event Cincinnati Bengals vs Cleveland Browns scheduled for December 6, 2026 at 6:00 PM UTC?",
+      "resolution_time": "2026-12-06T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "liquidity",
+        "fees_unknown",
+        "edge",
+        "nfl_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "2798892",
+      "market_title": "Who will win in the upcoming football event Detroit Lions vs Atlanta Falcons scheduled for December 6, 2026 at 6:00 PM UTC?",
+      "resolution_time": "2026-12-06T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "liquidity",
+        "fees_unknown",
+        "nfl_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "2798888",
+      "market_title": "Who will win in the upcoming football event Green Bay Packers vs New Orleans Saints scheduled for December 6, 2026 at 6:00 PM UTC?",
+      "resolution_time": "2026-12-06T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "edge",
+        "nfl_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "2798890",
+      "market_title": "Who will win in the upcoming football event Jacksonville Jaguars vs Chicago Bears scheduled for December 6, 2026 at 6:00 PM UTC?",
+      "resolution_time": "2026-12-06T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "2798891",
+      "market_title": "Who will win in the upcoming football event Los Angeles Chargers vs Tampa Bay Buccaneers scheduled for December 6, 2026 at 6:00 PM UTC?",
+      "resolution_time": "2026-12-06T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "edge",
+        "nfl_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "2798889",
+      "market_title": "Who will win in the upcoming football event San Francisco 49ers vs New York Giants scheduled for December 6, 2026 at 6:00 PM UTC?",
+      "resolution_time": "2026-12-06T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "liquidity",
+        "fees_unknown",
+        "edge",
+        "nfl_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC06SFNYG-NYG",
+      "market_title": "New York G wins",
+      "resolution_time": "2026-12-06T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "edge",
+        "nfl_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC06SFNYG-SF",
+      "market_title": "San Francisco wins",
+      "resolution_time": "2026-12-06T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "liquidity",
+        "fees_unknown",
+        "edge",
+        "nfl_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "2798887",
+      "market_title": "Who will win in the upcoming football event Washington Commanders vs Tennessee Titans scheduled for December 6, 2026 at 6:00 PM UTC?",
+      "resolution_time": "2026-12-06T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "liquidity",
+        "fees_unknown",
+        "edge",
+        "nfl_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC06WASTEN-TEN",
+      "market_title": "Tennessee wins",
+      "resolution_time": "2026-12-06T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "edge",
+        "nfl_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC06WASTEN-WAS",
+      "market_title": "Washington wins",
+      "resolution_time": "2026-12-06T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "2798895",
+      "market_title": "Who will win in the upcoming football event Miami Dolphins vs Denver Broncos scheduled for December 6, 2026 at 9:05 PM UTC?",
+      "resolution_time": "2026-12-06T21:05:00+00:00",
+      "sport": "NFL",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC06MIADEN-DEN",
+      "market_title": "Denver wins",
+      "resolution_time": "2026-12-06T21:05:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC06MIADEN-MIA",
+      "market_title": "Miami wins",
+      "resolution_time": "2026-12-06T21:05:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
     {
       "contract_side": "YES",
       "failed_gates": [
@@ -147,6 +410,38 @@
     {
       "contract_side": "NO",
       "failed_gates": [
+        "fees_unknown",
+        "edge",
+        "nfl_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC06PHIARI-ARI",
+      "market_title": "Arizona wins",
+      "resolution_time": "2026-12-06T21:05:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "edge",
+        "nfl_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC06PHIARI-PHI",
+      "market_title": "Philadelphia wins",
+      "resolution_time": "2026-12-06T21:05:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
         "liquidity",
         "fees_unknown",
         "risk_reward"
@@ -158,6 +453,34 @@
       "resolution_time": "2026-12-06T21:25:00+00:00",
       "sport": "NFL",
       "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC06BUFNE-BUF",
+      "market_title": "Buffalo wins",
+      "resolution_time": "2026-12-06T21:25:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC06BUFNE-NE",
+      "market_title": "New England wins",
+      "resolution_time": "2026-12-06T21:25:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
     },
     {
       "contract_side": "NO",
@@ -219,45 +542,16 @@
       "resolution_time": "2026-12-11T01:15:00+00:00",
       "sport": "NFL",
       "venue": "PMUS"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "liquidity",
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC10MINNE-MIN",
-      "market_title": "Minnesota wins",
-      "resolution_time": "2026-12-11T01:15:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC10MINNE-NE",
-      "market_title": "New England wins",
-      "resolution_time": "2026-12-11T01:15:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-03T14:18:57.147398+00:00",
+  "source_feed_generated_at": "2026-12-03T14:19:06.977699+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
     "games": 15,
-    "pass": 8,
-    "research_candidates": 8,
-    "watch": 8
+    "pass": 27,
+    "research_candidates": 27,
+    "watch": 27
   }
 }
