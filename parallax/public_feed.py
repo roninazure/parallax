@@ -55,6 +55,9 @@ PUBLIC_PLAY_FIELDS = (
     "contract_url",
     "retail_examples",
     "publication_eligible",
+    "fee_scope",
+    "account_specific_costs",
+    "intermediary_costs",
 )
 RETAIL_FIELDS = (
     "stake",
@@ -555,7 +558,8 @@ def _cfb_buy_source_eligible(row: Mapping[str, Any], now: datetime) -> bool:
         or row.get("failed_gates") not in ([], ())
         or row.get("cfb_safety") is not True
         or row.get("fee_status")
-        not in {"REVIEWED", "VERIFIED_SCHEDULE", "VERIFIED_UPPER_BOUND"}
+        not in {"REVIEWED", "VERIFIED_SCHEDULE", "VERIFIED_UPPER_BOUND", "EXCHANGE_ONLY_ACCOUNT_UNKNOWN"}
+        or (row.get("fee_status") == "EXCHANGE_ONLY_ACCOUNT_UNKNOWN" and not _direct_fee_scope(row))
         or row.get("evidence_source") != "CollegeFootballData"
         or row.get("evidence_model_version") != CFB_MODEL_VERSION
         or row.get("evidence_validation_status") != "CALIBRATED"
@@ -879,6 +883,12 @@ def _eligible_mlb_buy_indexes(
     }
 
 
+def _direct_fee_scope(row):
+    return (row.get("fee_scope") == "STANDARD_DIRECT_EXCHANGE_TAKER"
+            and row.get("account_specific_costs") == "UNKNOWN"
+            and row.get("intermediary_costs") == "UNKNOWN")
+
+
 def _public_play(row: Mapping[str, Any], lane: str) -> dict[str, Any] | None:
     action = _action(row)
     if action is None:
@@ -970,6 +980,9 @@ def _public_play(row: Mapping[str, Any], lane: str) -> dict[str, Any] | None:
         public["retail_examples"] = examples
     if action == "BUY" and row.get("publication_eligible") is True:
         public["publication_eligible"] = True
+        if lane in {"nfl", "cfb"} and _direct_fee_scope(row):
+            for key in ("fee_scope", "account_specific_costs", "intermediary_costs"):
+                public[key] = row[key]
 
     # Defense in depth: the returned keys are fixed even if this function changes.
     allowed = {"signal_id", *PUBLIC_PLAY_FIELDS}

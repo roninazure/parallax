@@ -145,7 +145,7 @@ def qualify(
         == "UNKNOWN: intermediary and account charges are not bounded"
         and (
             market.venue.value == "POLYMARKET"
-            or market.original_metadata.get("fee_provenance", {}).get("verified_series") == "KXNFLGAME"
+            or market.original_metadata.get("fee_provenance", {}).get("verified_series") in {"KXNFLGAME", "KXNCAAFGAME"}
         )
     )
     fees_known = bool(

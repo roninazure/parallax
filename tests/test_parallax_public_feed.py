@@ -1348,3 +1348,37 @@ def test_explicit_synthetic_certified_league_buy_passes_feed_gate(lane):
     assert public["summary"]["buy"] == 1
     assert public["buy_publication_eligible"] is True
     assert public["plays"][0]["action"] == "BUY"
+
+
+def test_scoped_cfb_certificate_survives_customer_publication(tmp_path):
+    from deploy.publisher import parallax_customer_publisher as publisher
+
+    payload = json.loads(completed_cfb_stdout())
+    row = eligible_cfb_buy()
+    row.update(publisher.FOOTBALL_SCOPE, fee_status="EXCHANGE_ONLY_ACCOUNT_UNKNOWN")
+    payload["rows"] = [row]
+    source = sanitize_completed_scan("cfb", json.dumps(payload), generated_at=NOW)
+    customer = publisher.build("cfb", source, tmp_path / "absent.db", NOW)
+    assert customer["summary"] == {"buy": 1}
+    assert publisher.has_football_scope(customer["plays"][0])
+    del source["plays"][0]["account_specific_costs"]
+    with pytest.raises(ValueError, match="fee certificate"):
+        publisher.build("cfb", source, tmp_path / "absent.db", NOW)
+    row["intermediary_costs"] = 0
+    assert sanitize_completed_scan("cfb", json.dumps(payload), generated_at=NOW)["summary"]["buy"] == 0
+
+
+def test_scoped_nfl_certificate_survives_customer_publication(tmp_path):
+    from deploy.publisher import parallax_customer_publisher as publisher
+
+    row = eligible_nfl_buy()
+    row.update(publisher.FOOTBALL_SCOPE, matchup="Arizona Cardinals at New York Giants",
+               game_start="2026-09-27T17:00:00+00:00")
+    payload = incremental_nfl_game(row)
+    payload["slate"]["dates"][0]["games"][0].update(date="2026-09-27",
+        schedule_status="SCHEDULED", start_time=row["game_start"])
+    row["market_id"] = "KXNFLGAME-26SEP27ARINYG-ARI"
+    source = sanitize_completed_scan("nfl", json.dumps(payload), generated_at=NOW)
+    customer = publisher.build("nfl", source, tmp_path / "absent.db", NOW)
+    assert customer["summary"] == {"buy": 1}
+    assert publisher.has_football_scope(customer["plays"][0])

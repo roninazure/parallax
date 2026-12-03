@@ -14,14 +14,28 @@ KALSHI_ROUNDING = "https://docs.kalshi.com/getting_started/fee_rounding"
 # Fixed review window: refreshing books must not renew a static policy review.
 REVIEWED_AT = "2026-10-16T04:39:00+00:00"
 REVIEW_EXPIRES = "2026-11-15T04:39:00+00:00"
-PMUS_FOOTBALL_REVIEWED_AT = "2026-11-22T14:12:00+00:00"
-PMUS_FOOTBALL_REVIEW_EXPIRES = "2026-11-29T14:12:00+00:00"
-KALSHI_NFL_REVIEWED_AT = "2026-11-22T16:25:00+00:00"
-KALSHI_NFL_REVIEW_EXPIRES = "2026-11-29T16:25:00+00:00"
-PMUS_STANDARD_EFFECTIVE = "2026-11-14T05:00:00+00:00"
+PMUS_FOOTBALL_REVIEWED_AT = "2026-12-02T23:03:00+00:00"
+PMUS_FOOTBALL_REVIEW_EXPIRES = "2026-12-09T23:03:00+00:00"
+KALSHI_NFL_REVIEWED_AT = "2026-12-02T23:03:00+00:00"
+KALSHI_NFL_REVIEW_EXPIRES = "2026-12-09T23:03:00+00:00"
+PMUS_STANDARD_EFFECTIVE = "2026-11-26T02:45:00+00:00"
 REVIEW_WARNING_LEAD = timedelta(days=14)
 _expiry_warning_emitted = False
 logger = logging.getLogger(__name__)
+
+
+def _pmus_standard_fee_supported(market):
+    raw = market.original_metadata.get("market", {})
+    if not isinstance(raw, dict):
+        return False
+    for name, value in raw.items():
+        if "fee" not in name.casefold() or value is None:
+            continue
+        if name != "feeCoefficient" or isinstance(value, bool):
+            return False
+        if number(value) not in (0.0695, 0.09, 0.10, 0.11):
+            return False
+    return True
 
 
 def attach_fees(market: NormalizedMarket, now: datetime, *, event=None, series=None, football=False):
@@ -82,7 +96,9 @@ def attach_fees(market: NormalizedMarket, now: datetime, *, event=None, series=N
                 )
             ).casefold()
             if pmus_football and now < timestamp(PMUS_STANDARD_EFFECTIVE):
-                reason = "November 14 standard schedule not yet effective"
+                reason = "November 25 standard schedule not yet effective"
+            elif pmus_football and not _pmus_standard_fee_supported(market):
+                reason = "Unsupported contract fee coefficient or fee override"
             elif "table tennis" in scope_text or (pmus_football and "combo" in scope_text):
                 reason = (
                     "Market-specific fee curve is not enabled"
@@ -92,12 +108,12 @@ def attach_fees(market: NormalizedMarket, now: datetime, *, event=None, series=N
             else:
                 mechanics = replace(
                     mechanics,
-                    fee_rate=0.095 if pmus_football else 0.0695,
+                    fee_rate=0.11 if pmus_football else 0.0695,
                     fee_rounding="HALF_EVEN",
                     fee_status="EXCHANGE_ONLY_ACCOUNT_UNKNOWN" if pmus_football else "VERIFIED_UPPER_BOUND",
                     fee_valid_until=expires.isoformat(),
                 )
-                reason = "Standard straight app-tier ceiling 0.095; no rebates; account costs unknown" if pmus_football else "Standard taker theta 0.0695; half-even cumulative order cap; maker rebate recorded separately"
+                reason = "Standard straight app-tier ceiling 0.11; no rebates; account costs unknown" if pmus_football else "Standard taker theta 0.0695; half-even cumulative order cap; maker rebate recorded separately"
         elif kalshi_nfl:
             raw = market.original_metadata.get("market", {})
             observed = timestamp(market.data_timestamp)
@@ -225,3 +241,14 @@ def attach_fees(market: NormalizedMarket, now: datetime, *, event=None, series=N
         mechanics=mechanics,
         original_metadata={**market.original_metadata, "fee_provenance": proof},
     )
+
+
+def football_fee_scope(market):
+    """Export only the reference-execution claim supported by fee provenance."""
+    proof = getattr(market, "original_metadata", {}).get("fee_provenance", {})
+    if (getattr(getattr(market, "mechanics", None), "fee_status", None) != "EXCHANGE_ONLY_ACCOUNT_UNKNOWN"
+            or proof.get("status") != market.mechanics.fee_status
+            or proof.get("account_costs") != "UNKNOWN: intermediary and account charges are not bounded"):
+        return {}
+    return {"fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+            "account_specific_costs": "UNKNOWN", "intermediary_costs": "UNKNOWN"}

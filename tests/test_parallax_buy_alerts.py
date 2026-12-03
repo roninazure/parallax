@@ -157,7 +157,7 @@ def test_pmus_football_buy_keeps_original_format_and_discloses_account_costs(tmp
     assert f"Sport: {sport}" in message
     assert "Model probability: 61.0%" in message
     assert "Edge: 17.0 pp" in message
-    assert "standard 0.095 ceiling" in message
+    assert "standard 0.11 ceiling" in message
     assert "Intermediary/account charges are unknown" in message
     assert "All-in profitability and executable return are not certified" in message
     assert alert_dispatcher.status()["sent"] == 1

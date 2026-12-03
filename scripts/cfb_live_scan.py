@@ -18,7 +18,7 @@ from parallax.cfb import MODEL_VERSION, VALIDATION_ECE, VALIDATION_REFERENCE, CF
 from parallax.discovery import MAX_ACTIVE_MARKETS_PER_VENUE, paginate, paginate_collection
 from parallax.economics import retail_example
 from parallax.engine import qualify
-from parallax.fees import attach_fees
+from parallax.fees import attach_fees, football_fee_scope
 from parallax.inbox import default_inbox_store
 from parallax.models import Action, Side, Venue, utcnow
 from parallax.normalization import normalize_kalshi, normalize_pmus
@@ -28,46 +28,21 @@ from parallax.track_record import TrackRecord
 CFB_MARKET_DISCOVERY_LIMIT = 1_000
 PROSPECTIVE_DB = Path("data/parallax-commercial/prospective.sqlite")
 
-# Reviewed directly against https://docs.polymarket.us/fees on 2026-11-22.
-# Effective 2026-11-14: tier 1 has the highest taker coefficient (0.095).
-# Exclude API/onboarding rebates to produce an account-independent upper bound.
-# Short-lived CFB-only policy: do not mutate the NFL/global fee schedule.
-CFB_PMUS_FEE_REVIEWED = datetime.fromisoformat("2026-11-22T00:00:00+00:00")
-CFB_PMUS_FEE_EXPIRES = datetime.fromisoformat("2026-11-29T00:00:00+00:00")
+# Independent deadlines are read by the deployed football fee monitor.
+CFB_PMUS_FEE_REVIEWED = datetime.fromisoformat("2026-12-02T23:03:00+00:00")
+CFB_PMUS_FEE_EXPIRES = datetime.fromisoformat("2026-12-09T23:03:00+00:00")
 
 
 def _attach_cfb_pmus_fees(market, now):
-    """Apply a documented worst-tier CFB-only taker fee; expire closed."""
-    if not CFB_PMUS_FEE_REVIEWED <= now < CFB_PMUS_FEE_EXPIRES:
-        return attach_fees(market, now)
-    source = "https://docs.polymarket.us/fees"
-    mechanics = replace(
-        market.mechanics,
-        fee_rate=0.095,
-        fee_source=source,
-        fee_rounding="HALF_EVEN",
-        fee_status="VERIFIED_UPPER_BOUND",
-        fee_observed_at=now.isoformat(),
-        fee_valid_until=CFB_PMUS_FEE_EXPIRES.isoformat(),
-        fee_buffer_per_contract=0,
-    )
-    provenance = {
-        "schedule": source,
-        "reviewed_at": CFB_PMUS_FEE_REVIEWED.isoformat(),
-        "review_expires": CFB_PMUS_FEE_EXPIRES.isoformat(),
-        "reason": "2026-11-14 tier-1 taker theta 0.095; excludes API and onboarding rebates",
-        "status": "VERIFIED_UPPER_BOUND",
-        "scope": "CFB full-game standard taker entry; no rebates assumed",
-    }
-    return replace(market, mechanics=mechanics,
-                   original_metadata={**market.original_metadata, "fee_provenance": provenance})
-
+    if CFB_PMUS_FEE_REVIEWED <= now < CFB_PMUS_FEE_EXPIRES:
+        return attach_fees(market, now, football=True)
+    return attach_fees(market, now)
 
 
 # Independent, expiring CFB-only Kalshi review. Never refresh this date from a quote.
-# Source: https://kalshi.com/fee-schedule, reviewed 2026-11-24.
-CFB_KALSHI_FEE_REVIEWED = datetime.fromisoformat("2026-11-24T00:00:00+00:00")
-CFB_KALSHI_FEE_EXPIRES = datetime.fromisoformat("2026-12-01T00:00:00+00:00")
+# Source: https://kalshi.com/fee-schedule, reviewed 2026-12-02.
+CFB_KALSHI_FEE_REVIEWED = datetime.fromisoformat("2026-12-02T23:03:00+00:00")
+CFB_KALSHI_FEE_EXPIRES = datetime.fromisoformat("2026-12-09T23:03:00+00:00")
 
 
 def _attach_cfb_kalshi_fees(market, now, *, event, series):
@@ -82,7 +57,7 @@ def _attach_cfb_kalshi_fees(market, now, *, event, series):
     raw = market.original_metadata.get("market") or {}
     sid = (series or {}).get("ticker")
     eid = (event or {}).get("event_ticker") or (event or {}).get("ticker")
-    if not sid or sid not in {"KXNCAAFGAME", "KXCFBGAME"}:
+    if sid != "KXNCAAFGAME" or (event or {}).get("series_ticker") != sid:
         return fallback
     if not eid or market.event != eid or raw.get("event_ticker") != eid:
         return fallback
@@ -107,7 +82,7 @@ def _attach_cfb_kalshi_fees(market, now, *, event, series):
         if isinstance(multiplier, bool):
             return fallback
         m = Decimal(str(multiplier))
-        if not m.is_finite() or m < 0 or m > 10:
+        if not m.is_finite() or m != 1:
             return fallback
     except (TypeError, ValueError, ArithmeticError):
         return fallback
@@ -118,7 +93,7 @@ def _attach_cfb_kalshi_fees(market, now, *, event, series):
         fee_rate=float(Decimal("0.07") * m),
         fee_source="https://kalshi.com/fee-schedule",
         fee_rounding="KALSHI_BALANCE",
-        fee_status="VERIFIED_UPPER_BOUND",
+        fee_status="EXCHANGE_ONLY_ACCOUNT_UNKNOWN",
         fee_observed_at=now.isoformat(),
         fee_valid_until=min(CFB_KALSHI_FEE_EXPIRES, observed + timedelta(seconds=60)).isoformat(),
         fee_buffer_per_contract=0,
@@ -133,7 +108,8 @@ def _attach_cfb_kalshi_fees(market, now, *, event, series):
             "verified_series": sid,
             "effective_multiplier": str(m),
             "fee_type": kind,
-            "status": "VERIFIED_UPPER_BOUND",
+            "status": "EXCHANGE_ONLY_ACCOUNT_UNKNOWN",
+            "account_costs": "UNKNOWN: intermediary and account charges are not bounded",
             "scope": "CFB quadratic taker entry; no rebates or waivers",
         },
     })
@@ -529,6 +505,7 @@ def _scan(*, alert_dispatcher=None) -> dict:
                         and evidence_certified
                     )
                     row = {"venue": venue_name, "market_id": market.venue_market_id, "matchup": f"{mapping.game.away_team} at {mapping.game.home_team}", "game_id": mapping.game.game_id, "away_team": mapping.game.away_team, "home_team": mapping.game.home_team, "selected_team": selected_team, "economic_key": f"CFB:{mapping.game.game_id}:{_canonical_team(selected_team)}" if selected_team else None, "kickoff_utc": mapping.game.kickoff, "game_start": mapping.game.kickoff, "side": side.value, "cfb_v1_probability": play.model_probability, "executable_price": play.executable_price, "raw_edge": play.edge_points, "cfb_safety": cfb_safety, "fee": play.fees_estimate, "fee_status": market.mechanics.fee_status, "net_ev_25": play.expected_value, "expected_return": play.expected_return, **example_rows, "max_loss": play.retail_examples[1].maximum_loss, "payout": play.retail_examples[1].estimated_payout_if_correct, "liquidity": play.executable_size, "verdict": play.suggested_action.value, "failed_gates": list(play.verdict.failed_gates), "mapping_status": mapping.status, "acquisition_status": "ACQUIRED", "market_status": market.status, "data_freshness": play.data_freshness, "status": play.status, "updated_at": play.updated_at, "expires_at": play.expires_at, "evidence_source": play.evidence.source if play.evidence else None, "evidence_model_version": play.evidence.model_version if play.evidence else None, "evidence_validation_status": play.evidence.validation_status if play.evidence else None, "evidence_validation_reference": play.evidence.validation_reference if play.evidence else None, "publication_eligible": publication_eligible}
+                    row.update(football_fee_scope(market))
                     scored.append(row)
                     statuses[venue_name]["FULLY_SCORED_SIDES"] += 1
                     statuses[venue_name][play.suggested_action.value] += 1
@@ -563,7 +540,7 @@ def _scan(*, alert_dispatcher=None) -> dict:
     result["venues"]["PMUS"]["book_requests_made"] = pmus_book_count
     for venue, data in result["venues"].items():
         counts = statuses[venue]
-        result["venues"][venue].update({"eligible": counts["ELIGIBLE_MONEYLINE"], "mapped": counts["MAPPED"], "evidence": counts["EVIDENCE"], "model_probability": counts["EVIDENCE"], "executable_book": counts["EXECUTABLE_BOOK"], "fee": sum(1 for row in scored if row["venue"] == venue and row["fee_status"] in {"VERIFIED_UPPER_BOUND", "VERIFIED_SCHEDULE", "REVIEWED"}), "edge": sum(1 for row in scored if row["venue"] == venue and row["raw_edge"] is not None), "economics": sum(1 for row in scored if row["venue"] == venue and row["net_ev_25"] is not None), "fully_scored_sides": counts["FULLY_SCORED_SIDES"], "BUY": counts["BUY"], "WATCH": counts["WATCH"], "PASS": counts["PASS"], "status_counts": dict(counts)})
+        result["venues"][venue].update({"eligible": counts["ELIGIBLE_MONEYLINE"], "mapped": counts["MAPPED"], "evidence": counts["EVIDENCE"], "model_probability": counts["EVIDENCE"], "executable_book": counts["EXECUTABLE_BOOK"], "fee": sum(1 for row in scored if row["venue"] == venue and row["fee_status"] in {"EXCHANGE_ONLY_ACCOUNT_UNKNOWN", "VERIFIED_UPPER_BOUND", "VERIFIED_SCHEDULE", "REVIEWED"}), "edge": sum(1 for row in scored if row["venue"] == venue and row["raw_edge"] is not None), "economics": sum(1 for row in scored if row["venue"] == venue and row["net_ev_25"] is not None), "fully_scored_sides": counts["FULLY_SCORED_SIDES"], "BUY": counts["BUY"], "WATCH": counts["WATCH"], "PASS": counts["PASS"], "status_counts": dict(counts)})
     result["rows"] = sorted(scored, key=lambda row: (row["verdict"] != "BUY", -(row["raw_edge"] or -1)))[:50]
     result["mapping_failure_reasons"] = dict(result["mapping_failure_reasons"])
     return result

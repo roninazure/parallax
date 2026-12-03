@@ -19,7 +19,7 @@ def test_pmus_standard_ceiling_is_exchange_only_and_expires():
     market = demo_inputs(now)[0][0]
     screened = attach_fees(market, now, football=True)
     assert screened.venue == Venue.POLYMARKET
-    assert screened.mechanics.fee_rate == 0.095
+    assert screened.mechanics.fee_rate == 0.11
     assert screened.mechanics.fee_status == "EXCHANGE_ONLY_ACCOUNT_UNKNOWN"
     assert screened.original_metadata["fee_provenance"]["effective_at"] == PMUS_STANDARD_EFFECTIVE
     assert screened.original_metadata["fee_provenance"]["api_promotion_applied"] is False
@@ -40,3 +40,12 @@ def test_exchange_only_status_cannot_bypass_rate_or_expiry():
     assert "fees_unknown" in qualify(
         replace(market, original_metadata={}), Side.YES, now=now
     ).verdict.failed_gates
+
+
+def test_pmus_contract_override_blocks_standard_fee():
+    now = timestamp(PMUS_FOOTBALL_REVIEWED_AT) + timedelta(minutes=1)
+    market = demo_inputs(now)[0][0]
+    for raw in ({"feeCoefficient": 0.12}, {"feeCoefficient": False},
+                {"feeCoefficient": "bad"}, {"fee_override": 0}):
+        changed = replace(market, original_metadata={"market": raw})
+        assert attach_fees(changed, now, football=True).mechanics.fee_rate is None

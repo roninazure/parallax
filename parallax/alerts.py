@@ -1242,10 +1242,11 @@ def _scored_buy_message(item: dict[str, Any]) -> str:
         f"Liquidity: {_format_liquidity(item.get('liquidity'))}",
     ]
     if item.get("actionability") == "MODEL_RECOMMENDATION":
+        series = "KXNCAAFGAME" if item.get("sport") == "CFB" else "KXNFLGAME"
         fee_line = (
-            "Model-based recommendation; Kalshi exchange-fee estimate uses the published KXNFLGAME 1× taker multiplier with conservative balance rounding."
+            f"Model-based recommendation; Kalshi exchange-fee estimate uses the published {series} 1× taker multiplier with conservative balance rounding."
             if item.get("venue") == "KALSHI"
-            else "Model-based recommendation; exchange-fee estimate uses the standard 0.095 ceiling without rebates."
+            else "Model-based recommendation; exchange-fee estimate uses the standard 0.11 ceiling without rebates."
         )
         lines.extend((
             fee_line,

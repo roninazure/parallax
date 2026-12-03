@@ -61,6 +61,14 @@ def venue(value: object) -> str:
     return "POLYMARKET" if result == "PMUS" else result
 
 
+FOOTBALL_SCOPE = {"fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+                  "account_specific_costs": "UNKNOWN", "intermediary_costs": "UNKNOWN"}
+
+
+def has_football_scope(play):
+    return all(play.get(key) == value for key, value in FOOTBALL_SCOPE.items())
+
+
 def read_sources(directory: Path, now: datetime) -> tuple[dict, dict, dict]:
     sources, hashes, health = {}, {}, {}
     for lane in LANES:
@@ -84,6 +92,11 @@ def read_sources(directory: Path, now: datetime) -> tuple[dict, dict, dict]:
                 raise ValueError("source feed stale or future dated")
             if count and feed.get("buy_publication_eligible") is not True:
                 raise ValueError("BUY publication disabled")
+            if lane in {"cfb", "nfl"} and any(
+                isinstance(play, dict) and play.get("action") == "BUY" and not has_football_scope(play)
+                for play in feed["plays"]
+            ):
+                raise ValueError("incomplete football fee certificate")
             sources[lane] = feed
             health[lane] = {"source_state": "FRESH", "source_buy": count, "source_age_seconds": int(age.total_seconds())}
         except (OSError, ValueError, json.JSONDecodeError) as exc:
@@ -192,6 +205,10 @@ def build(lane: str, source: dict, db: Path, now: datetime) -> dict:
             raise ValueError(f"{lane}: certified BUY {market_id} has invalid price/probability")
         customer_play = {"sport": sport, "venue": normalized_venue, "market_id": market_id,
                          "contract_side": side, "matchup": matchup.strip(), "start_time": start, **numeric}
+        if lane in {"nfl", "cfb"}:
+            if not has_football_scope(play):
+                raise ValueError(f"{lane}: incomplete football fee certificate")
+            customer_play.update(FOOTBALL_SCOPE)
         # Forward only upstream-certified CFB identity; never infer from tickers.
         if lane == "cfb":
             selected_team = play.get("selected_team")

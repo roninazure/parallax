@@ -32,7 +32,7 @@ from parallax.discovery import (
 )
 from parallax.economics import retail_example
 from parallax.engine import MAX_AGE_SECONDS, qualify
-from parallax.fees import attach_fees
+from parallax.fees import attach_fees, football_fee_scope
 from parallax.inbox import default_inbox_store
 from parallax.models import Action, Side, timestamp, utcnow
 from parallax.nfl import (
@@ -964,6 +964,7 @@ def _scan(
                                         )
                                     )
                                 scored = {"venue": venue, "market": market.title, "market_id": market.venue_market_id, "game_id": mapping.game.game_id, "side": side.value, "game_start": mapping.game.kickoff, "updated_at": getattr(play, "updated_at", None), "expires_at": getattr(play, "expires_at", None), "data_freshness": getattr(play, "data_freshness", None), "status": getattr(play, "status", None), "nfl_v1_probability": play.model_probability, "executable_price": play.executable_price, "raw_edge": play.edge_points, "safety_margin": (play.edge_points / 100 - VALIDATION_ECE) if play.edge_points is not None else None, "fee": play.fees_estimate, "net_ev_25": play.expected_value, "expected_return": getattr(play, "expected_return", None), "net_ev_50": None, "net_ev_100": None, "liquidity": play.executable_size, "failed_gates": list(play.verdict.failed_gates), "verdict": play.suggested_action.value, "mapping_status": mapping.status, "acquisition_status": "ACQUIRED", "publication_eligible": False}
+                                scored.update(football_fee_scope(market))
                                 scored["economic_key"] = economic_key
                                 scored["economic_team"] = economic_key.rsplit(":", 1)[-1]
                                 scored["selected_team"] = selected_team
