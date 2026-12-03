@@ -135,6 +135,57 @@ def test_fresh_buy_dispatches_exactly_one_complete_ntfy_alert(tmp_path):
     assert alert_dispatcher.status()["sent"] == 1
 
 
+@pytest.mark.parametrize("sport", ["NFL", "CFB"])
+def test_pmus_football_buy_keeps_original_format_and_discloses_account_costs(tmp_path, sport):
+    transport = FakeTransport()
+    alert_dispatcher = dispatcher(tmp_path, transport)
+    scored = play()
+    scored.venue = Venue.POLYMARKET
+    pmus_market = replace(
+        market(),
+        venue=Venue.POLYMARKET,
+        mechanics=Mechanics(fee_status="EXCHANGE_ONLY_ACCOUNT_UNKNOWN"),
+    )
+    result = dispatch_scored_buy(
+        alert_dispatcher, scored, pmus_market,
+        sport=sport, matchup="Baltimore at Kansas City",
+        detected_at="2026-09-23T15:01:02+00:00",
+    )
+    assert result["status"] == "SENT"
+    assert transport.calls[0][1]["title"] == "PARALLAX BUY"
+    message = transport.calls[0][1]["message"]
+    assert f"Sport: {sport}" in message
+    assert "Model probability: 61.0%" in message
+    assert "Edge: 17.0 pp" in message
+    assert "standard 0.11 ceiling" in message
+    assert "Intermediary/account charges are unknown" in message
+    assert "All-in profitability and executable return are not certified" in message
+    assert alert_dispatcher.status()["sent"] == 1
+
+
+def test_kalshi_nfl_buy_uses_fake_ntfy_and_discloses_exchange_only_estimate(tmp_path):
+    transport = FakeTransport()
+    alert_dispatcher = dispatcher(tmp_path, transport)
+    kalshi_market = replace(
+        market(), mechanics=Mechanics(fee_status="EXCHANGE_ONLY_ACCOUNT_UNKNOWN")
+    )
+    kwargs = dict(
+        sport="NFL", matchup="Baltimore at Kansas City",
+        detected_at="2026-09-23T15:01:02+00:00",
+    )
+    first = dispatch_scored_buy(alert_dispatcher, play(), kalshi_market, **kwargs)
+    second = dispatch_scored_buy(alert_dispatcher, play(), kalshi_market, **kwargs)
+    assert first["status"] == "SENT"
+    assert second["deduplicated"] is True
+    assert len(transport.calls) == 1
+    url, payload = transport.calls[0]
+    assert url == "https://ntfy.example.test/"
+    assert payload["title"] == "PARALLAX BUY"
+    assert "KXNFLGAME 1× taker multiplier" in payload["message"]
+    assert "All-in profitability and executable return are not certified" in payload["message"]
+    assert "Selected side: Kansas City" in payload["message"]
+
+
 def test_identical_buy_and_price_change_dedupe_same_active_position(tmp_path):
     transport = FakeTransport()
     alert_dispatcher = dispatcher(tmp_path, transport)
@@ -158,6 +209,48 @@ def test_non_buy_verdict_is_silent(tmp_path, action):
     assert send(alert_dispatcher, play(action)) is None
     assert transport.calls == []
     assert alert_dispatcher.status()["sent"] == 0
+
+
+@pytest.mark.parametrize("sport", ["NBA", "NHL"])
+def test_uncertified_league_buy_is_rejected_before_ntfy(tmp_path, sport):
+    transport = FakeTransport()
+    alert_dispatcher = dispatcher(tmp_path, transport)
+
+    result = dispatch_scored_buy(
+        alert_dispatcher,
+        play(),
+        market(),
+        sport=sport,
+        matchup="experimental league fixture",
+        detected_at="2026-09-23T15:01:02+00:00",
+    )
+
+    assert result is None
+    assert transport.calls == []
+    assert alert_dispatcher.status()["sent"] == 0
+
+
+@pytest.mark.parametrize("sport", ["NBA", "NHL"])
+def test_explicit_synthetic_certified_league_buy_uses_ntfy_dedupe(tmp_path, sport):
+    from types import SimpleNamespace
+    transport = FakeTransport()
+    alert_dispatcher = dispatcher(tmp_path, transport)
+    scored = play()
+    scored.evidence = SimpleNamespace(
+        validation_status="CALIBRATED", validation_reference="SYNTHETIC_TEST_ONLY",
+        model_version=f"{sport.lower()}-synthetic-certified-fixture-v1",
+        source_independence="INDEPENDENT",
+    )
+    scored.verdict = SimpleNamespace(failed_gates=())
+    scored.data_freshness = "FRESH"
+    scored.status = "CURRENT"
+    kwargs = dict(sport=sport, matchup="synthetic fixture", detected_at="2026-09-23T15:01:02+00:00")
+    first = dispatch_scored_buy(alert_dispatcher, scored, market(), **kwargs)
+    second = dispatch_scored_buy(alert_dispatcher, scored, market(), **kwargs)
+    assert first["status"] == "SENT" and first["deduplicated"] is False
+    assert second["status"] == "SENT" and second["deduplicated"] is True
+    assert len(transport.calls) == 1
+    assert transport.calls[0][1]["topic"] == "configured-test-topic"
 
 
 def test_ntfy_failure_is_logged_in_delivery_health_and_does_not_raise(
@@ -239,6 +332,45 @@ def test_ntfy_429_retries_same_buy_after_cooldown_without_alert_flood(tmp_path):
     assert retried["deduplicated"] is True
     assert len(transport.calls) == 2
     assert alert_dispatcher.status()["sent"] == 1
+
+
+def test_restart_retires_three_orphaned_historical_buy_retries_and_allows_new_buy(tmp_path):
+    transport = FakeTransport()
+    alert_dispatcher = dispatcher(tmp_path, transport)
+    historical = (
+        ("old-502", "inbox-old-502", 502, "HTTP_5XX"),
+        ("old-429-a", "inbox-old-429-a", 429, "HTTP_429"),
+        ("old-429-b", "inbox-old-429-b", 429, "HTTP_429"),
+    )
+    with sqlite3.connect(alert_dispatcher.store.path) as conn:
+        for delivery_id, inbox_id, http_status, error_code in historical:
+            conn.execute(
+                """INSERT INTO alert_deliveries
+                (delivery_id,inbox_id,attention_class,priority,channel,status,attempt_count,
+                 created_at,last_attempt_at,http_status,error_code)
+                VALUES (?,?,'ACTIONABLE_PLAY','CRITICAL','ntfy','PENDING',1,
+                        '2026-10-05T12:00:00+00:00','2026-10-05T12:00:01+00:00',?,?)""",
+                (delivery_id, inbox_id, http_status, error_code),
+            )
+
+    # Startup dispatch with no current item retires the orphaned retries in place.
+    alert_dispatcher.dispatch([])
+    with sqlite3.connect(alert_dispatcher.store.path) as conn:
+        rows = conn.execute(
+            "SELECT status,attempt_count,http_status,error_code,error_summary "
+            "FROM alert_deliveries ORDER BY delivery_id"
+        ).fetchall()
+    assert rows == [
+        ("FAILED", 1, 429, "HTTP_429", "Source alert is no longer current; retry suppressed."),
+        ("FAILED", 1, 429, "HTTP_429", "Source alert is no longer current; retry suppressed."),
+        ("FAILED", 1, 502, "HTTP_5XX", "Source alert is no longer current; retry suppressed."),
+    ]
+    assert transport.calls == []
+
+    # A fresh independently identified BUY can still be delivered once.
+    result = send(alert_dispatcher, play())
+    assert result["status"] == "SENT"
+    assert len(transport.calls) == 1
 
 
 def test_ntfy_429_globally_blocks_distinct_buy_attempts_during_cooldown(tmp_path):

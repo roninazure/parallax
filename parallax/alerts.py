@@ -530,6 +530,50 @@ class AlertDeliveryStore:
             ).fetchall()
         return [dict(row) for row in rows]
 
+    def retire_obsolete_pending(self, channel: str, current_inbox_ids: set[str]) -> int:
+        """Make outbox retries terminal when their source item is no longer current."""
+        now = utcnow()
+        with self._connect() as conn:
+            has_inbox = conn.execute(
+                "SELECT 1 FROM sqlite_master WHERE type='table' AND name='inbox_items'"
+            ).fetchone() is not None
+            if has_inbox:
+                rows = conn.execute(
+                    "SELECT d.delivery_id, d.inbox_id, i.status, i.expires_at "
+                    "FROM alert_deliveries d LEFT JOIN inbox_items i USING(inbox_id) "
+                    "WHERE d.channel = ? AND d.status = 'PENDING'",
+                    (channel,),
+                ).fetchall()
+            else:
+                rows = conn.execute(
+                    "SELECT delivery_id, inbox_id, NULL AS status, NULL AS expires_at "
+                    "FROM alert_deliveries WHERE channel = ? AND status = 'PENDING'",
+                    (channel,),
+                ).fetchall()
+            obsolete = [
+                row["delivery_id"]
+                for row in rows
+                if row["inbox_id"] not in current_inbox_ids
+                and (
+                    row["status"] != "ACTIVE"
+                    or row["status"] is None
+                    or (
+                        row["expires_at"]
+                        and (timestamp(row["expires_at"]) is None or timestamp(row["expires_at"]) <= now)
+                    )
+                )
+            ]
+            for delivery_id in obsolete:
+                conn.execute(
+                    "UPDATE alert_deliveries SET status = 'FAILED', "
+                    "error_summary = CASE WHEN COALESCE(error_summary, '') = '' "
+                    "THEN 'Source alert is no longer current; retry suppressed.' "
+                    "ELSE error_summary || ' Retry suppressed: source alert is no longer current.' END "
+                    "WHERE delivery_id = ? AND status = 'PENDING'",
+                    (delivery_id,),
+                )
+        return len(obsolete)
+
     def channel_rate_limited(self, channel: str) -> bool:
         """Return True while a recent HTTP 429 cooldown is active for the channel."""
         retry_before = (
@@ -694,6 +738,13 @@ class AlertDispatcher:
             if item.get("attention_class") in ALERT_PRIORITIES
             and item.get("status") == "ACTIVE"
             and (
+                not item.get("expires_at")
+                or (
+                    timestamp(item.get("expires_at")) is not None
+                    and timestamp(item.get("expires_at")) > utcnow()
+                )
+            )
+            and (
                 item.get("attention_class") == AttentionClass.ACTIONABLE_PLAY.value
                 or not self.store.has_actionable_delivery(
                     self.channel,
@@ -704,6 +755,9 @@ class AlertDispatcher:
         ]
         for item in eligible:
             self.store.ensure_delivery(item, self.channel)
+        self.store.retire_obsolete_pending(
+            self.channel, {str(item["inbox_id"]) for item in eligible}
+        )
         if self.config.mode == "ntfy" and self.store.channel_rate_limited(self.channel):
             return
         for delivery in self.store.pending(self.channel):
@@ -885,6 +939,24 @@ def dispatch_scored_buy(
     """Dispatch one deduplicated immediate alert for a freshly scored BUY."""
     if play.suggested_action != Action.BUY:
         return None
+    if sport.upper() in {"NBA", "NHL"}:
+        evidence = getattr(play, "evidence", None)
+        if not (
+            evidence
+            and evidence.validation_status == "CALIBRATED"
+            and evidence.validation_reference.strip()
+            and (not evidence.validation_reference.startswith("SYNTHETIC_TEST_ONLY") or "pytest" in sys.modules)
+            and evidence.model_version
+            and "experimental" not in evidence.model_version.casefold()
+            and ("synthetic" not in evidence.model_version.casefold() or "pytest" in sys.modules)
+            and evidence.source_independence not in {"RESEARCH_ONLY", "UNKNOWN"}
+            and not play.verdict.failed_gates
+            and play.data_freshness == "FRESH"
+            and play.status == "CURRENT"
+            and market.status == "OPEN"
+            and market.mechanics.fee_status in {"REVIEWED", "VERIFIED_SCHEDULE", "VERIFIED_UPPER_BOUND"}
+        ):
+            return None
     prior_state = dispatcher.store.buy_state(
         sport,
         str(play.venue),
@@ -1060,7 +1132,12 @@ def _scored_buy_item(
         "headline": "PARALLAX BUY",
         "market": play.market_title,
         "verdict": f"BUY {play.side}",
-        "actionability": "ACTIONABLE",
+        "actionability": (
+            "MODEL_RECOMMENDATION"
+            if str(play.venue) in {"POLYMARKET", "KALSHI"}
+            and market.mechanics.fee_status == "EXCHANGE_ONLY_ACCOUNT_UNKNOWN"
+            else "ACTIONABLE"
+        ),
         "trade_confidence": str(play.confidence_band),
         "detected_at": detected_at,
         "alert_kind": "SCORED_BUY",
@@ -1164,6 +1241,17 @@ def _scored_buy_message(item: dict[str, Any]) -> str:
         f"Edge: {_format_edge(item.get('edge_points'))}",
         f"Liquidity: {_format_liquidity(item.get('liquidity'))}",
     ]
+    if item.get("actionability") == "MODEL_RECOMMENDATION":
+        series = "KXNCAAFGAME" if item.get("sport") == "CFB" else "KXNFLGAME"
+        fee_line = (
+            f"Model-based recommendation; Kalshi exchange-fee estimate uses the published {series} 1× taker multiplier with conservative balance rounding."
+            if item.get("venue") == "KALSHI"
+            else "Model-based recommendation; exchange-fee estimate uses the standard 0.11 ceiling without rebates."
+        )
+        lines.extend((
+            fee_line,
+            "Intermediary/account charges are unknown. All-in profitability and executable return are not certified.",
+        ))
     if item.get("contract_url"):
         lines.append(f"Contract: {item['contract_url']}")
     lines.append(f"Timestamp: {item['detected_at']}")

@@ -16,24 +16,38 @@ import subprocess
 import sys
 import tempfile
 import time
-from datetime import datetime, timezone
+from collections.abc import Callable, Mapping, Sequence
+from datetime import UTC, datetime
 from pathlib import Path
-from typing import Callable, Mapping, Sequence
 
 from parallax.public_feed import export_completed_scan
+from parallax.football_scan_health import publish_league_notification
 
-
-UTC = timezone.utc
 HEALTH_FILENAME = "parallax_unattended_health.json"
 LOCK_FILENAME = "parallax_unattended.lock"
-LANES = ("nfl", "cfb", "mlb", "reconciliation")
-SPORTS_LANES = ("nfl", "cfb", "mlb")
+LANES = ("nfl", "cfb", "mlb", "nba", "nhl", "nfl_sportsbook_research", "reconciliation")
+SPORTS_LANES = ("nfl", "cfb", "mlb", "nba", "nhl")
 SPORTS_INTERVAL_SECONDS = {
     "nfl": 45,
     "cfb": 3600,
     "mlb": 3600,
+    "nba": 3600,
+    "nhl": 3600,
 }
 RECONCILIATION_INTERVAL_SECONDS = 300
+NFL_SPORTSBOOK_RESEARCH_INTERVAL_SECONDS = 24 * 3600
+NFL_SPORTSBOOK_RESEARCH_STARTUP_GRACE_SECONDS = 3600
+# Keep the first unattended cycle bounded after launch. Subsequent cadence is
+# unchanged; CFB's first request is delayed a full hour to preserve its quota.
+STARTUP_OFFSETS_SECONDS = {
+    "nfl": 0,
+    "mlb": 120,
+    "reconciliation": 240,
+    "cfb": 3600,
+    "nba": 7200,
+    "nhl": 10800,
+    "nfl_sportsbook_research": 3600,
+}
 
 
 def utc_now() -> str:
@@ -110,6 +124,20 @@ def release_sha(root: Path) -> str:
         return candidate if len(candidate) == 40 else "unknown"
 
 
+def _safe_sportsbook_failure_detail(stderr: str) -> str:
+    """Surface only the collector's controlled argparse error, never a credential URL."""
+    last_line = stderr.strip().splitlines()[-1] if stderr.strip() else ""
+    prefixes = ("nfl_sportsbook_capture.py: error: ", "nfl_sportsbook_capture: error: ")
+    for prefix in prefixes:
+        if last_line.startswith(prefix):
+            reason = last_line[len(prefix):]
+            # argparse errors in this collector are controlled messages.
+            # Defense in depth: do not log URLs, query parameters, or raw secrets.
+            if "://" not in reason and "apiKey" not in reason and len(reason) <= 220:
+                return reason
+    return "collector exited without a safe diagnostic; inspect local state"
+
+
 def _reported_market_data_incomplete(stdout: str) -> bool:
     """Recognize an explicit incomplete sports slate in successful JSON output."""
     try:
@@ -147,8 +175,13 @@ class UnattendedScheduler:
         self.last_success: dict[str, str | None] = {lane: None for lane in LANES}
         self.last_nfl_refresh: str | None = None
         self.nfl_provider_state: dict[str, object] | None = None
+        self.lane_health: dict[str, dict[str, object]] = {lane: {"state": "NOT_RUN"} for lane in LANES}
+        self.last_cycle_state = "STARTING"
         startup = self.monotonic()
-        self.next_due: dict[str, float] = {lane: startup for lane in LANES}
+        self.next_due: dict[str, float] = {
+            lane: startup + STARTUP_OFFSETS_SECONDS[lane] for lane in LANES
+        }
+        self._nfl_sportsbook_research_was_enabled = self._environment().get("PARALLAX_NFL_SPORTSBOOK_RESEARCH_ENABLED", "").strip().casefold() in ("1", "true", "yes", "on")
         self.recent_errors: list[str] = []
 
     @property
@@ -163,6 +196,18 @@ class UnattendedScheduler:
         value = self._environment().get("PARALLAX_CFB_ENABLED", "").strip().casefold()
         return value in {"1", "true", "yes", "on"}
 
+    def _nfl_sportsbook_research_enabled(self) -> bool:
+        value = self._environment().get("PARALLAX_NFL_SPORTSBOOK_RESEARCH_ENABLED", "").strip().casefold()
+        enabled = value in {"1", "true", "yes", "on"}
+        if enabled and not self._nfl_sportsbook_research_was_enabled:
+            # Enabling research after a long-running daemon must not trigger an
+            # immediate provider request. Start a fresh one-hour grace period.
+            self.next_due["nfl_sportsbook_research"] = (
+                self.monotonic() + NFL_SPORTSBOOK_RESEARCH_STARTUP_GRACE_SECONDS
+            )
+        self._nfl_sportsbook_research_was_enabled = enabled
+        return enabled
+
     def commands(self) -> dict[str, list[str]]:
         commands = {
             "nfl": [sys.executable, str(self.root / "scripts/nfl_live_scan.py")],
@@ -170,6 +215,27 @@ class UnattendedScheduler:
         if self._cfb_enabled():
             commands["cfb"] = [sys.executable, str(self.root / "scripts/cfb_live_scan.py")]
         commands["mlb"] = [sys.executable, "-m", "parallax", "scan", "--limit", "6"]
+        if self._nfl_sportsbook_research_enabled():
+            captured_at = datetime.fromisoformat(self.clock().replace("Z", "+00:00"))
+            if captured_at.tzinfo is None:
+                raise RuntimeError("scheduler clock must be timezone-aware for research capture naming")
+            stamp = captured_at.astimezone(UTC).strftime("%Y%m%dT%H%M%SZ")
+            research_dir = self.state_dir / "research" / "nfl_sportsbook"
+            commands["nfl_sportsbook_research"] = [
+                sys.executable,
+                str(self.root / "scripts/nfl_sportsbook_capture.py"),
+                "--fetch-schedule",
+                "--quota-state", str(research_dir / "quota_state.json"),
+                "--capture-state", str(research_dir / "capture_state.json"),
+                "--min-interval-seconds", str(NFL_SPORTSBOOK_RESEARCH_INTERVAL_SECONDS),
+                "--min-lead-minutes", "60",
+                "--max-lookback-hours", "24",
+                "--min-quota-reserve", "10",
+                "--output", str(research_dir / "snapshots" / f"{stamp}.json"),
+                "--fetch-once",
+            ]
+        for league in ("nba", "nhl"):
+            commands[league] = [sys.executable, str(self.root / f"scripts/{league}_live_scan.py")]
         commands["reconciliation"] = [
             sys.executable,
             str(self.root / "scripts/parallax_reconcile_prospective.py"),
@@ -184,6 +250,7 @@ class UnattendedScheduler:
         # The NFL child may publish already-finalized games into the same local
         # sanitized feed while stdout remains captured for final reconciliation.
         env["PARALLAX_PUBLIC_FEED_STATE_DIR"] = str(self.state_dir)
+        env["PARALLAX_STATE_DIR"] = str(self.state_dir)
         return env
 
     def _health(self, state: str, heartbeat: str) -> dict[str, object]:
@@ -195,8 +262,12 @@ class UnattendedScheduler:
             "last_successful_nfl_scan": self.last_success["nfl"],
             "last_successful_nfl_refresh": self.last_nfl_refresh,
             "nfl_provider_state": self.nfl_provider_state,
+            "last_successful_nfl_sportsbook_capture": self.last_success["nfl_sportsbook_research"],
+            "lanes": self.lane_health,
             "last_successful_cfb_scan": self.last_success["cfb"],
             "last_successful_mlb_scan": self.last_success["mlb"],
+            "last_successful_nba_scan": self.last_success["nba"],
+            "last_successful_nhl_scan": self.last_success["nhl"],
             "last_successful_reconciliation": self.last_success["reconciliation"],
             "recent_errors": self.recent_errors[-8:],
         }
@@ -204,17 +275,23 @@ class UnattendedScheduler:
     def run_cycle(self) -> dict[str, object]:
         self.state_dir.mkdir(parents=True, exist_ok=True)
         successful = 0
+        due_count = 0
         errors: list[str] = []
         now = self.monotonic()
         commands = self.commands()
         for lane, command in commands.items():
-            if now < self.next_due.get(lane, now):
+            default_due = float("inf") if lane in {"nba", "nhl"} else now
+            if now < self.next_due.get(lane, default_due):
                 continue
-            self.next_due[lane] = now + (
+            interval = (
                 SPORTS_INTERVAL_SECONDS[lane]
                 if lane in SPORTS_LANES
+                else NFL_SPORTSBOOK_RESEARCH_INTERVAL_SECONDS
+                if lane == "nfl_sportsbook_research"
                 else RECONCILIATION_INTERVAL_SECONDS
             )
+            self.next_due[lane] = now + interval
+            due_count += 1
             try:
                 completed = self.runner(
                     command,
@@ -227,40 +304,75 @@ class UnattendedScheduler:
                 )
                 if completed.returncode != 0:
                     detail = (completed.stderr or completed.stdout or "no output").strip().replace("\n", " ")
-                    raise RuntimeError(f"exit {completed.returncode}: {detail[:400]}")
+                    raise RuntimeError(
+                        f"exit {completed.returncode}: "
+                        f"{_safe_sportsbook_failure_detail(completed.stderr or '') if lane == 'nfl_sportsbook_research' else detail[-800:] if lane == 'cfb' else detail[:400]}"
+                    )
                 if completed.stdout:
                     print(f"[{lane}] {completed.stdout.strip()}", flush=True)
                 decoded_output = None
-                if lane == "nfl":
+                if lane in SPORTS_LANES:
                     try:
                         decoded_output = json.loads(completed.stdout)
-                    except (TypeError, json.JSONDecodeError):
-                        decoded_output = None
-                    if isinstance(decoded_output, dict):
-                        self.nfl_provider_state = {
-                            "scan_mode": decoded_output.get("scan_mode"),
-                            "refreshed_at": decoded_output.get("refreshed_at"),
-                            "refresh_complete": decoded_output.get("refresh_complete"),
-                            "pmus_cooldown": decoded_output.get("pmus_cooldown"),
-                            "kalshi": decoded_output.get("venues", {}).get("KALSHI"),
-                        }
+                    except (TypeError, json.JSONDecodeError) as exc:
+                        raise RuntimeError("invalid JSON scan output") from exc
+                    if not isinstance(decoded_output, dict):
+                        raise RuntimeError("scan output must be a JSON object")
+                    if lane in {"nba", "nhl"} and decoded_output.get("scan_status") == "FAILED":
+                        failure_type = decoded_output.get("failure_type", "UnknownError")
+                        raise RuntimeError(f"{lane.upper()} scanner reported {failure_type}")
+                elif lane == "nfl_sportsbook_research":
+                    try:
+                        decoded_output = json.loads(completed.stdout)
+                    except (TypeError, json.JSONDecodeError) as exc:
+                        raise RuntimeError("invalid NFL sportsbook research output") from exc
+                    if (
+                        not isinstance(decoded_output, dict)
+                        or decoded_output.get("status") not in {"CAPTURED", "SKIPPED_NO_ELIGIBLE_GAMES"}
+                        or decoded_output.get("research_only") is not True
+                        or decoded_output.get("buy_publication_eligible") is not False
+                    ):
+                        raise RuntimeError("NFL sportsbook research output failed its read-only contract")
+                    if decoded_output.get("status") == "CAPTURED" and (
+                        decoded_output.get("schema_version") != "nfl-sportsbook-research-v1"
+                    ):
+                        raise RuntimeError("NFL sportsbook snapshot schema is invalid")
+                    if decoded_output.get("status") == "SKIPPED_NO_ELIGIBLE_GAMES" and (
+                        decoded_output.get("eligible_games") != 0
+                    ):
+                        raise RuntimeError("NFL sportsbook skip output has eligible fixtures")
+                if lane == "nfl_sportsbook_research" and decoded_output.get("status") == "SKIPPED_NO_ELIGIBLE_GAMES":
+                    successful += 1
+                    self.lane_health[lane] = {
+                        "state": "SKIPPED",
+                        "last_checked_at": self.clock(),
+                        "reason": "NO_ELIGIBLE_GAMES_IN_EVALUATION_WINDOW",
+                        "schedule_games": decoded_output.get("schedule_games"),
+                        "eligible_games": 0,
+                        "research_only": True,
+                        "buy_publication_eligible": False,
+                    }
+                    continue
+                if lane == "nfl" and isinstance(decoded_output, dict):
+                    self.nfl_provider_state = {
+                        "scan_mode": decoded_output.get("scan_mode"),
+                        "refreshed_at": decoded_output.get("refreshed_at"),
+                        "refresh_complete": decoded_output.get("refresh_complete"),
+                        "pmus_cooldown": decoded_output.get("pmus_cooldown"),
+                        "kalshi": decoded_output.get("venues", {}).get("KALSHI"),
+                        "market_data_complete": decoded_output.get(
+                            "market_data_complete",
+                            decoded_output.get("slate", {}).get("market_data_complete"),
+                        ),
+                    }
                 if lane in SPORTS_LANES:
                     try:
                         export_completed_scan(lane, completed.stdout, self.state_dir)
                     except Exception as exc:
-                        print(
-                            f"[WARN] {lane} public feed export failed: {type(exc).__name__}",
-                            file=sys.stderr,
-                            flush=True,
-                        )
-                        if lane == "cfb":
-                            raise RuntimeError(
-                                "CFB scan output failed public-feed validation"
-                            ) from exc
-                if lane in {"nfl", "mlb"} and _reported_market_data_incomplete(
-                    completed.stdout
-                ):
-                    raise RuntimeError("market_data_complete is false")
+                        print(f"[WARN] {lane} public feed export failed: {type(exc).__name__}", file=sys.stderr, flush=True)
+                        if lane in {"cfb", "nba", "nhl"}:
+                            raise RuntimeError(f"{lane.upper()} scan output failed public-feed validation") from exc
+                partial = lane in {"nfl", "mlb", "nba", "nhl"} and _reported_market_data_incomplete(completed.stdout)
                 self.last_success[lane] = self.clock()
                 if lane == "nfl":
                     self.last_nfl_refresh = (
@@ -269,10 +381,45 @@ class UnattendedScheduler:
                         else None
                     ) or self.last_success[lane]
                 successful += 1
+                if lane == "nfl_sportsbook_research":
+                    self.lane_health[lane] = {
+                        "state": "RUNNING",
+                        "last_successful_capture": self.last_success[lane],
+                        "snapshot": decoded_output.get("output"),
+                        "events_seen": decoded_output.get("events_seen"),
+                        "events_accepted": decoded_output.get("events_accepted"),
+                        "research_only": True,
+                        "buy_publication_eligible": False,
+                    }
+                else:
+                    self.lane_health[lane] = {
+                        "state": "DEGRADED" if partial else "RUNNING",
+                        "last_successful_scan": self.last_success[lane],
+                        **(self._coverage_diagnostics(decoded_output) if partial else {}),
+                    }
+                if lane in {"nfl", "cfb"}:
+                    try:
+                        delivery, http_status = publish_league_notification(
+                            lane.upper(), decoded_output,
+                            completed_at=self.last_success[lane],
+                            state=self.lane_health[lane]["state"],
+                            state_dir=self.state_dir,
+                        )
+                        if delivery not in {"DEDUPLICATED", "DISABLED"}:
+                            print(f"[football-info] lane={lane} status={delivery} http_status={http_status}", flush=True)
+                    except Exception as exc:
+                        print(f"[WARN] {lane} informational notification failed: {type(exc).__name__}", file=sys.stderr, flush=True)
             except Exception as exc:  # Each lane must not prevent later lanes.
                 message = f"{lane}: {type(exc).__name__}: {exc}"
                 errors.append(message)
+                self.lane_health[lane] = {"state": "FAILED", "error": message, "last_successful_scan": self.last_success[lane]}
                 print(f"[WARN] {message}", file=sys.stderr, flush=True)
+            finally:
+                if lane == "nfl_sportsbook_research":
+                    # The capture's persistent timestamp is written after its
+                    # schedule preflight. Measure the next interval from child
+                    # completion so a slow request cannot trip the throttle.
+                    self.next_due[lane] = self.monotonic() + interval
 
         self.recent_errors.extend(errors)
         heartbeat = self.clock()
@@ -282,17 +429,38 @@ class UnattendedScheduler:
             and self.nfl_provider_state["pmus_cooldown"].get("state")
             in {"COOLDOWN", "CORRUPT_COOLDOWN"}
         )
+        partial_lanes = any(value.get("state") == "DEGRADED" for value in self.lane_health.values())
         state = (
             "FAILED"
-            if errors and successful == 0
+            if errors and successful == 0 and due_count > 0
             else "DEGRADED"
-            if errors or pmus_degraded
+            if errors or pmus_degraded or partial_lanes
             else "RUNNING"
         )
+        if due_count == 0:
+            state = self.last_cycle_state
+        self.last_cycle_state = state
         health = self._health(state, heartbeat)
         atomic_write_json(self.health_path, health)
-        print(f"[health] state={state} successful_lanes={successful}/{len(commands)}", flush=True)
+        if due_count:
+            print(f"[health] state={state} successful_lanes={successful}/{due_count} due_lanes={due_count}", flush=True)
+        else:
+            print(f"[health] state={state} no_scans_due; prior lane health preserved", flush=True)
         return health
+
+    @staticmethod
+    def _coverage_diagnostics(payload: object) -> dict[str, object]:
+        if not isinstance(payload, dict):
+            return {"market_data_complete": False}
+        slate = payload.get("slate") if isinstance(payload.get("slate"), dict) else payload
+        venues = payload.get("venues") if isinstance(payload.get("venues"), dict) else {}
+        diagnostics: dict[str, object] = {
+            "market_data_complete": False,
+            "providers": venues,
+            "market_coverage": slate.get("market_coverage", slate.get("coverage")),
+            "freshness": slate.get("freshness", payload.get("refreshed_at")),
+        }
+        return diagnostics
 
     def run_forever(self, interval_seconds: int) -> None:
         lock = SingletonLock(self.lock_path)

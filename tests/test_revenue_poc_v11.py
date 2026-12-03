@@ -76,7 +76,8 @@ class RevenuePOCv11Tests(unittest.TestCase):
             {"id": "outside", "slug": "outside", "question": "duplicate", "active": True, "closed": False},
             {"id": "closed", "slug": "closed", "question": "closed", "active": True, "closed": True},
         ]
-        result = discover_markets(markets, fixed_watchlist=["fixed"], shortlist_size=10)
+        result = discover_markets(markets, fixed_watchlist=["fixed"], shortlist_size=10,
+                                  now=datetime(2026, 11, 20, tzinfo=timezone.utc))
         self.assertEqual(result["scan"]["total_discovered"], 3)
         self.assertEqual(result["scan"]["opportunities_outside_fixed_watchlist"], 1)
         self.assertEqual(result["scan"]["valid_contracts"], 2)
