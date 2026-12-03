@@ -1,0 +1,182 @@
+[
+  {
+    "lane": "cfb",
+    "id": "PX-5b4fd5d1-9985-5b85-91bb-ef6350efdcf4",
+    "venue": "POLYMARKET",
+    "market": "2984371",
+    "side": "YES",
+    "at": "2026-12-02T21:59:35.804324+00:00",
+    "exchange_only_return": 0.13960115857967187,
+    "actual": "WATCH"
+  },
+  {
+    "lane": "cfb",
+    "id": "PX-48f7db49-f505-58ed-8c6a-8ba76159e06a",
+    "venue": "POLYMARKET",
+    "market": "2811883",
+    "side": "YES",
+    "at": "2026-12-02T21:59:37.886602+00:00",
+    "exchange_only_return": 0.1360321426012892,
+    "actual": "WATCH"
+  },
+  {
+    "lane": "cfb",
+    "id": "PX-336b18ed-70ac-5d43-b84d-c147dcf13918",
+    "venue": "POLYMARKET",
+    "market": "3053744",
+    "side": "YES",
+    "at": "2026-12-02T21:59:40.068349+00:00",
+    "exchange_only_return": 0.985993704288514,
+    "actual": "WATCH"
+  },
+  {
+    "lane": "cfb",
+    "id": "PX-f155def7-04b2-53ff-aef1-7da09f7405b3",
+    "venue": "POLYMARKET",
+    "market": "2811881",
+    "side": "YES",
+    "at": "2026-12-02T21:59:42.188305+00:00",
+    "exchange_only_return": 3.5941587459728375,
+    "actual": "WATCH"
+  },
+  {
+    "lane": "cfb",
+    "id": "PX-d97fb658-ec5b-5f95-9d22-91d9284ec079",
+    "venue": "POLYMARKET",
+    "market": "3043480",
+    "side": "YES",
+    "at": "2026-12-02T21:59:44.339327+00:00",
+    "exchange_only_return": 0.9950258354562145,
+    "actual": "WATCH"
+  },
+  {
+    "lane": "cfb",
+    "id": "PX-cfd7dc3d-64ee-558f-9992-f18760317866",
+    "venue": "POLYMARKET",
+    "market": "2811879",
+    "side": "YES",
+    "at": "2026-12-02T21:59:46.339528+00:00",
+    "exchange_only_return": 2.251564536508814,
+    "actual": "WATCH"
+  },
+  {
+    "lane": "cfb",
+    "id": "PX-32b06edb-b73e-56bc-bf45-57773ecec0a6",
+    "venue": "POLYMARKET",
+    "market": "3005074",
+    "side": "NO",
+    "at": "2026-12-02T21:59:48.488321+00:00",
+    "exchange_only_return": 0.8081404219912252,
+    "actual": "WATCH"
+  },
+  {
+    "lane": "nfl",
+    "id": "PX-2dbb4e4a-2bbd-5a73-8db0-cfe852745e2b",
+    "venue": "POLYMARKET",
+    "market": "2698589",
+    "side": "NO",
+    "at": "2026-12-02T22:26:46.288225+00:00",
+    "exchange_only_return": 0.14045899052301689,
+    "actual": "WATCH"
+  },
+  {
+    "lane": "nfl",
+    "id": "PX-d2ae8153-ad60-5d21-a0bc-80ce901d4625",
+    "venue": "KALSHI",
+    "market": "KXNFLGAME-26DEC03KCLAR-KC",
+    "side": "NO",
+    "at": "2026-12-02T22:26:46.415196+00:00",
+    "exchange_only_return": 0.16434758070464714,
+    "actual": "WATCH"
+  },
+  {
+    "lane": "nfl",
+    "id": "PX-99f90be1-dbfe-52cb-958d-2380056cf1ac",
+    "venue": "KALSHI",
+    "market": "KXNFLGAME-26DEC03KCLAR-LAR",
+    "side": "YES",
+    "at": "2026-12-02T22:26:48.539535+00:00",
+    "exchange_only_return": 0.16434758070464714,
+    "actual": "WATCH"
+  },
+  {
+    "lane": "nfl",
+    "id": "PX-466289d9-c0ef-5144-8eb1-affc2d4d3e06",
+    "venue": "POLYMARKET",
+    "market": "2798893",
+    "side": "NO",
+    "at": "2026-12-02T22:26:48.604278+00:00",
+    "exchange_only_return": 0.5161827957511618,
+    "actual": "WATCH"
+  },
+  {
+    "lane": "nfl",
+    "id": "PX-c9034653-cedb-5c53-9313-6d82fed50f62",
+    "venue": "KALSHI",
+    "market": "KXNFLGAME-26DEC06CINCLE-CIN",
+    "side": "NO",
+    "at": "2026-12-02T22:26:50.703448+00:00",
+    "exchange_only_return": 0.6195610774966697,
+    "actual": "WATCH"
+  },
+  {
+    "lane": "nfl",
+    "id": "PX-8ceeb238-073d-5793-a6ce-a034d7c1c46d",
+    "venue": "KALSHI",
+    "market": "KXNFLGAME-26DEC06CINCLE-CLE",
+    "side": "YES",
+    "at": "2026-12-02T22:26:52.826110+00:00",
+    "exchange_only_return": 0.5583310608272601,
+    "actual": "WATCH"
+  },
+  {
+    "lane": "nfl",
+    "id": "PX-8cb07b2c-101d-539e-8630-4bc7e4947f16",
+    "venue": "KALSHI",
+    "market": "KXNFLGAME-26DEC06LACTB-LAC",
+    "side": "YES",
+    "at": "2026-12-02T22:27:03.572455+00:00",
+    "exchange_only_return": 0.5099150523955385,
+    "actual": "WATCH"
+  },
+  {
+    "lane": "nfl",
+    "id": "PX-76490fea-0b19-5268-b556-bf7f819cf3c4",
+    "venue": "KALSHI",
+    "market": "KXNFLGAME-26DEC06LACTB-TB",
+    "side": "NO",
+    "at": "2026-12-02T22:27:05.731483+00:00",
+    "exchange_only_return": 0.5099150523955385,
+    "actual": "WATCH"
+  },
+  {
+    "lane": "nfl",
+    "id": "PX-6ebd64f3-8fee-5801-9703-d8d948e496e4",
+    "venue": "POLYMARKET",
+    "market": "2798895",
+    "side": "YES",
+    "at": "2026-12-02T22:27:10.105617+00:00",
+    "exchange_only_return": 0.9084815169675082,
+    "actual": "WATCH"
+  },
+  {
+    "lane": "nfl",
+    "id": "PX-c42d8a7c-872b-5637-901f-f79da8f58dda",
+    "venue": "POLYMARKET",
+    "market": "2798896",
+    "side": "NO",
+    "at": "2026-12-02T22:27:10.152152+00:00",
+    "exchange_only_return": 0.6726186374273451,
+    "actual": "WATCH"
+  },
+  {
+    "lane": "nfl",
+    "id": "PX-75354d44-4af6-5a3d-84c7-60ece103c1a1",
+    "venue": "POLYMARKET",
+    "market": "2798898",
+    "side": "NO",
+    "at": "2026-12-02T22:27:10.195545+00:00",
+    "exchange_only_return": 0.38573484968535116,
+    "actual": "WATCH"
+  }
+]
