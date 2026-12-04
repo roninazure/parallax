@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:47:27.426780+00:00",
+  "generated_at": "2026-12-04T09:53:17.055634+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -46,6 +46,20 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 13.71875275,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "KXNFLGAME-26DEC06BUFNE-NE",
+      "matchup": "BUF at NE",
+      "model_probability": 0.3371875275376681,
+      "price": 0.2,
+      "sport": "NFL",
+      "start_time": "2026-12-06T21:25:00+00:00",
+      "venue": "KALSHI"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
       "edge_pp": 20.8873451,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
@@ -61,10 +75,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-04T09:46:58.693474+00:00",
+  "source_feed_generated_at": "2026-12-04T09:53:11.703522+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 4
+    "buy": 5
   }
 }
