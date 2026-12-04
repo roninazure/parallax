@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:06:27.751831+00:00",
+  "generated_at": "2026-12-04T08:12:14.673096+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -47,21 +47,21 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 20.1373451,
+      "edge_pp": 13.71875275,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "KXNFLGAME-26DEC06HOUPIT-PIT",
-      "matchup": "HOU at PIT",
-      "model_probability": 0.6613734509861904,
-      "price": 0.46,
+      "market_id": "KXNFLGAME-26DEC06BUFNE-NE",
+      "matchup": "BUF at NE",
+      "model_probability": 0.3371875275376681,
+      "price": 0.2,
       "sport": "NFL",
-      "start_time": "2026-12-07T01:20:00+00:00",
+      "start_time": "2026-12-06T21:25:00+00:00",
       "venue": "KALSHI"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-04T08:05:24.723180+00:00",
+  "source_feed_generated_at": "2026-12-04T08:11:41.352166+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
