@@ -1,74 +1,13 @@
 {
-  "generated_at": "2026-12-04T18:55:42.989961+00:00",
+  "generated_at": "2026-12-04T20:26:22.667697+00:00",
   "lane": "CFB",
-  "plays": [
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 54.93146621,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "2811881",
-      "matchup": "San Diego State at Boise State",
-      "model_probability": 0.6793146621410107,
-      "price": 0.13,
-      "selected_team": "Boise State",
-      "sport": "CFB",
-      "start_time": "2026-12-05T01:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 44.80606351,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "2811879",
-      "matchup": "Jacksonville State at Liberty",
-      "model_probability": 0.6380606351352078,
-      "price": 0.19,
-      "selected_team": "Liberty",
-      "sport": "CFB",
-      "start_time": "2026-12-04T23:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 29.46577459,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3043480",
-      "matchup": "North Texas at UTSA",
-      "model_probability": 0.6446577458666949,
-      "price": 0.35,
-      "selected_team": "UTSA",
-      "sport": "CFB",
-      "start_time": "2026-12-06T01:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 25.73087774,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3005074",
-      "matchup": "Toledo at Buffalo",
-      "model_probability": 0.5273087774133105,
-      "price": 0.27,
-      "selected_team": "Toledo",
-      "sport": "CFB",
-      "start_time": "2026-12-05T17:00:00+00:00",
-      "venue": "POLYMARKET"
-    }
-  ],
+  "plays": [],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
   "source_feed_generated_at": "2026-12-04T18:55:12.959520+00:00",
-  "source_schedule_state": "UNVERIFIED",
-  "state": "LIVE",
+  "source_schedule_state": "STALE",
+  "state": "STALE",
   "summary": {
-    "buy": 4
+    "buy": 0
   }
 }
