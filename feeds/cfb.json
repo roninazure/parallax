@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-04T02:15:22.571957+00:00",
+  "generated_at": "2026-12-04T03:17:04.344407+00:00",
   "lane": "CFB",
   "plays": [
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 54.93146621,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "2811881",
+      "matchup": "San Diego State at Boise State",
+      "model_probability": 0.6793146621410107,
+      "price": 0.13,
+      "selected_team": "Boise State",
+      "sport": "CFB",
+      "start_time": "2026-12-05T01:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
@@ -15,6 +30,21 @@
       "selected_team": "Liberty",
       "sport": "CFB",
       "start_time": "2026-12-04T23:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 29.46577459,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3043480",
+      "matchup": "North Texas at UTSA",
+      "model_probability": 0.6446577458666949,
+      "price": 0.35,
+      "selected_team": "UTSA",
+      "sport": "CFB",
+      "start_time": "2026-12-06T01:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -35,10 +65,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-04T02:14:35.909254+00:00",
+  "source_feed_generated_at": "2026-12-04T03:16:20.145467+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 2
+    "buy": 4
   }
 }
