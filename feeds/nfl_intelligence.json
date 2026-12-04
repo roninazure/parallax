@@ -3,38 +3,6 @@
   "freshness_seconds": 900,
   "games": [
     {
-      "away_team": "PHI",
-      "game_id": "2026_13_PHI_ARI",
-      "home_team": "ARI",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-06T21:05:00+00:00",
-      "status": "WATCH"
-    },
-    {
-      "away_team": "BUF",
-      "game_id": "2026_13_BUF_NE",
-      "home_team": "NE",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-06T21:25:00+00:00",
-      "status": "WATCH"
-    },
-    {
-      "away_team": "CAR",
-      "game_id": "2026_13_CAR_MIN",
-      "home_team": "MIN",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-06T21:25:00+00:00",
-      "status": "WATCH"
-    },
-    {
-      "away_team": "HOU",
-      "game_id": "2026_13_HOU_PIT",
-      "home_team": "PIT",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-07T01:20:00+00:00",
-      "status": "WATCH"
-    },
-    {
       "away_team": "CIN",
       "game_id": "2026_13_CIN_CLE",
       "home_team": "CLE",
@@ -48,7 +16,7 @@
       "home_team": "ATL",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-06T18:00:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
+      "status": "PASS"
     },
     {
       "away_team": "GB",
@@ -56,7 +24,7 @@
       "home_team": "NO",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-06T18:00:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
+      "status": "WATCH"
     },
     {
       "away_team": "JAX",
@@ -64,7 +32,7 @@
       "home_team": "CHI",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-06T18:00:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
+      "status": "PASS"
     },
     {
       "away_team": "LAC",
@@ -80,7 +48,7 @@
       "home_team": "NYG",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-06T18:00:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
+      "status": "PASS"
     },
     {
       "away_team": "WAS",
@@ -88,7 +56,7 @@
       "home_team": "TEN",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-06T18:00:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
+      "status": "PASS"
     },
     {
       "away_team": "MIA",
@@ -96,6 +64,38 @@
       "home_team": "DEN",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-06T21:05:00+00:00",
+      "status": "BUY"
+    },
+    {
+      "away_team": "PHI",
+      "game_id": "2026_13_PHI_ARI",
+      "home_team": "ARI",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-06T21:05:00+00:00",
+      "status": "WATCH"
+    },
+    {
+      "away_team": "BUF",
+      "game_id": "2026_13_BUF_NE",
+      "home_team": "NE",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-06T21:25:00+00:00",
+      "status": "BUY"
+    },
+    {
+      "away_team": "CAR",
+      "game_id": "2026_13_CAR_MIN",
+      "home_team": "MIN",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-06T21:25:00+00:00",
+      "status": "WATCH"
+    },
+    {
+      "away_team": "HOU",
+      "game_id": "2026_13_HOU_PIT",
+      "home_team": "PIT",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-07T01:20:00+00:00",
       "status": "BUY"
     },
     {
@@ -115,11 +115,27 @@
       "status": "WATCH"
     }
   ],
-  "generated_at": "2026-12-04T02:32:57.505873+00:00",
+  "generated_at": "2026-12-04T02:34:01.501600+00:00",
   "lane": "NFL",
-  "market_coverage": {},
+  "market_coverage": {
+    "KALSHI": "PARTIAL",
+    "PMUS": "COMPLETE"
+  },
   "read_only": true,
   "research_candidates": [
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "nfl_calibration_safety"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "2798888",
+      "market_title": "Who will win in the upcoming football event Green Bay Packers vs New Orleans Saints scheduled for December 6, 2026 at 6:00 PM UTC?",
+      "resolution_time": "2026-12-06T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "PMUS"
+    },
     {
       "contract_side": "YES",
       "failed_gates": [
@@ -138,16 +154,32 @@
     {
       "contract_side": "NO",
       "failed_gates": [
-        "stale_data"
+        "edge",
+        "nfl_calibration_safety",
+        "risk_reward"
       ],
       "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "2798896",
-      "market_title": "Who will win in the upcoming football event Buffalo Bills vs New England Patriots scheduled for December 6, 2026 at 9:25 PM UTC?",
-      "reason": "PARALLAX previously certified a BUY at $0.1950 at 2026-12-04T02:27:08.302616+00:00; that executable quote expired at 2026-12-04T02:27:48.596197+00:00. Revalidation is required before acting.",
-      "resolution_time": "2026-12-06T21:25:00+00:00",
+      "market_id": "KXNFLGAME-26DEC06PHIARI-ARI",
+      "market_title": "Arizona wins",
+      "resolution_time": "2026-12-06T21:05:00+00:00",
       "sport": "NFL",
-      "venue": "PMUS"
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "edge",
+        "nfl_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC06PHIARI-PHI",
+      "market_title": "Philadelphia wins",
+      "resolution_time": "2026-12-06T21:05:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
     },
     {
       "contract_side": "NO",
@@ -166,16 +198,28 @@
     {
       "contract_side": "NO",
       "failed_gates": [
-        "stale_data"
+        "nfl_calibration_safety"
       ],
       "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "2798898",
-      "market_title": "Who will win in the upcoming football event Houston Texans vs Pittsburgh Steelers scheduled for December 7, 2026 at 1:20 AM UTC?",
-      "reason": "PARALLAX previously certified a BUY at $0.4500 at 2026-12-04T02:27:08.354061+00:00; that executable quote expired at 2026-12-04T02:28:08.037025+00:00. Revalidation is required before acting.",
-      "resolution_time": "2026-12-07T01:20:00+00:00",
+      "market_id": "KXNFLGAME-26DEC06CARMIN-CAR",
+      "market_title": "Carolina wins",
+      "resolution_time": "2026-12-06T21:25:00+00:00",
       "sport": "NFL",
-      "venue": "PMUS"
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "nfl_calibration_safety"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC06CARMIN-MIN",
+      "market_title": "Minnesota wins",
+      "resolution_time": "2026-12-06T21:25:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
     },
     {
       "contract_side": "NO",
@@ -193,13 +237,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-04T02:32:57.369518+00:00",
+  "source_feed_generated_at": "2026-12-04T02:33:15.715430+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 3,
+    "buy": 5,
     "games": 14,
-    "pass": 7,
-    "research_candidates": 5,
-    "watch": 5
+    "pass": 33,
+    "research_candidates": 8,
+    "watch": 8
   }
 }
