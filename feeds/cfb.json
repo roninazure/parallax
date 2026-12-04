@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-04T06:25:24.989912+00:00",
+  "generated_at": "2026-12-04T07:28:07.160790+00:00",
   "lane": "CFB",
   "plays": [
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 45.80606351,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "2811879",
+      "matchup": "Jacksonville State at Liberty",
+      "model_probability": 0.6380606351352078,
+      "price": 0.18,
+      "selected_team": "Liberty",
+      "sport": "CFB",
+      "start_time": "2026-12-04T23:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 29.46577459,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3043480",
+      "matchup": "North Texas at UTSA",
+      "model_probability": 0.6446577458666949,
+      "price": 0.35,
+      "selected_team": "UTSA",
+      "sport": "CFB",
+      "start_time": "2026-12-06T01:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
@@ -20,10 +50,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-04T06:25:00.826715+00:00",
+  "source_feed_generated_at": "2026-12-04T07:27:23.611244+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 1
+    "buy": 3
   }
 }
