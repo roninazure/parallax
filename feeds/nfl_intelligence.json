@@ -48,7 +48,7 @@
       "home_team": "NYG",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-06T18:00:00+00:00",
-      "status": "PASS"
+      "status": "WATCH"
     },
     {
       "away_team": "WAS",
@@ -115,14 +115,28 @@
       "status": "BUY"
     }
   ],
-  "generated_at": "2026-12-05T07:25:02.699272+00:00",
+  "generated_at": "2026-12-05T07:30:52.837270+00:00",
   "lane": "NFL",
   "market_coverage": {
-    "KALSHI": "PARTIAL",
+    "KALSHI": "COMPLETE",
     "PMUS": "COMPLETE"
   },
   "read_only": true,
   "research_candidates": [
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "liquidity",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "2798893",
+      "market_title": "Who will win in the upcoming football event Cincinnati Bengals vs Cleveland Browns scheduled for December 6, 2026 at 6:00 PM UTC?",
+      "resolution_time": "2026-12-06T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "PMUS"
+    },
     {
       "contract_side": "NO",
       "failed_gates": [
@@ -135,6 +149,19 @@
       "resolution_time": "2026-12-06T18:00:00+00:00",
       "sport": "NFL",
       "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "nfl_calibration_safety"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC06DETATL-DET",
+      "market_title": "Detroit wins",
+      "resolution_time": "2026-12-06T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
     },
     {
       "contract_side": "YES",
@@ -156,8 +183,21 @@
       ],
       "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC06DETATL-DET",
-      "market_title": "Detroit wins",
+      "market_id": "2798888",
+      "market_title": "Who will win in the upcoming football event Green Bay Packers vs New Orleans Saints scheduled for December 6, 2026 at 6:00 PM UTC?",
+      "resolution_time": "2026-12-06T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "nfl_calibration_safety"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC06GBNO-NO",
+      "market_title": "New Orleans wins",
       "resolution_time": "2026-12-06T18:00:00+00:00",
       "sport": "NFL",
       "venue": "KALSHI"
@@ -169,11 +209,27 @@
       ],
       "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "2798888",
-      "market_title": "Who will win in the upcoming football event Green Bay Packers vs New Orleans Saints scheduled for December 6, 2026 at 6:00 PM UTC?",
+      "market_id": "KXNFLGAME-26DEC06GBNO-GB",
+      "market_title": "Green Bay wins",
       "resolution_time": "2026-12-06T18:00:00+00:00",
       "sport": "NFL",
-      "venue": "PMUS"
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "liquidity",
+        "edge",
+        "nfl_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC06SFNYG-SF",
+      "market_title": "San Francisco wins",
+      "resolution_time": "2026-12-06T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
     },
     {
       "contract_side": "YES",
@@ -190,9 +246,36 @@
       "venue": "PMUS"
     },
     {
+      "contract_side": "YES",
+      "failed_gates": [
+        "edge",
+        "nfl_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC06PHIARI-PHI",
+      "market_title": "Philadelphia wins",
+      "resolution_time": "2026-12-06T21:05:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
       "contract_side": "NO",
       "failed_gates": [
-        "liquidity",
+        "nfl_calibration_safety"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC06PHIARI-ARI",
+      "market_title": "Arizona wins",
+      "resolution_time": "2026-12-06T21:05:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
         "nfl_calibration_safety",
         "risk_reward"
       ],
@@ -205,19 +288,6 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "NO",
-      "failed_gates": [
-        "nfl_calibration_safety"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC06CARMIN-CAR",
-      "market_title": "Carolina wins",
-      "resolution_time": "2026-12-06T21:25:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
       "contract_side": "YES",
       "failed_gates": [
         "nfl_calibration_safety"
@@ -226,6 +296,19 @@
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "KXNFLGAME-26DEC06CARMIN-MIN",
       "market_title": "Minnesota wins",
+      "resolution_time": "2026-12-06T21:25:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "nfl_calibration_safety"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC06CARMIN-CAR",
+      "market_title": "Carolina wins",
       "resolution_time": "2026-12-06T21:25:00+00:00",
       "sport": "NFL",
       "venue": "KALSHI"
@@ -261,13 +344,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-05T07:24:21.659282+00:00",
+  "source_feed_generated_at": "2026-12-05T07:30:52.811252+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 6,
     "games": 14,
-    "pass": 31,
-    "research_candidates": 10,
-    "watch": 10
+    "pass": 48,
+    "research_candidates": 16,
+    "watch": 16
   }
 }
