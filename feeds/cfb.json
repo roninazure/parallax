@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T06:35:55.439550+00:00",
+  "generated_at": "2026-12-05T07:36:41.217807+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -35,13 +35,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 20.26912226,
+      "edge_pp": 19.26912226,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "KXNCAAFGAME-26DEC05TOLBUFF-BUFF",
       "matchup": "Toledo at Buffalo",
       "model_probability": 0.47269122258668944,
-      "price": 0.27,
+      "price": 0.28,
       "selected_team": "Buffalo",
       "sport": "CFB",
       "start_time": "2026-12-05T17:00:00+00:00",
@@ -80,7 +80,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-05T06:35:27.626274+00:00",
+  "source_feed_generated_at": "2026-12-05T07:36:33.454078+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
