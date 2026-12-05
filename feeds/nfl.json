@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:55:20.726981+00:00",
+  "generated_at": "2026-12-05T14:01:19.277446+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -74,23 +74,23 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 18.44470771,
+      "contract_side": "NO",
+      "edge_pp": 17.44470771,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "KXNFLGAME-26DEC10MINNE-NE",
+      "market_id": "2941476",
       "matchup": "MIN at NE",
       "model_probability": 0.4644470770572089,
-      "price": 0.28,
+      "price": 0.29,
       "sport": "NFL",
       "start_time": "2026-12-11T01:15:00+00:00",
-      "venue": "KALSHI"
+      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-05T13:55:05.912431+00:00",
-  "source_schedule_state": "COMPLETE",
+  "source_feed_generated_at": "2026-12-05T14:01:06.768911+00:00",
+  "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
     "buy": 6
