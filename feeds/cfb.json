@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:39:08.408810+00:00",
+  "generated_at": "2026-12-05T11:39:58.284492+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -61,29 +61,14 @@
       "sport": "CFB",
       "start_time": "2026-12-05T17:00:00+00:00",
       "venue": "KALSHI"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 7.10673689,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "2811883",
-      "matchup": "Wake Forest at Miami",
-      "model_probability": 0.49606736893589626,
-      "price": 0.425,
-      "selected_team": "Miami",
-      "sport": "CFB",
-      "start_time": "2026-12-05T17:00:00+00:00",
-      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-05T10:38:36.165070+00:00",
+  "source_feed_generated_at": "2026-12-05T11:39:46.363834+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 5
+    "buy": 4
   }
 }
