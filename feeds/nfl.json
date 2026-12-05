@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:08:09.914166+00:00",
+  "generated_at": "2026-12-05T20:13:29.396277+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -22,13 +22,13 @@
       "edge_pp": 14.85204567,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "2798891",
+      "market_id": "KXNFLGAME-26DEC06LACTB-LAC",
       "matchup": "LAC at TB",
       "model_probability": 0.4285204567179077,
       "price": 0.28,
       "sport": "NFL",
       "start_time": "2026-12-06T18:00:00+00:00",
-      "venue": "POLYMARKET"
+      "venue": "KALSHI"
     },
     {
       "account_specific_costs": "UNKNOWN",
@@ -43,56 +43,14 @@
       "sport": "NFL",
       "start_time": "2026-12-06T21:05:00+00:00",
       "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 13.21875275,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "2798896",
-      "matchup": "BUF at NE",
-      "model_probability": 0.3371875275376681,
-      "price": 0.205,
-      "sport": "NFL",
-      "start_time": "2026-12-06T21:25:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 20.1373451,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "KXNFLGAME-26DEC06HOUPIT-PIT",
-      "matchup": "HOU at PIT",
-      "model_probability": 0.6613734509861904,
-      "price": 0.46,
-      "sport": "NFL",
-      "start_time": "2026-12-07T01:20:00+00:00",
-      "venue": "KALSHI"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 16.44470771,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "KXNFLGAME-26DEC10MINNE-NE",
-      "matchup": "MIN at NE",
-      "model_probability": 0.4644470770572089,
-      "price": 0.3,
-      "sport": "NFL",
-      "start_time": "2026-12-11T01:15:00+00:00",
-      "venue": "KALSHI"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-05T20:07:40.968306+00:00",
+  "source_feed_generated_at": "2026-12-05T20:13:26.113136+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 6
+    "buy": 3
   }
 }
