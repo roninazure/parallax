@@ -1,47 +1,17 @@
 {
-  "generated_at": "2026-12-05T13:42:29.779925+00:00",
+  "generated_at": "2026-12-05T14:45:30.728225+00:00",
   "lane": "CFB",
   "plays": [
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 29.46577459,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3043480",
-      "matchup": "North Texas at UTSA",
-      "model_probability": 0.6446577458666949,
-      "price": 0.35,
-      "selected_team": "UTSA",
-      "sport": "CFB",
-      "start_time": "2026-12-06T01:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 25.23087774,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3005074",
-      "matchup": "Toledo at Buffalo",
-      "model_probability": 0.5273087774133105,
-      "price": 0.275,
-      "selected_team": "Toledo",
-      "sport": "CFB",
-      "start_time": "2026-12-05T17:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 19.26912226,
+      "edge_pp": 20.26912226,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "KXNCAAFGAME-26DEC05TOLBUFF-BUFF",
       "matchup": "Toledo at Buffalo",
       "model_probability": 0.47269122258668944,
-      "price": 0.28,
+      "price": 0.27,
       "selected_team": "Buffalo",
       "sport": "CFB",
       "start_time": "2026-12-05T17:00:00+00:00",
@@ -65,10 +35,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-05T13:42:07.342487+00:00",
+  "source_feed_generated_at": "2026-12-05T14:45:24.731498+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 4
+    "buy": 2
   }
 }
