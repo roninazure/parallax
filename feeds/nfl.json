@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:14:07.817851+00:00",
+  "generated_at": "2026-12-05T14:20:03.484889+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -47,13 +47,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 13.21875275,
+      "edge_pp": 12.96875275,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "2798896",
       "matchup": "BUF at NE",
       "model_probability": 0.3371875275376681,
-      "price": 0.205,
+      "price": 0.2075,
       "sport": "NFL",
       "start_time": "2026-12-06T21:25:00+00:00",
       "venue": "POLYMARKET"
@@ -89,7 +89,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-05T14:13:13.229071+00:00",
+  "source_feed_generated_at": "2026-12-05T14:19:33.984241+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
