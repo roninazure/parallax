@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:08:05.821810+00:00",
+  "generated_at": "2026-12-05T15:15:15.937852+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -22,13 +22,13 @@
       "edge_pp": 14.85204567,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "KXNFLGAME-26DEC06LACTB-LAC",
+      "market_id": "2798891",
       "matchup": "LAC at TB",
       "model_probability": 0.4285204567179077,
       "price": 0.28,
       "sport": "NFL",
       "start_time": "2026-12-06T18:00:00+00:00",
-      "venue": "KALSHI"
+      "venue": "POLYMARKET"
     },
     {
       "account_specific_costs": "UNKNOWN",
@@ -75,7 +75,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-05T15:07:39.290083+00:00",
+  "source_feed_generated_at": "2026-12-05T15:14:43.449352+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
