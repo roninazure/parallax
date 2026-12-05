@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T05:34:59.355112+00:00",
+  "generated_at": "2026-12-05T06:35:55.439550+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -20,13 +20,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 25.73087774,
+      "edge_pp": 25.23087774,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3005074",
       "matchup": "Toledo at Buffalo",
       "model_probability": 0.5273087774133105,
-      "price": 0.27,
+      "price": 0.275,
       "selected_team": "Toledo",
       "sport": "CFB",
       "start_time": "2026-12-05T17:00:00+00:00",
@@ -50,13 +50,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 8.39326311,
+      "edge_pp": 7.39326311,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
       "matchup": "Wake Forest at Miami",
       "model_probability": 0.5039326310641037,
-      "price": 0.42,
+      "price": 0.43,
       "selected_team": "Wake Forest",
       "sport": "CFB",
       "start_time": "2026-12-05T17:00:00+00:00",
@@ -65,13 +65,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 7.60673689,
+      "edge_pp": 7.10673689,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "2811883",
       "matchup": "Wake Forest at Miami",
       "model_probability": 0.49606736893589626,
-      "price": 0.42,
+      "price": 0.425,
       "selected_team": "Miami",
       "sport": "CFB",
       "start_time": "2026-12-05T17:00:00+00:00",
@@ -80,7 +80,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-05T05:34:34.568551+00:00",
+  "source_feed_generated_at": "2026-12-05T06:35:27.626274+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
