@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-05T07:36:41.217807+00:00",
+  "generated_at": "2026-12-05T08:37:30.590042+00:00",
   "lane": "CFB",
   "plays": [
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 29.46577459,
+      "edge_pp": 28.96577459,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3043480",
       "matchup": "North Texas at UTSA",
       "model_probability": 0.6446577458666949,
-      "price": 0.35,
+      "price": 0.355,
       "selected_team": "UTSA",
       "sport": "CFB",
       "start_time": "2026-12-06T01:00:00+00:00",
@@ -80,7 +80,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-05T07:36:33.454078+00:00",
+  "source_feed_generated_at": "2026-12-05T08:37:02.627686+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
