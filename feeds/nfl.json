@@ -1,21 +1,7 @@
 {
-  "generated_at": "2026-12-05T02:09:15.094165+00:00",
+  "generated_at": "2026-12-05T02:15:52.417275+00:00",
   "lane": "NFL",
   "plays": [
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 17.62684756,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "KXNFLGAME-26DEC06CINCLE-CLE",
-      "matchup": "CIN at CLE",
-      "model_probability": 0.42626847559712344,
-      "price": 0.25,
-      "sport": "NFL",
-      "start_time": "2026-12-06T18:00:00+00:00",
-      "venue": "KALSHI"
-    },
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
@@ -43,42 +29,14 @@
       "sport": "NFL",
       "start_time": "2026-12-06T21:05:00+00:00",
       "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 14.21875275,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "2798896",
-      "matchup": "BUF at NE",
-      "model_probability": 0.3371875275376681,
-      "price": 0.195,
-      "sport": "NFL",
-      "start_time": "2026-12-06T21:25:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 20.3873451,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "2798898",
-      "matchup": "HOU at PIT",
-      "model_probability": 0.6613734509861904,
-      "price": 0.4575,
-      "sport": "NFL",
-      "start_time": "2026-12-07T01:20:00+00:00",
-      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-05T02:08:40.096473+00:00",
+  "source_feed_generated_at": "2026-12-05T02:15:51.856093+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 5
+    "buy": 2
   }
 }
