@@ -56,7 +56,7 @@
       "home_team": "NE",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-11T01:15:00+00:00",
-      "status": "BUY"
+      "status": "WATCH"
     },
     {
       "away_team": "ATL",
@@ -163,7 +163,7 @@
       "status": "WATCH"
     }
   ],
-  "generated_at": "2026-12-06T18:12:42.673062+00:00",
+  "generated_at": "2026-12-06T18:18:08.695828+00:00",
   "lane": "NFL",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -272,19 +272,6 @@
       "contract_side": "NO",
       "failed_gates": [
         "liquidity",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC10MINNE-MIN",
-      "market_title": "Minnesota wins",
-      "resolution_time": "2026-12-11T01:15:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
         "edge",
         "nfl_calibration_safety",
         "risk_reward"
@@ -296,6 +283,36 @@
       "resolution_time": "2026-12-13T18:00:00+00:00",
       "sport": "NFL",
       "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "edge",
+        "nfl_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC13ATLCLE-ATL",
+      "market_title": "Atlanta wins",
+      "resolution_time": "2026-12-13T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "edge",
+        "nfl_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC13ATLCLE-CLE",
+      "market_title": "Cleveland wins",
+      "resolution_time": "2026-12-13T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
     },
     {
       "contract_side": "NO",
@@ -385,6 +402,7 @@
     {
       "contract_side": "NO",
       "failed_gates": [
+        "edge",
         "nfl_calibration_safety",
         "risk_reward"
       ],
@@ -445,13 +463,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-06T18:11:51.718276+00:00",
+  "source_feed_generated_at": "2026-12-06T18:17:58.986289+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 5,
+    "buy": 4,
     "games": 20,
     "pass": 34,
-    "research_candidates": 19,
-    "watch": 19
+    "research_candidates": 20,
+    "watch": 20
   }
 }
