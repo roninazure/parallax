@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:26:15.283666+00:00",
+  "generated_at": "2026-12-06T23:31:41.150623+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -18,28 +18,42 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 27.4789691,
+      "contract_side": "YES",
+      "edge_pp": 27.9789691,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "3042900",
+      "market_id": "KXNFLGAME-26DEC13CHIMIA-MIA",
       "matchup": "CHI at MIA",
-      "model_probability": 0.3697896909671945,
-      "price": 0.095,
+      "model_probability": 0.36978969096719455,
+      "price": 0.09,
       "sport": "NFL",
       "start_time": "2026-12-13T18:00:00+00:00",
-      "venue": "POLYMARKET"
+      "venue": "KALSHI"
     },
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 12.18016528,
+      "edge_pp": 11.43016528,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "3042899",
+      "market_id": "KXNFLGAME-26DEC13DENNYJ-DEN",
       "matchup": "DEN at NYJ",
       "model_probability": 0.7743016527936778,
-      "price": 0.6525,
+      "price": 0.66,
+      "sport": "NFL",
+      "start_time": "2026-12-13T18:00:00+00:00",
+      "venue": "KALSHI"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 10.11655696,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3042901",
+      "matchup": "IND at PHI",
+      "model_probability": 0.7711655695828157,
+      "price": 0.67,
       "sport": "NFL",
       "start_time": "2026-12-13T18:00:00+00:00",
       "venue": "POLYMARKET"
@@ -47,35 +61,21 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 7.62831321,
+      "edge_pp": 10.40669098,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "KXNFLGAME-26DEC13TENDET-TEN",
-      "matchup": "TEN at DET",
-      "model_probability": 0.8962831321016987,
-      "price": 0.82,
+      "market_id": "3042896",
+      "matchup": "TB at BAL",
+      "model_probability": 0.6490669097772785,
+      "price": 0.545,
       "sport": "NFL",
       "start_time": "2026-12-13T18:00:00+00:00",
-      "venue": "KALSHI"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 16.26087585,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "KXNFLGAME-26DEC13LACLV-LV",
-      "matchup": "LAC at LV",
-      "model_probability": 0.5226087585243102,
-      "price": 0.36,
-      "sport": "NFL",
-      "start_time": "2026-12-13T21:05:00+00:00",
-      "venue": "KALSHI"
+      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-06T23:25:09.620046+00:00",
+  "source_feed_generated_at": "2026-12-06T23:31:19.883258+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
