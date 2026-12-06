@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:41:47.468410+00:00",
+  "generated_at": "2026-12-06T22:47:12.823958+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -15,28 +15,14 @@
       "sport": "NFL",
       "start_time": "2026-12-07T01:20:00+00:00",
       "venue": "KALSHI"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 17.26087585,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "KXNFLGAME-26DEC13LACLV-LAC",
-      "matchup": "LAC at LV",
-      "model_probability": 0.5226087585243102,
-      "price": 0.35,
-      "sport": "NFL",
-      "start_time": "2026-12-13T21:05:00+00:00",
-      "venue": "KALSHI"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-06T22:41:16.619806+00:00",
+  "source_feed_generated_at": "2026-12-06T22:47:10.609859+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 2
+    "buy": 1
   }
 }

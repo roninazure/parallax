@@ -16,7 +16,7 @@
       "home_team": "SEA",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-08T01:15:00+00:00",
-      "status": "PASS"
+      "status": "WITHHELD_INELIGIBLE"
     },
     {
       "away_team": "MIN",
@@ -104,7 +104,7 @@
       "home_team": "LV",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-13T21:05:00+00:00",
-      "status": "BUY"
+      "status": "WITHHELD_INCOMPLETE_DATA"
     },
     {
       "away_team": "LA",
@@ -131,12 +131,9 @@
       "status": "WATCH"
     }
   ],
-  "generated_at": "2026-12-06T22:41:47.468410+00:00",
+  "generated_at": "2026-12-06T22:47:12.823958+00:00",
   "lane": "NFL",
-  "market_coverage": {
-    "KALSHI": "PARTIAL",
-    "PMUS": "COMPLETE"
-  },
+  "market_coverage": {},
   "read_only": true,
   "research_candidates": [
     {
@@ -443,12 +440,12 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-06T22:41:16.619806+00:00",
+  "source_feed_generated_at": "2026-12-06T22:47:10.609859+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 2,
+    "buy": 1,
     "games": 16,
-    "pass": 31,
+    "pass": 26,
     "research_candidates": 21,
     "watch": 21
   }
