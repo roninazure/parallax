@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:16:49.080238+00:00",
+  "generated_at": "2026-12-06T22:22:14.527856+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -19,52 +19,24 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 10.11655696,
+      "edge_pp": 16.94470771,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "KXNFLGAME-26DEC13INDPHI-IND",
-      "matchup": "IND at PHI",
-      "model_probability": 0.7711655695828157,
-      "price": 0.67,
+      "market_id": "2941476",
+      "matchup": "MIN at NE",
+      "model_probability": 0.4644470770572089,
+      "price": 0.295,
       "sport": "NFL",
-      "start_time": "2026-12-13T18:00:00+00:00",
-      "venue": "KALSHI"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 8.27497369,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "KXNFLGAME-26DEC13NOCAR-NO",
-      "matchup": "NO at CAR",
-      "model_probability": 0.3627497368882674,
-      "price": 0.28,
-      "sport": "NFL",
-      "start_time": "2026-12-13T18:00:00+00:00",
-      "venue": "KALSHI"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 10.90669098,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "KXNFLGAME-26DEC13TBBAL-BAL",
-      "matchup": "TB at BAL",
-      "model_probability": 0.6490669097772785,
-      "price": 0.54,
-      "sport": "NFL",
-      "start_time": "2026-12-13T18:00:00+00:00",
-      "venue": "KALSHI"
+      "start_time": "2026-12-11T01:15:00+00:00",
+      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-06T22:16:22.703707+00:00",
+  "source_feed_generated_at": "2026-12-06T22:22:12.946444+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 4
+    "buy": 2
   }
 }
