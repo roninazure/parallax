@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T06:27:19.466552+00:00",
+  "generated_at": "2026-12-06T06:39:16.761686+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -71,28 +71,14 @@
       "sport": "NFL",
       "start_time": "2026-12-07T01:20:00+00:00",
       "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 15.49011465,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3042904",
-      "matchup": "LAC at LV",
-      "model_probability": 0.5349011465132095,
-      "price": 0.38,
-      "sport": "NFL",
-      "start_time": "2026-12-13T21:05:00+00:00",
-      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-06T06:26:37.672394+00:00",
+  "source_feed_generated_at": "2026-12-06T06:38:45.582826+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 6
+    "buy": 5
   }
 }
