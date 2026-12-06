@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:28:46.647413+00:00",
+  "generated_at": "2026-12-06T22:35:18.740395+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -19,27 +19,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 17.44470771,
+      "edge_pp": 10.11655696,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "KXNFLGAME-26DEC10MINNE-NE",
-      "matchup": "MIN at NE",
-      "model_probability": 0.4644470770572089,
-      "price": 0.29,
-      "sport": "NFL",
-      "start_time": "2026-12-11T01:15:00+00:00",
-      "venue": "KALSHI"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 27.9789691,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "KXNFLGAME-26DEC13CHIMIA-MIA",
-      "matchup": "CHI at MIA",
-      "model_probability": 0.36978969096719455,
-      "price": 0.09,
+      "market_id": "KXNFLGAME-26DEC13INDPHI-PHI",
+      "matchup": "IND at PHI",
+      "model_probability": 0.7711655695828157,
+      "price": 0.67,
       "sport": "NFL",
       "start_time": "2026-12-13T18:00:00+00:00",
       "venue": "KALSHI"
@@ -47,13 +33,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 8.43016528,
+      "edge_pp": 8.27497369,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "KXNFLGAME-26DEC13DENNYJ-DEN",
-      "matchup": "DEN at NYJ",
-      "model_probability": 0.7743016527936778,
-      "price": 0.69,
+      "market_id": "KXNFLGAME-26DEC13NOCAR-NO",
+      "matchup": "NO at CAR",
+      "model_probability": 0.3627497368882674,
+      "price": 0.28,
       "sport": "NFL",
       "start_time": "2026-12-13T18:00:00+00:00",
       "venue": "KALSHI"
@@ -61,10 +47,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-06T22:28:41.540047+00:00",
+  "source_feed_generated_at": "2026-12-06T22:35:06.676891+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 4
+    "buy": 3
   }
 }
