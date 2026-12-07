@@ -48,7 +48,7 @@
       "home_team": "WAS",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-13T18:00:00+00:00",
-      "status": "WATCH"
+      "status": "BUY"
     },
     {
       "away_team": "IND",
@@ -80,7 +80,7 @@
       "home_team": "BAL",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-13T18:00:00+00:00",
-      "status": "BUY"
+      "status": "WATCH"
     },
     {
       "away_team": "TEN",
@@ -96,7 +96,7 @@
       "home_team": "LV",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-13T21:05:00+00:00",
-      "status": "BUY"
+      "status": "WATCH"
     },
     {
       "away_team": "LA",
@@ -123,7 +123,7 @@
       "status": "WATCH"
     }
   ],
-  "generated_at": "2026-12-07T03:30:23.346560+00:00",
+  "generated_at": "2026-12-07T03:35:49.643022+00:00",
   "lane": "NFL",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -148,18 +148,47 @@
       "venue": "PMUS"
     },
     {
+      "contract_side": "YES",
+      "failed_gates": [
+        "edge",
+        "nfl_calibration_safety"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC13ATLCLE-ATL",
+      "market_title": "Atlanta wins",
+      "resolution_time": "2026-12-13T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
       "contract_side": "NO",
       "failed_gates": [
         "liquidity",
+        "edge",
+        "nfl_calibration_safety",
         "risk_reward"
       ],
       "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3042897",
-      "market_title": "Who will win in the upcoming football event Houston Texans vs Washington Commanders scheduled for December 13, 2026 at 6:00 PM UTC?",
+      "market_id": "KXNFLGAME-26DEC13ATLCLE-CLE",
+      "market_title": "Cleveland wins",
       "resolution_time": "2026-12-13T18:00:00+00:00",
       "sport": "NFL",
-      "venue": "PMUS"
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "nfl_calibration_safety"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC13HOUWAS-HOU",
+      "market_title": "Houston wins",
+      "resolution_time": "2026-12-13T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
     },
     {
       "contract_side": "NO",
@@ -178,7 +207,6 @@
     {
       "contract_side": "YES",
       "failed_gates": [
-        "liquidity",
         "edge",
         "nfl_calibration_safety",
         "risk_reward"
@@ -265,34 +293,6 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "NO",
-      "failed_gates": [
-        "liquidity",
-        "nfl_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC13NYGSEA-NYG",
-      "market_title": "New York G wins",
-      "resolution_time": "2026-12-13T21:25:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "nfl_calibration_safety"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC13NYGSEA-SEA",
-      "market_title": "Seattle wins",
-      "resolution_time": "2026-12-13T21:25:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
       "contract_side": "YES",
       "failed_gates": [
         "liquidity",
@@ -310,12 +310,12 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-07T03:29:17.832664+00:00",
+  "source_feed_generated_at": "2026-12-07T03:35:25.010167+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 6,
+    "buy": 5,
     "games": 15,
-    "pass": 32,
+    "pass": 30,
     "research_candidates": 12,
     "watch": 12
   }
