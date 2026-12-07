@@ -2,67 +2,22 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 900,
   "games": [],
-  "generated_at": "2026-12-07T23:22:10.733958+00:00",
+  "generated_at": "2026-12-07T23:36:44.252095+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
     "PMUS": "TARGETED"
   },
   "read_only": true,
-  "research_candidates": [
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "liquidity",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3290136",
-      "matchup": "Kennesaw State at Tulsa",
-      "resolution_time": "2026-12-15T22:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "edge",
-        "cfb_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC12NAVYARMY-NAVY",
-      "matchup": "Navy at Army",
-      "resolution_time": "2026-12-12T20:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "edge",
-        "cfb_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC12NAVYARMY-ARMY",
-      "matchup": "Navy at Army",
-      "resolution_time": "2026-12-12T20:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    }
-  ],
+  "research_candidates": [],
   "schema_version": "parallax.intelligence.v1",
   "source_feed_generated_at": "2026-12-07T23:21:43.807523+00:00",
-  "state": "LIVE",
+  "state": "STALE",
   "summary": {
     "buy": 0,
     "games": 0,
     "pass": 3,
-    "research_candidates": 3,
+    "research_candidates": 0,
     "watch": 3
   }
 }
