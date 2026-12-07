@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-07T17:21:08.093986+00:00",
+  "generated_at": "2026-12-07T18:27:17.629639+00:00",
   "lane": "NHL",
   "plays": [],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-07T17:20:48.330083+00:00",
+  "source_feed_generated_at": "2026-12-07T18:27:07.635813+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
