@@ -1,5 +1,5 @@
 {
-  "fees_status": "UNCERTIFIED",
+  "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 900,
   "games": [
     {
@@ -8,7 +8,7 @@
       "home_team": "SEA",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-08T01:15:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
+      "status": "WATCH"
     },
     {
       "away_team": "MIN",
@@ -16,7 +16,7 @@
       "home_team": "NE",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-11T01:15:00+00:00",
-      "status": "WATCH"
+      "status": "BUY"
     },
     {
       "away_team": "ATL",
@@ -32,7 +32,7 @@
       "home_team": "MIA",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-13T18:00:00+00:00",
-      "status": "WATCH"
+      "status": "BUY"
     },
     {
       "away_team": "DEN",
@@ -40,7 +40,7 @@
       "home_team": "NYJ",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-13T18:00:00+00:00",
-      "status": "WATCH"
+      "status": "BUY"
     },
     {
       "away_team": "HOU",
@@ -64,7 +64,7 @@
       "home_team": "CIN",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-13T18:00:00+00:00",
-      "status": "WATCH"
+      "status": "PASS"
     },
     {
       "away_team": "NO",
@@ -80,7 +80,7 @@
       "home_team": "BAL",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-13T18:00:00+00:00",
-      "status": "WATCH"
+      "status": "BUY"
     },
     {
       "away_team": "TEN",
@@ -88,7 +88,7 @@
       "home_team": "DET",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-13T18:00:00+00:00",
-      "status": "WATCH"
+      "status": "BUY"
     },
     {
       "away_team": "LAC",
@@ -96,7 +96,7 @@
       "home_team": "LV",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-13T21:05:00+00:00",
-      "status": "WITHHELD_INCOMPLETE_DATA"
+      "status": "WATCH"
     },
     {
       "away_team": "LA",
@@ -112,7 +112,7 @@
       "home_team": "SEA",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-13T21:25:00+00:00",
-      "status": "WATCH"
+      "status": "BUY"
     },
     {
       "away_team": "BUF",
@@ -128,27 +128,46 @@
       "home_team": "JAX",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-15T01:15:00+00:00",
-      "status": "WATCH"
+      "status": "BUY"
     }
   ],
-  "generated_at": "2026-12-07T11:11:54.475657+00:00",
+  "generated_at": "2026-12-07T11:13:00.074300+00:00",
   "lane": "NFL",
-  "market_coverage": {},
+  "market_coverage": {
+    "KALSHI": "PARTIAL",
+    "PMUS": "COMPLETE"
+  },
   "read_only": true,
   "research_candidates": [
     {
       "contract_side": "NO",
       "failed_gates": [
-        "stale_data"
+        "edge",
+        "nfl_calibration_safety",
+        "risk_reward"
       ],
       "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "2941476",
-      "market_title": "Who will win in the upcoming football event Minnesota Vikings vs New England Patriots scheduled for December 11, 2026 at 1:15 AM UTC?",
-      "reason": "PARALLAX previously certified a BUY at $0.3125 at 2026-12-07T11:05:16.974509+00:00; that executable quote expired at 2026-12-07T11:06:14.578172+00:00. Revalidation is required before acting.",
-      "resolution_time": "2026-12-11T01:15:00+00:00",
+      "market_id": "KXNFLGAME-26DEC07DALSEA-DAL",
+      "market_title": "Dallas wins",
+      "resolution_time": "2026-12-08T01:15:00+00:00",
       "sport": "NFL",
-      "venue": "PMUS"
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "edge",
+        "nfl_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC07DALSEA-SEA",
+      "market_title": "Seattle wins",
+      "resolution_time": "2026-12-08T01:15:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
     },
     {
       "contract_side": "YES",
@@ -167,32 +186,33 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "NO",
-      "failed_gates": [
-        "stale_data"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3042900",
-      "market_title": "Who will win in the upcoming football event Chicago Bears vs Miami Dolphins scheduled for December 13, 2026 at 6:00 PM UTC?",
-      "reason": "PARALLAX previously certified a BUY at $0.0725 at 2026-12-07T11:05:17.057945+00:00; that executable quote expired at 2026-12-07T11:06:14.562414+00:00. Revalidation is required before acting.",
-      "resolution_time": "2026-12-13T18:00:00+00:00",
-      "sport": "NFL",
-      "venue": "PMUS"
-    },
-    {
       "contract_side": "YES",
       "failed_gates": [
-        "stale_data"
+        "edge",
+        "nfl_calibration_safety",
+        "risk_reward"
       ],
       "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3042899",
-      "market_title": "Who will win in the upcoming football event Denver Broncos vs New York Jets scheduled for December 13, 2026 at 6:00 PM UTC?",
-      "reason": "PARALLAX previously certified a BUY at $0.6400 at 2026-12-07T11:05:17.090784+00:00; that executable quote expired at 2026-12-07T11:06:14.563386+00:00. Revalidation is required before acting.",
+      "market_id": "KXNFLGAME-26DEC13ATLCLE-ATL",
+      "market_title": "Atlanta wins",
       "resolution_time": "2026-12-13T18:00:00+00:00",
       "sport": "NFL",
-      "venue": "PMUS"
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "edge",
+        "nfl_calibration_safety"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC13ATLCLE-CLE",
+      "market_title": "Cleveland wins",
+      "resolution_time": "2026-12-13T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
     },
     {
       "contract_side": "NO",
@@ -223,36 +243,6 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "NO",
-      "failed_gates": [
-        "edge",
-        "nfl_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC13KCCIN-CIN",
-      "market_title": "Cincinnati wins",
-      "resolution_time": "2026-12-13T18:00:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "edge",
-        "nfl_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC13KCCIN-KC",
-      "market_title": "Kansas City wins",
-      "resolution_time": "2026-12-13T18:00:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
       "contract_side": "YES",
       "failed_gates": [
         "nfl_calibration_safety"
@@ -261,62 +251,6 @@
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "3042902",
       "market_title": "Who will win in the upcoming football event New Orleans Saints vs Carolina Panthers scheduled for December 13, 2026 at 6:00 PM UTC?",
-      "resolution_time": "2026-12-13T18:00:00+00:00",
-      "sport": "NFL",
-      "venue": "PMUS"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "liquidity",
-        "nfl_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC13NOCAR-CAR",
-      "market_title": "Carolina wins",
-      "resolution_time": "2026-12-13T18:00:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "nfl_calibration_safety"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC13NOCAR-NO",
-      "market_title": "New Orleans wins",
-      "resolution_time": "2026-12-13T18:00:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "stale_data"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC13TBBAL-TB",
-      "market_title": "Tampa Bay wins",
-      "reason": "PARALLAX previously certified a BUY at $0.5400 at 2026-12-07T11:05:29.825148+00:00; that executable quote expired at 2026-12-07T11:06:29.796580+00:00. Revalidation is required before acting.",
-      "resolution_time": "2026-12-13T18:00:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "stale_data"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3042903",
-      "market_title": "Who will win in the upcoming football event Tennessee Titans vs Detroit Lions scheduled for December 13, 2026 at 6:00 PM UTC?",
-      "reason": "PARALLAX previously certified a BUY at $0.8200 at 2026-12-07T11:05:29.881429+00:00; that executable quote expired at 2026-12-07T11:06:17.645806+00:00. Revalidation is required before acting.",
       "resolution_time": "2026-12-13T18:00:00+00:00",
       "sport": "NFL",
       "venue": "PMUS"
@@ -336,20 +270,6 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "NO",
-      "failed_gates": [
-        "liquidity",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC13LACLV-LV",
-      "market_title": "Las Vegas wins",
-      "resolution_time": "2026-12-13T21:05:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
       "contract_side": "YES",
       "failed_gates": [
         "edge",
@@ -363,6 +283,35 @@
       "resolution_time": "2026-12-13T21:25:00+00:00",
       "sport": "NFL",
       "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "edge",
+        "nfl_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC13LARSF-LAR",
+      "market_title": "Los Angeles R wins",
+      "resolution_time": "2026-12-13T21:25:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "edge",
+        "nfl_calibration_safety"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC13LARSF-SF",
+      "market_title": "San Francisco wins",
+      "resolution_time": "2026-12-13T21:25:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
     },
     {
       "contract_side": "NO",
@@ -381,6 +330,19 @@
     {
       "contract_side": "YES",
       "failed_gates": [
+        "nfl_calibration_safety"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC13NYGSEA-SEA",
+      "market_title": "Seattle wins",
+      "resolution_time": "2026-12-13T21:25:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
         "liquidity",
         "edge",
         "nfl_calibration_safety",
@@ -393,30 +355,16 @@
       "resolution_time": "2026-12-14T01:20:00+00:00",
       "sport": "NFL",
       "venue": "PMUS"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "liquidity",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3073438",
-      "market_title": "Who will win in the upcoming football event Pittsburgh Steelers vs Jacksonville Jaguars scheduled for December 15, 2026 at 1:15 AM UTC?",
-      "resolution_time": "2026-12-15T01:15:00+00:00",
-      "sport": "NFL",
-      "venue": "PMUS"
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-07T11:11:53.423065+00:00",
+  "source_feed_generated_at": "2026-12-07T11:12:16.043222+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 0,
+    "buy": 7,
     "games": 16,
-    "pass": 26,
-    "research_candidates": 19,
-    "watch": 19
+    "pass": 32,
+    "research_candidates": 15,
+    "watch": 15
   }
 }
