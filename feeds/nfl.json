@@ -1,21 +1,7 @@
 {
-  "generated_at": "2026-12-07T08:50:09.440599+00:00",
+  "generated_at": "2026-12-07T08:51:15.069322+00:00",
   "lane": "NFL",
   "plays": [
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 29.23737922,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3042900",
-      "matchup": "CHI at MIA",
-      "model_probability": 0.3648737922180041,
-      "price": 0.0725,
-      "sport": "NFL",
-      "start_time": "2026-12-13T18:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
@@ -28,6 +14,20 @@
       "price": 0.31,
       "sport": "NFL",
       "start_time": "2026-12-11T01:15:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 29.23737922,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3042900",
+      "matchup": "CHI at MIA",
+      "model_probability": 0.3648737922180041,
+      "price": 0.0725,
+      "sport": "NFL",
+      "start_time": "2026-12-13T18:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -57,14 +57,28 @@
       "sport": "NFL",
       "start_time": "2026-12-13T18:00:00+00:00",
       "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 16.26087585,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "KXNFLGAME-26DEC13LACLV-LAC",
+      "matchup": "LAC at LV",
+      "model_probability": 0.5226087585243102,
+      "price": 0.36,
+      "sport": "NFL",
+      "start_time": "2026-12-13T21:05:00+00:00",
+      "venue": "KALSHI"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-07T08:50:07.668215+00:00",
+  "source_feed_generated_at": "2026-12-07T08:50:13.184320+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 4
+    "buy": 5
   }
 }
