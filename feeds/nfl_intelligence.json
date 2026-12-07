@@ -3,14 +3,6 @@
   "freshness_seconds": 900,
   "games": [
     {
-      "away_team": "HOU",
-      "game_id": "2026_13_HOU_PIT",
-      "home_team": "PIT",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-07T01:20:00+00:00",
-      "status": "BUY"
-    },
-    {
       "away_team": "DAL",
       "game_id": "2026_13_DAL_SEA",
       "home_team": "SEA",
@@ -131,7 +123,7 @@
       "status": "WATCH"
     }
   ],
-  "generated_at": "2026-12-07T01:19:02.639400+00:00",
+  "generated_at": "2026-12-07T01:20:09.858482+00:00",
   "lane": "NFL",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -351,7 +343,7 @@
   "state": "LIVE",
   "summary": {
     "buy": 4,
-    "games": 16,
+    "games": 15,
     "pass": 31,
     "research_candidates": 14,
     "watch": 14
