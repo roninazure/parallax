@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:04:14.421130+00:00",
+  "generated_at": "2026-12-07T00:09:40.189552+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -18,14 +18,14 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 12.18016528,
+      "contract_side": "NO",
+      "edge_pp": 9.86655696,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "3042899",
-      "matchup": "DEN at NYJ",
-      "model_probability": 0.7743016527936778,
-      "price": 0.6525,
+      "market_id": "3042901",
+      "matchup": "IND at PHI",
+      "model_probability": 0.7711655695828157,
+      "price": 0.6725,
       "sport": "NFL",
       "start_time": "2026-12-13T18:00:00+00:00",
       "venue": "POLYMARKET"
@@ -33,38 +33,24 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 8.27497369,
+      "edge_pp": 14.26087585,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "KXNFLGAME-26DEC13NOCAR-NO",
-      "matchup": "NO at CAR",
-      "model_probability": 0.3627497368882674,
-      "price": 0.28,
+      "market_id": "KXNFLGAME-26DEC13LACLV-LAC",
+      "matchup": "LAC at LV",
+      "model_probability": 0.5226087585243102,
+      "price": 0.38,
       "sport": "NFL",
-      "start_time": "2026-12-13T18:00:00+00:00",
-      "venue": "KALSHI"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 10.90669098,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "KXNFLGAME-26DEC13TBBAL-TB",
-      "matchup": "TB at BAL",
-      "model_probability": 0.6490669097772785,
-      "price": 0.54,
-      "sport": "NFL",
-      "start_time": "2026-12-13T18:00:00+00:00",
+      "start_time": "2026-12-13T21:05:00+00:00",
       "venue": "KALSHI"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-07T00:03:10.950835+00:00",
+  "source_feed_generated_at": "2026-12-07T00:09:21.380510+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 4
+    "buy": 3
   }
 }
