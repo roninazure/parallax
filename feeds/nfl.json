@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:16:10.259698+00:00",
+  "generated_at": "2026-12-07T00:21:35.740183+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -19,27 +19,41 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 16.44470771,
+      "edge_pp": 11.54768713,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "KXNFLGAME-26DEC10MINNE-NE",
-      "matchup": "MIN at NE",
-      "model_probability": 0.4644470770572089,
-      "price": 0.3,
+      "market_id": "3042899",
+      "matchup": "DEN at NYJ",
+      "model_probability": 0.7779768712640798,
+      "price": 0.6625,
       "sport": "NFL",
-      "start_time": "2026-12-11T01:15:00+00:00",
+      "start_time": "2026-12-13T18:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 8.64391753,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "KXNFLGAME-26DEC13INDPHI-IND",
+      "matchup": "IND at PHI",
+      "model_probability": 0.7564391752989784,
+      "price": 0.67,
+      "sport": "NFL",
+      "start_time": "2026-12-13T18:00:00+00:00",
       "venue": "KALSHI"
     },
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 11.79768713,
+      "edge_pp": 8.27497369,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "KXNFLGAME-26DEC13DENNYJ-DEN",
-      "matchup": "DEN at NYJ",
-      "model_probability": 0.7779768712640798,
-      "price": 0.66,
+      "market_id": "KXNFLGAME-26DEC13NOCAR-NO",
+      "matchup": "NO at CAR",
+      "model_probability": 0.3627497368882674,
+      "price": 0.28,
       "sport": "NFL",
       "start_time": "2026-12-13T18:00:00+00:00",
       "venue": "KALSHI"
@@ -47,10 +61,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-07T00:15:29.266778+00:00",
+  "source_feed_generated_at": "2026-12-07T00:21:32.719744+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 3
+    "buy": 4
   }
 }
