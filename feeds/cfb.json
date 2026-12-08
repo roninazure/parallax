@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:34:37.705018+00:00",
+  "generated_at": "2026-12-08T17:35:09.265608+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -16,14 +16,29 @@
       "sport": "CFB",
       "start_time": "2026-12-16T02:00:00+00:00",
       "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 6.65911381,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "KXNCAAFGAME-26DEC12NAVYARMY-NAVY",
+      "matchup": "Navy at Army",
+      "model_probability": 0.5165911380989195,
+      "price": 0.45,
+      "selected_team": "Army",
+      "sport": "CFB",
+      "start_time": "2026-12-12T20:00:00+00:00",
+      "venue": "KALSHI"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-08T16:34:31.534479+00:00",
+  "source_feed_generated_at": "2026-12-08T17:34:54.594146+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 1
+    "buy": 2
   }
 }
