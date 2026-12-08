@@ -1,13 +1,29 @@
 {
-  "generated_at": "2026-12-08T00:22:57.684418+00:00",
+  "generated_at": "2026-12-08T01:25:05.320037+00:00",
   "lane": "CFB",
-  "plays": [],
+  "plays": [
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 21.70104203,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3290136",
+      "matchup": "Kennesaw State at Tulsa",
+      "model_probability": 0.5170104203293183,
+      "price": 0.3,
+      "selected_team": "Tulsa",
+      "sport": "CFB",
+      "start_time": "2026-12-15T22:30:00+00:00",
+      "venue": "POLYMARKET"
+    }
+  ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-08T00:22:54.854636+00:00",
+  "source_feed_generated_at": "2026-12-08T01:23:54.901600+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 0
+    "buy": 1
   }
 }
