@@ -1,23 +1,50 @@
 {
-  "fees_status": "UNCERTIFIED",
+  "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 900,
   "games": [],
-  "generated_at": "2026-12-08T22:52:20.962000+00:00",
+  "generated_at": "2026-12-08T23:37:25.341728+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
     "PMUS": "TARGETED"
   },
   "read_only": true,
-  "research_candidates": [],
+  "research_candidates": [
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "cfb_calibration_safety"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC12NAVYARMY-NAVY",
+      "matchup": "Navy at Army",
+      "resolution_time": "2026-12-12T20:00:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "cfb_calibration_safety"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC12NAVYARMY-ARMY",
+      "matchup": "Navy at Army",
+      "resolution_time": "2026-12-12T20:00:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    }
+  ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-08T22:36:49.696146+00:00",
-  "state": "STALE",
+  "source_feed_generated_at": "2026-12-08T23:37:12.639173+00:00",
+  "state": "LIVE",
   "summary": {
-    "buy": 0,
+    "buy": 2,
     "games": 0,
     "pass": 6,
-    "research_candidates": 0,
+    "research_candidates": 2,
     "watch": 2
   }
 }
