@@ -3,14 +3,6 @@
   "freshness_seconds": 900,
   "games": [
     {
-      "away_team": "DAL",
-      "game_id": "2026_13_DAL_SEA",
-      "home_team": "SEA",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-08T01:15:00+00:00",
-      "status": "WATCH"
-    },
-    {
       "away_team": "MIN",
       "game_id": "2026_14_MIN_NE",
       "home_team": "NE",
@@ -131,7 +123,7 @@
       "status": "BUY"
     }
   ],
-  "generated_at": "2026-12-08T01:09:28.999321+00:00",
+  "generated_at": "2026-12-08T01:15:31.703439+00:00",
   "lane": "NFL",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -139,51 +131,6 @@
   },
   "read_only": true,
   "research_candidates": [
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "edge",
-        "nfl_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "2845639",
-      "market_title": "Who will win in the upcoming football event Dallas Cowboys vs Seattle Seahawks scheduled for December 8, 2026 at 1:15 AM UTC?",
-      "resolution_time": "2026-12-08T01:15:00+00:00",
-      "sport": "NFL",
-      "venue": "PMUS"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "edge",
-        "nfl_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC07DALSEA-DAL",
-      "market_title": "Dallas wins",
-      "resolution_time": "2026-12-08T01:15:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "edge",
-        "nfl_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC07DALSEA-SEA",
-      "market_title": "Seattle wins",
-      "resolution_time": "2026-12-08T01:15:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
     {
       "contract_side": "NO",
       "failed_gates": [
@@ -320,9 +267,9 @@
   "state": "LIVE",
   "summary": {
     "buy": 9,
-    "games": 16,
+    "games": 15,
     "pass": 31,
-    "research_candidates": 12,
+    "research_candidates": 9,
     "watch": 12
   }
 }
