@@ -2,19 +2,19 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 900,
   "games": [],
-  "generated_at": "2026-12-08T04:28:54.371690+00:00",
+  "generated_at": "2026-12-08T04:29:58.693805+00:00",
   "lane": "NFL",
   "market_coverage": {},
   "read_only": true,
   "research_candidates": [],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-08T04:28:55.237766+00:00",
+  "source_feed_generated_at": "2026-12-08T04:29:58.879147+00:00",
   "state": "STALE",
   "summary": {
-    "buy": 6,
+    "buy": 4,
     "games": 0,
-    "pass": 7,
+    "pass": 26,
     "research_candidates": 0,
-    "watch": 4
+    "watch": 13
   }
 }
