@@ -1,39 +1,23 @@
 {
-  "fees_status": "SEE_CERTIFIED_BUY_FEED",
+  "fees_status": "UNCERTIFIED",
   "freshness_seconds": 900,
   "games": [],
-  "generated_at": "2026-12-09T04:39:15.680276+00:00",
+  "generated_at": "2026-12-09T04:54:20.524036+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
     "PMUS": "TARGETED"
   },
   "read_only": true,
-  "research_candidates": [
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "edge",
-        "cfb_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3024850",
-      "matchup": "Navy at Army",
-      "resolution_time": "2026-12-12T20:00:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    }
-  ],
+  "research_candidates": [],
   "schema_version": "parallax.intelligence.v1",
   "source_feed_generated_at": "2026-12-09T04:39:07.754198+00:00",
-  "state": "LIVE",
+  "state": "STALE",
   "summary": {
-    "buy": 3,
+    "buy": 0,
     "games": 0,
     "pass": 5,
-    "research_candidates": 1,
+    "research_candidates": 0,
     "watch": 1
   }
 }
