@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:42:30.440427+00:00",
+  "generated_at": "2026-12-09T19:43:34.988764+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -33,26 +33,26 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 19.79768713,
+      "edge_pp": 19.64391753,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "KXNFLGAME-26DEC13DENNYJ-NYJ",
-      "matchup": "DEN at NYJ",
-      "model_probability": 0.7779768712640798,
-      "price": 0.58,
+      "market_id": "3042901",
+      "matchup": "IND at PHI",
+      "model_probability": 0.7564391752989784,
+      "price": 0.56,
       "sport": "NFL",
       "start_time": "2026-12-13T18:00:00+00:00",
-      "venue": "KALSHI"
+      "venue": "POLYMARKET"
     },
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 19.64391753,
+      "edge_pp": 8.90669098,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "KXNFLGAME-26DEC13INDPHI-PHI",
-      "matchup": "IND at PHI",
-      "model_probability": 0.7564391752989784,
+      "market_id": "KXNFLGAME-26DEC13TBBAL-BAL",
+      "matchup": "TB at BAL",
+      "model_probability": 0.6490669097772785,
       "price": 0.56,
       "sport": "NFL",
       "start_time": "2026-12-13T18:00:00+00:00",
@@ -74,17 +74,17 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 10.76087585,
+      "contract_side": "NO",
+      "edge_pp": 11.26087585,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "3042904",
+      "market_id": "KXNFLGAME-26DEC13LACLV-LV",
       "matchup": "LAC at LV",
       "model_probability": 0.5226087585243102,
-      "price": 0.415,
+      "price": 0.41,
       "sport": "NFL",
       "start_time": "2026-12-13T21:05:00+00:00",
-      "venue": "POLYMARKET"
+      "venue": "KALSHI"
     },
     {
       "account_specific_costs": "UNKNOWN",
@@ -103,7 +103,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-09T19:42:25.665685+00:00",
+  "source_feed_generated_at": "2026-12-09T19:43:13.094055+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
