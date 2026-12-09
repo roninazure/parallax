@@ -1,21 +1,7 @@
 {
-  "generated_at": "2026-12-09T09:32:09.448721+00:00",
+  "generated_at": "2026-12-09T09:33:13.594721+00:00",
   "lane": "NFL",
   "plays": [
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 15.76389612,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "KXNFLGAME-26DEC10MINNE-MIN",
-      "matchup": "MIN at NE",
-      "model_probability": 0.4776389612093934,
-      "price": 0.32,
-      "sport": "NFL",
-      "start_time": "2026-12-11T01:15:00+00:00",
-      "venue": "KALSHI"
-    },
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
@@ -113,11 +99,25 @@
       "sport": "NFL",
       "start_time": "2026-12-15T01:15:00+00:00",
       "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 15.76389612,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "KXNFLGAME-26DEC10MINNE-MIN",
+      "matchup": "MIN at NE",
+      "model_probability": 0.4776389612093934,
+      "price": 0.32,
+      "sport": "NFL",
+      "start_time": "2026-12-11T01:15:00+00:00",
+      "venue": "KALSHI"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-09T09:32:00.314346+00:00",
+  "source_feed_generated_at": "2026-12-09T09:33:11.028301+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
