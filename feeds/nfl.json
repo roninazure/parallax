@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:55:53.246466+00:00",
+  "generated_at": "2026-12-09T07:56:57.472915+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -46,17 +46,17 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 18.14391753,
+      "contract_side": "YES",
+      "edge_pp": 18.64391753,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "3042901",
+      "market_id": "KXNFLGAME-26DEC13INDPHI-PHI",
       "matchup": "IND at PHI",
       "model_probability": 0.7564391752989784,
-      "price": 0.575,
+      "price": 0.57,
       "sport": "NFL",
       "start_time": "2026-12-13T18:00:00+00:00",
-      "venue": "POLYMARKET"
+      "venue": "KALSHI"
     },
     {
       "account_specific_costs": "UNKNOWN",
@@ -117,7 +117,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-09T07:55:51.278372+00:00",
+  "source_feed_generated_at": "2026-12-09T07:56:37.746788+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
