@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:39:42.045051+00:00",
+  "generated_at": "2026-12-13T16:40:46.274377+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -158,20 +158,6 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 10.03042296,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3270677",
-      "matchup": "MIA at GB",
-      "model_probability": 0.21530422956361672,
-      "price": 0.115,
-      "sport": "NFL",
-      "start_time": "2026-12-20T18:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
       "edge_pp": 20.33321734,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
@@ -187,10 +173,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-13T16:39:37.162990+00:00",
+  "source_feed_generated_at": "2026-12-13T16:40:24.765937+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 13
+    "buy": 12
   }
 }
