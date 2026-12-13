@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-13T23:17:32.937982+00:00",
+  "generated_at": "2026-12-13T23:18:37.078576+00:00",
   "lane": "NFL",
   "plays": [
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 9.43173513,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3270684",
+      "matchup": "JAX at HOU",
+      "model_probability": 0.5618173512655757,
+      "price": 0.4675,
+      "sport": "NFL",
+      "start_time": "2026-12-20T18:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
@@ -19,20 +33,6 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 18.14133976,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3237807",
-      "matchup": "CHI at BUF",
-      "model_probability": 0.7414133975814955,
-      "price": 0.56,
-      "sport": "NFL",
-      "start_time": "2026-12-20T01:20:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
       "edge_pp": 20.24032662,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
@@ -43,14 +43,28 @@
       "sport": "NFL",
       "start_time": "2026-12-18T01:15:00+00:00",
       "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 18.14133976,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3237807",
+      "matchup": "CHI at BUF",
+      "model_probability": 0.7414133975814955,
+      "price": 0.56,
+      "sport": "NFL",
+      "start_time": "2026-12-20T01:20:00+00:00",
+      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-13T23:17:31.320937+00:00",
+  "source_feed_generated_at": "2026-12-13T23:18:35.967259+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 3
+    "buy": 4
   }
 }
