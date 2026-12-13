@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:33:17.990262+00:00",
+  "generated_at": "2026-12-13T21:34:22.722358+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -14,20 +14,6 @@
       "price": 0.2775,
       "sport": "NFL",
       "start_time": "2026-12-15T01:15:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 21.39133976,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3237807",
-      "matchup": "CHI at BUF",
-      "model_probability": 0.7414133975814955,
-      "price": 0.5275,
-      "sport": "NFL",
-      "start_time": "2026-12-20T01:20:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -47,10 +33,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-13T21:33:03.889714+00:00",
+  "source_feed_generated_at": "2026-12-13T21:34:19.001511+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 3
+    "buy": 2
   }
 }
