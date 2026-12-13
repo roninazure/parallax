@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-13T20:42:41.837022+00:00",
+  "generated_at": "2026-12-13T20:43:46.023976+00:00",
   "lane": "NFL",
   "plays": [
     {
       "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 24.90275091,
+      "contract_side": "NO",
+      "edge_pp": 9.15517248,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "3073438",
-      "matchup": "PIT at JAX",
-      "model_probability": 0.5265275090988981,
-      "price": 0.2775,
+      "market_id": "3270684",
+      "matchup": "JAX at HOU",
+      "model_probability": 0.5765517248394664,
+      "price": 0.485,
       "sport": "NFL",
-      "start_time": "2026-12-15T01:15:00+00:00",
+      "start_time": "2026-12-20T18:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -33,20 +33,6 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 8.72795056,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3270686",
-      "matchup": "DEN at LV",
-      "model_probability": 0.7347795055972854,
-      "price": 0.6475,
-      "sport": "NFL",
-      "start_time": "2026-12-20T21:25:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
       "edge_pp": 12.26087585,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
@@ -57,11 +43,25 @@
       "sport": "NFL",
       "start_time": "2026-12-13T21:05:00+00:00",
       "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 24.90275091,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3073438",
+      "matchup": "PIT at JAX",
+      "model_probability": 0.5265275090988981,
+      "price": 0.2775,
+      "sport": "NFL",
+      "start_time": "2026-12-15T01:15:00+00:00",
+      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-13T20:42:39.931707+00:00",
+  "source_feed_generated_at": "2026-12-13T20:43:44.117646+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
