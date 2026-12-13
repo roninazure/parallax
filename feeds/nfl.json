@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:26:37.934948+00:00",
+  "generated_at": "2026-12-13T20:27:42.294956+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -32,20 +32,6 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 27.21441354,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3237806",
-      "matchup": "SEA at PHI",
-      "model_probability": 0.5021441353744764,
-      "price": 0.23,
-      "sport": "NFL",
-      "start_time": "2026-12-19T22:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
       "edge_pp": 9.06481684,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
@@ -57,28 +43,14 @@
       "sport": "NFL",
       "start_time": "2026-12-20T18:00:00+00:00",
       "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 8.72795056,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3270686",
-      "matchup": "DEN at LV",
-      "model_probability": 0.7347795055972854,
-      "price": 0.6475,
-      "sport": "NFL",
-      "start_time": "2026-12-20T21:25:00+00:00",
-      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-13T20:26:37.670985+00:00",
+  "source_feed_generated_at": "2026-12-13T20:27:24.616154+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 5
+    "buy": 3
   }
 }
