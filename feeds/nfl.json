@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-14T00:29:29.511985+00:00",
+  "generated_at": "2026-12-14T00:30:33.946757+00:00",
   "lane": "NFL",
   "plays": [
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 24.65275091,
+      "edge_pp": 24.90275091,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3073438",
       "matchup": "PIT at JAX",
       "model_probability": 0.5265275090988981,
-      "price": 0.28,
+      "price": 0.2775,
       "sport": "NFL",
       "start_time": "2026-12-15T01:15:00+00:00",
       "venue": "POLYMARKET"
@@ -61,7 +61,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-14T00:29:27.298904+00:00",
+  "source_feed_generated_at": "2026-12-14T00:30:13.780679+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
