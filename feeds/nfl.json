@@ -1,21 +1,7 @@
 {
-  "generated_at": "2026-12-14T05:31:49.659496+00:00",
+  "generated_at": "2026-12-14T05:32:53.676585+00:00",
   "lane": "NFL",
   "plays": [
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 10.45957684,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3270679",
-      "matchup": "IND at TEN",
-      "model_probability": 0.602095768420298,
-      "price": 0.4975,
-      "sport": "NFL",
-      "start_time": "2026-12-20T18:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
@@ -46,16 +32,16 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 28.73001232,
+      "contract_side": "YES",
+      "edge_pp": 10.45957684,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "3237806",
-      "matchup": "SEA at PHI",
-      "model_probability": 0.4748001232076271,
-      "price": 0.1875,
+      "market_id": "3270679",
+      "matchup": "IND at TEN",
+      "model_probability": 0.602095768420298,
+      "price": 0.4975,
       "sport": "NFL",
-      "start_time": "2026-12-19T22:00:00+00:00",
+      "start_time": "2026-12-20T18:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -75,10 +61,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-14T05:31:48.771658+00:00",
+  "source_feed_generated_at": "2026-12-14T05:32:52.396692+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 5
+    "buy": 4
   }
 }
