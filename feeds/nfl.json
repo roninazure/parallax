@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:36:24.495186+00:00",
+  "generated_at": "2026-12-14T02:37:29.641920+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -29,28 +29,14 @@
       "sport": "NFL",
       "start_time": "2026-12-18T01:15:00+00:00",
       "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 11.18173513,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3270684",
-      "matchup": "JAX at HOU",
-      "model_probability": 0.5618173512655757,
-      "price": 0.45,
-      "sport": "NFL",
-      "start_time": "2026-12-20T18:00:00+00:00",
-      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-14T02:36:10.472928+00:00",
+  "source_feed_generated_at": "2026-12-14T02:37:29.518400+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 3
+    "buy": 2
   }
 }
