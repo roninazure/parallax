@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-15T07:15:15.608433+00:00",
+  "generated_at": "2026-12-15T08:15:06.600131+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -89,20 +89,6 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3312824",
-      "matchup": "Western Michigan at Texas State",
-      "resolution_time": "2026-12-21T19:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "KXNCAAFGAME-26DEC18CINALA-CIN",
       "matchup": "Cincinnati at Alabama",
       "resolution_time": "2026-12-18T19:30:00+00:00",
@@ -138,21 +124,6 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "YES",
-      "failed_gates": [
-        "liquidity",
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3357960",
-      "matchup": "Arizona State at Washington",
-      "resolution_time": "2026-12-23T01:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
       "contract_side": "NO",
       "failed_gates": [
         "fees_unknown",
@@ -163,20 +134,6 @@
       "market_id": "3310088",
       "matchup": "App State at Middle Tennessee",
       "resolution_time": "2026-12-21T16:00:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3357959",
-      "matchup": "Toledo at Georgia Southern",
-      "resolution_time": "2026-12-22T22:00:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -263,75 +220,16 @@
       "resolution_time": "2026-12-19T01:00:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC18INDBYU-IND",
-      "matchup": "Indiana at BYU",
-      "resolution_time": "2026-12-19T01:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC18INDBYU-BYU",
-      "matchup": "Indiana at BYU",
-      "resolution_time": "2026-12-19T01:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3301489",
-      "matchup": "UConn at Florida Atlantic",
-      "resolution_time": "2026-12-18T16:00:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "liquidity",
-        "fees_unknown",
-        "edge",
-        "cfb_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3338594",
-      "matchup": "Delaware at Miami (OH)",
-      "resolution_time": "2026-12-22T18:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-15T07:14:19.861514+00:00",
+  "source_feed_generated_at": "2026-12-15T08:15:05.900684+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
     "games": 0,
-    "pass": 22,
-    "research_candidates": 22,
-    "watch": 22
+    "pass": 15,
+    "research_candidates": 15,
+    "watch": 15
   }
 }
