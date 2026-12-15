@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-15T20:26:35.897867+00:00",
+  "generated_at": "2026-12-15T21:27:36.572514+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -53,20 +53,6 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC15UNTBUFF-BUFF",
-      "matchup": "Buffalo at North Texas",
-      "resolution_time": "2026-12-16T02:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
       "contract_side": "NO",
       "failed_gates": [
         "fees_unknown",
@@ -75,6 +61,20 @@
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "KXNCAAFGAME-26DEC15UNTBUFF-UNT",
+      "matchup": "Buffalo at North Texas",
+      "resolution_time": "2026-12-16T02:00:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC15UNTBUFF-BUFF",
       "matchup": "Buffalo at North Texas",
       "resolution_time": "2026-12-16T02:00:00+00:00",
       "sport": "CFB",
@@ -182,20 +182,6 @@
       "venue": "KALSHI"
     },
     {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC18CONNFAU-CONN",
-      "matchup": "UConn at Florida Atlantic",
-      "resolution_time": "2026-12-18T16:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
       "contract_side": "YES",
       "failed_gates": [
         "fees_unknown",
@@ -210,18 +196,18 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "YES",
+      "contract_side": "NO",
       "failed_gates": [
         "fees_unknown",
         "risk_reward"
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3290136",
-      "matchup": "Kennesaw State at Tulsa",
-      "resolution_time": "2026-12-15T22:30:00+00:00",
+      "market_id": "KXNCAAFGAME-26DEC18CONNFAU-CONN",
+      "matchup": "UConn at Florida Atlantic",
+      "resolution_time": "2026-12-18T16:00:00+00:00",
       "sport": "CFB",
-      "venue": "PMUS"
+      "venue": "KALSHI"
     },
     {
       "contract_side": "YES",
@@ -250,6 +236,20 @@
       "resolution_time": "2026-12-17T00:30:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3290136",
+      "matchup": "Kennesaw State at Tulsa",
+      "resolution_time": "2026-12-15T22:30:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
     },
     {
       "contract_side": "NO",
@@ -325,7 +325,7 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-15T20:26:13.658071+00:00",
+  "source_feed_generated_at": "2026-12-15T21:27:13.846413+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
