@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-15T10:01:02.214840+00:00",
+  "generated_at": "2026-12-15T10:02:06.289063+00:00",
   "lane": "NFL",
   "plays": [
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 18.05609609,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3178898",
+      "matchup": "SF at LAC",
+      "model_probability": 0.3305609608779403,
+      "price": 0.15,
+      "sport": "NFL",
+      "start_time": "2026-12-18T01:15:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 31.98001232,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3237806",
+      "matchup": "SEA at PHI",
+      "model_probability": 0.4748001232076271,
+      "price": 0.155,
+      "sport": "NFL",
+      "start_time": "2026-12-19T22:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
@@ -46,34 +74,6 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 31.98001232,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3237806",
-      "matchup": "SEA at PHI",
-      "model_probability": 0.4748001232076271,
-      "price": 0.155,
-      "sport": "NFL",
-      "start_time": "2026-12-19T22:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 18.05609609,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3178898",
-      "matchup": "SF at LAC",
-      "model_probability": 0.3305609608779403,
-      "price": 0.15,
-      "sport": "NFL",
-      "start_time": "2026-12-18T01:15:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
       "edge_pp": 15.25779149,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
@@ -89,7 +89,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-15T10:01:01.436801+00:00",
+  "source_feed_generated_at": "2026-12-15T10:01:49.448175+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
