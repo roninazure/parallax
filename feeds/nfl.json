@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:04:25.560213+00:00",
+  "generated_at": "2026-12-15T08:05:29.588604+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -57,14 +57,28 @@
       "sport": "NFL",
       "start_time": "2026-12-18T01:15:00+00:00",
       "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 9.49258869,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3270683",
+      "matchup": "BAL at PIT",
+      "model_probability": 0.6724258869136553,
+      "price": 0.5775,
+      "sport": "NFL",
+      "start_time": "2026-12-20T18:00:00+00:00",
+      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-15T08:04:23.294550+00:00",
+  "source_feed_generated_at": "2026-12-15T08:05:28.056366+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 4
+    "buy": 5
   }
 }
