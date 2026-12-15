@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-15T03:11:07.061765+00:00",
+  "generated_at": "2026-12-15T04:12:05.754723+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -69,6 +69,7 @@
     {
       "contract_side": "YES",
       "failed_gates": [
+        "liquidity",
         "fees_unknown",
         "risk_reward"
       ],
@@ -264,20 +265,6 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3301489",
-      "matchup": "UConn at Florida Atlantic",
-      "resolution_time": "2026-12-18T16:00:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
       "contract_side": "NO",
       "failed_gates": [
         "fees_unknown",
@@ -290,6 +277,20 @@
       "resolution_time": "2026-12-19T01:00:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3301489",
+      "matchup": "UConn at Florida Atlantic",
+      "resolution_time": "2026-12-18T16:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
     },
     {
       "contract_side": "YES",
@@ -324,7 +325,7 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-15T03:10:44.938457+00:00",
+  "source_feed_generated_at": "2026-12-15T04:11:43.925951+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
