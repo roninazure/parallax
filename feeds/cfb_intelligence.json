@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-15T22:28:36.848685+00:00",
+  "generated_at": "2026-12-15T22:30:45.153663+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -166,20 +166,6 @@
       "venue": "KALSHI"
     },
     {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3290136",
-      "matchup": "Kennesaw State at Tulsa",
-      "resolution_time": "2026-12-15T22:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
       "contract_side": "NO",
       "failed_gates": [
         "fees_unknown",
@@ -229,7 +215,7 @@
     "buy": 0,
     "games": 0,
     "pass": 15,
-    "research_candidates": 15,
+    "research_candidates": 14,
     "watch": 15
   }
 }
