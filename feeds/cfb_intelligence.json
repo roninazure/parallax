@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-15T05:13:22.947659+00:00",
+  "generated_at": "2026-12-15T06:14:18.241286+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -88,6 +88,20 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3312824",
+      "matchup": "Western Michigan at Texas State",
+      "resolution_time": "2026-12-21T19:30:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "KXNCAAFGAME-26DEC18CINALA-CIN",
       "matchup": "Cincinnati at Alabama",
       "resolution_time": "2026-12-18T19:30:00+00:00",
@@ -125,6 +139,49 @@
     {
       "contract_side": "YES",
       "failed_gates": [
+        "liquidity",
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3357960",
+      "matchup": "Arizona State at Washington",
+      "resolution_time": "2026-12-23T01:30:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3310088",
+      "matchup": "App State at Middle Tennessee",
+      "resolution_time": "2026-12-21T16:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3357959",
+      "matchup": "Toledo at Georgia Southern",
+      "resolution_time": "2026-12-22T22:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
         "fees_unknown",
         "risk_reward"
       ],
@@ -149,6 +206,20 @@
       "resolution_time": "2026-12-18T16:00:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3290136",
+      "matchup": "Kennesaw State at Tulsa",
+      "resolution_time": "2026-12-15T22:30:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
     },
     {
       "contract_side": "YES",
@@ -191,16 +262,47 @@
       "resolution_time": "2026-12-19T01:00:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3301489",
+      "matchup": "UConn at Florida Atlantic",
+      "resolution_time": "2026-12-18T16:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "liquidity",
+        "fees_unknown",
+        "edge",
+        "cfb_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3338594",
+      "matchup": "Delaware at Miami (OH)",
+      "resolution_time": "2026-12-22T18:30:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-15T05:12:25.923387+00:00",
+  "source_feed_generated_at": "2026-12-15T06:13:20.577835+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
     "games": 0,
-    "pass": 13,
-    "research_candidates": 13,
-    "watch": 13
+    "pass": 20,
+    "research_candidates": 20,
+    "watch": 20
   }
 }
