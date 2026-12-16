@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-16T17:46:49.530968+00:00",
+  "generated_at": "2026-12-16T18:46:55.194581+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -267,6 +267,7 @@
     {
       "contract_side": "NO",
       "failed_gates": [
+        "liquidity",
         "fees_unknown",
         "cfb_calibration_safety",
         "risk_reward"
@@ -329,7 +330,7 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-16T17:45:47.846100+00:00",
+  "source_feed_generated_at": "2026-12-16T18:46:47.259161+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
