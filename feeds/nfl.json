@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-16T21:19:09.950620+00:00",
+  "generated_at": "2026-12-16T21:20:14.036538+00:00",
   "lane": "NFL",
   "plays": [
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 9.74258869,
+      "edge_pp": 17.30609609,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "3270683",
-      "matchup": "BAL at PIT",
-      "model_probability": 0.6724258869136553,
-      "price": 0.575,
+      "market_id": "3178898",
+      "matchup": "SF at LAC",
+      "model_probability": 0.3305609608779403,
+      "price": 0.1575,
       "sport": "NFL",
-      "start_time": "2026-12-20T18:00:00+00:00",
+      "start_time": "2026-12-18T01:15:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -33,15 +33,15 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 7.90253509,
+      "edge_pp": 9.74258869,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "3270687",
-      "matchup": "DAL at LA",
-      "model_probability": 0.7215253509394067,
-      "price": 0.6425,
+      "market_id": "3270683",
+      "matchup": "BAL at PIT",
+      "model_probability": 0.6724258869136553,
+      "price": 0.575,
       "sport": "NFL",
-      "start_time": "2026-12-20T21:25:00+00:00",
+      "start_time": "2026-12-20T18:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -75,15 +75,15 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 17.30609609,
+      "edge_pp": 7.90253509,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "3178898",
-      "matchup": "SF at LAC",
-      "model_probability": 0.3305609608779403,
-      "price": 0.1575,
+      "market_id": "3270687",
+      "matchup": "DAL at LA",
+      "model_probability": 0.7215253509394067,
+      "price": 0.6425,
       "sport": "NFL",
-      "start_time": "2026-12-18T01:15:00+00:00",
+      "start_time": "2026-12-20T21:25:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -103,7 +103,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-16T21:19:09.123012+00:00",
+  "source_feed_generated_at": "2026-12-16T21:19:56.887574+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
