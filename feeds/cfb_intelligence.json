@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-16T16:45:44.487084+00:00",
+  "generated_at": "2026-12-16T17:46:49.530968+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -41,7 +41,6 @@
     {
       "contract_side": "YES",
       "failed_gates": [
-        "liquidity",
         "fees_unknown",
         "risk_reward"
       ],
@@ -69,20 +68,6 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC18CINALA-ALA",
-      "matchup": "Cincinnati at Alabama",
-      "resolution_time": "2026-12-18T19:30:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
       "contract_side": "YES",
       "failed_gates": [
         "fees_unknown",
@@ -91,6 +76,20 @@
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "KXNCAAFGAME-26DEC18CINALA-CIN",
+      "matchup": "Cincinnati at Alabama",
+      "resolution_time": "2026-12-18T19:30:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC18CINALA-ALA",
       "matchup": "Cincinnati at Alabama",
       "resolution_time": "2026-12-18T19:30:00+00:00",
       "sport": "CFB",
@@ -283,6 +282,7 @@
     {
       "contract_side": "NO",
       "failed_gates": [
+        "liquidity",
         "fees_unknown",
         "cfb_calibration_safety",
         "risk_reward"
@@ -329,7 +329,7 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-16T16:44:49.224591+00:00",
+  "source_feed_generated_at": "2026-12-16T17:45:47.846100+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
