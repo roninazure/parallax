@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:36:15.495290+00:00",
+  "generated_at": "2026-12-16T22:37:18.940568+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -35,16 +35,31 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 24.05236086,
+      "edge_pp": 23.55236086,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3288598",
       "matchup": "Iowa at Tennessee",
       "model_probability": 0.5905236086176388,
-      "price": 0.35,
+      "price": 0.355,
       "selected_team": "Tennessee",
       "sport": "CFB",
       "start_time": "2026-12-19T17:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 17.14935977,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3387309",
+      "matchup": "UTSA at Air Force",
+      "model_probability": 0.4564935976508441,
+      "price": 0.285,
+      "selected_team": "Air Force",
+      "sport": "CFB",
+      "start_time": "2026-12-23T22:30:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -80,10 +95,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-16T21:36:09.739602+00:00",
+  "source_feed_generated_at": "2026-12-16T22:37:08.515189+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 5
+    "buy": 6
   }
 }
