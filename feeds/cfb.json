@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:49:44.936609+00:00",
+  "generated_at": "2026-12-17T13:51:12.809326+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -20,13 +20,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 42.93428534,
+      "edge_pp": 42.43428534,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3288430",
       "matchup": "Cincinnati at Alabama",
       "model_probability": 0.5743428533670604,
-      "price": 0.145,
+      "price": 0.15,
       "selected_team": "Alabama",
       "sport": "CFB",
       "start_time": "2026-12-18T19:30:00+00:00",
@@ -35,31 +35,16 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 32.27744861,
+      "edge_pp": 27.07740419,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "3288765",
-      "matchup": "Texas Tech at Miami",
-      "model_probability": 0.5927744861139228,
-      "price": 0.27,
-      "selected_team": "Miami",
+      "market_id": "3312824",
+      "matchup": "Western Michigan at Texas State",
+      "model_probability": 0.4757740419155624,
+      "price": 0.205,
+      "selected_team": "Texas State",
       "sport": "CFB",
-      "start_time": "2026-12-20T00:30:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 22.86987522,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3357960",
-      "matchup": "Arizona State at Washington",
-      "model_probability": 0.5536987521947043,
-      "price": 0.325,
-      "selected_team": "Washington",
-      "sport": "CFB",
-      "start_time": "2026-12-23T01:30:00+00:00",
+      "start_time": "2026-12-21T19:30:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -75,21 +60,6 @@
       "selected_team": "Tennessee",
       "sport": "CFB",
       "start_time": "2026-12-19T17:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 18.64935977,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3387309",
-      "matchup": "UTSA at Air Force",
-      "model_probability": 0.4564935976508441,
-      "price": 0.27,
-      "selected_team": "Air Force",
-      "sport": "CFB",
-      "start_time": "2026-12-23T22:30:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -125,13 +95,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 7.01016593,
+      "edge_pp": 6.51016593,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3288506",
       "matchup": "Indiana at BYU",
       "model_probability": 0.5851016593385077,
-      "price": 0.515,
+      "price": 0.52,
       "selected_team": "BYU",
       "sport": "CFB",
       "start_time": "2026-12-19T01:00:00+00:00",
@@ -140,10 +110,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-17T12:49:35.685893+00:00",
+  "source_feed_generated_at": "2026-12-17T13:50:30.936080+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 9
+    "buy": 7
   }
 }
