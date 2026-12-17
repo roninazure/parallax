@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-17T18:55:54.630952+00:00",
+  "generated_at": "2026-12-17T19:56:58.604717+00:00",
   "lane": "CFB",
   "plays": [
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 46.56554842,
+      "edge_pp": 46.06554842,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3288710",
       "matchup": "Boise State at Texas",
       "model_probability": 0.5806554841944609,
-      "price": 0.115,
+      "price": 0.12,
       "selected_team": "Texas",
       "sport": "CFB",
       "start_time": "2026-12-19T20:30:00+00:00",
@@ -110,13 +110,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 9.0014386,
+      "edge_pp": 9.5014386,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3301489",
       "matchup": "UConn at Florida Atlantic",
       "model_probability": 0.6200143860346583,
-      "price": 0.53,
+      "price": 0.525,
       "selected_team": "Florida Atlantic",
       "sport": "CFB",
       "start_time": "2026-12-18T16:00:00+00:00",
@@ -136,29 +136,14 @@
       "sport": "CFB",
       "start_time": "2026-12-24T02:00:00+00:00",
       "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 6.51016593,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3288506",
-      "matchup": "Indiana at BYU",
-      "model_probability": 0.5851016593385077,
-      "price": 0.52,
-      "selected_team": "BYU",
-      "sport": "CFB",
-      "start_time": "2026-12-19T01:00:00+00:00",
-      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-17T18:55:00.512857+00:00",
+  "source_feed_generated_at": "2026-12-17T19:55:55.925928+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 10
+    "buy": 9
   }
 }

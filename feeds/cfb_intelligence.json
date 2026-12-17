@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-17T18:55:54.630952+00:00",
+  "generated_at": "2026-12-17T19:56:58.604717+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -111,6 +111,19 @@
     {
       "contract_side": "YES",
       "failed_gates": [
+        "cfb_calibration_safety"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3288506",
+      "matchup": "Indiana at BYU",
+      "resolution_time": "2026-12-19T01:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
         "edge",
         "cfb_calibration_safety",
         "risk_reward"
@@ -157,13 +170,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-17T18:55:00.512857+00:00",
+  "source_feed_generated_at": "2026-12-17T19:55:55.925928+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 10,
+    "buy": 9,
     "games": 0,
     "pass": 20,
-    "research_candidates": 10,
-    "watch": 10
+    "research_candidates": 11,
+    "watch": 11
   }
 }
