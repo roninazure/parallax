@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-16T23:38:21.148004+00:00",
+  "generated_at": "2026-12-17T00:30:43.983863+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -109,34 +109,6 @@
       "venue": "KALSHI"
     },
     {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC16USAFRES-FRES",
-      "matchup": "South Alabama at Fresno State",
-      "resolution_time": "2026-12-17T00:30:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC16USAFRES-USA",
-      "matchup": "South Alabama at Fresno State",
-      "resolution_time": "2026-12-17T00:30:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
       "contract_side": "YES",
       "failed_gates": [
         "cfb_calibration_safety"
@@ -189,7 +161,7 @@
     "buy": 5,
     "games": 0,
     "pass": 17,
-    "research_candidates": 12,
+    "research_candidates": 10,
     "watch": 12
   }
 }
