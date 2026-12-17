@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-17T05:43:55.711743+00:00",
+  "generated_at": "2026-12-17T06:45:18.389579+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -13,7 +13,6 @@
     {
       "contract_side": "YES",
       "failed_gates": [
-        "liquidity",
         "fees_unknown",
         "risk_reward"
       ],
@@ -54,6 +53,20 @@
       "venue": "PMUS"
     },
     {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC18CINALA-CIN",
+      "matchup": "Cincinnati at Alabama",
+      "resolution_time": "2026-12-18T19:30:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
       "contract_side": "NO",
       "failed_gates": [
         "fees_unknown",
@@ -70,16 +83,17 @@
     {
       "contract_side": "YES",
       "failed_gates": [
+        "liquidity",
         "fees_unknown",
         "risk_reward"
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC18CINALA-CIN",
-      "matchup": "Cincinnati at Alabama",
-      "resolution_time": "2026-12-18T19:30:00+00:00",
+      "market_id": "3357960",
+      "matchup": "Arizona State at Washington",
+      "resolution_time": "2026-12-23T01:30:00+00:00",
       "sport": "CFB",
-      "venue": "KALSHI"
+      "venue": "PMUS"
     },
     {
       "contract_side": "YES",
@@ -92,21 +106,6 @@
       "market_id": "3288598",
       "matchup": "Iowa at Tennessee",
       "resolution_time": "2026-12-19T17:00:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "liquidity",
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3357960",
-      "matchup": "Arizona State at Washington",
-      "resolution_time": "2026-12-23T01:30:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -153,21 +152,6 @@
       "venue": "KALSHI"
     },
     {
-      "contract_side": "NO",
-      "failed_gates": [
-        "liquidity",
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC18INDBYU-IND",
-      "matchup": "Indiana at BYU",
-      "resolution_time": "2026-12-19T01:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
       "contract_side": "YES",
       "failed_gates": [
         "fees_unknown",
@@ -176,6 +160,20 @@
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "KXNCAAFGAME-26DEC18INDBYU-BYU",
+      "matchup": "Indiana at BYU",
+      "resolution_time": "2026-12-19T01:00:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC18INDBYU-IND",
       "matchup": "Indiana at BYU",
       "resolution_time": "2026-12-19T01:00:00+00:00",
       "sport": "CFB",
@@ -236,11 +234,11 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC19IOWATENN-IOWA",
-      "matchup": "Iowa at Tennessee",
-      "resolution_time": "2026-12-19T17:00:00+00:00",
+      "market_id": "3387311",
+      "matchup": "Stanford at Oregon State",
+      "resolution_time": "2026-12-24T00:30:00+00:00",
       "sport": "CFB",
-      "venue": "KALSHI"
+      "venue": "PMUS"
     },
     {
       "contract_side": "YES",
@@ -252,15 +250,15 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3387311",
-      "matchup": "Stanford at Oregon State",
-      "resolution_time": "2026-12-24T00:30:00+00:00",
+      "market_id": "KXNCAAFGAME-26DEC19IOWATENN-IOWA",
+      "matchup": "Iowa at Tennessee",
+      "resolution_time": "2026-12-19T17:00:00+00:00",
       "sport": "CFB",
-      "venue": "PMUS"
+      "venue": "KALSHI"
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-17T05:43:25.815757+00:00",
+  "source_feed_generated_at": "2026-12-17T06:44:16.330648+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
