@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:53:38.041300+00:00",
+  "generated_at": "2026-12-17T17:54:20.868281+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -20,6 +20,21 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
+      "edge_pp": 41.93428534,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3288430",
+      "matchup": "Cincinnati at Alabama",
+      "model_probability": 0.5743428533670604,
+      "price": 0.155,
+      "selected_team": "Alabama",
+      "sport": "CFB",
+      "start_time": "2026-12-18T19:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
       "edge_pp": 33.27744861,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
@@ -30,21 +45,6 @@
       "selected_team": "Miami",
       "sport": "CFB",
       "start_time": "2026-12-20T00:30:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 27.07740419,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3312824",
-      "matchup": "Western Michigan at Texas State",
-      "model_probability": 0.4757740419155624,
-      "price": 0.205,
-      "selected_team": "Texas State",
-      "sport": "CFB",
-      "start_time": "2026-12-21T19:30:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -125,7 +125,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-17T16:53:15.881873+00:00",
+  "source_feed_generated_at": "2026-12-17T17:54:05.978705+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
