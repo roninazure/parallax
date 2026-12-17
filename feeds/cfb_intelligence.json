@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-17T19:56:58.604717+00:00",
+  "generated_at": "2026-12-17T20:56:57.806426+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -13,6 +13,7 @@
     {
       "contract_side": "YES",
       "failed_gates": [
+        "liquidity",
         "fees_unknown",
         "risk_reward"
       ],
@@ -37,20 +38,6 @@
       "resolution_time": "2026-12-18T19:30:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "liquidity",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3357960",
-      "matchup": "Arizona State at Washington",
-      "resolution_time": "2026-12-23T01:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
     },
     {
       "contract_side": "YES",
@@ -170,13 +157,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-17T19:55:55.925928+00:00",
+  "source_feed_generated_at": "2026-12-17T20:56:46.053448+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 9,
+    "buy": 7,
     "games": 0,
-    "pass": 20,
-    "research_candidates": 11,
-    "watch": 11
+    "pass": 17,
+    "research_candidates": 10,
+    "watch": 10
   }
 }
