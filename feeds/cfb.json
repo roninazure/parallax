@@ -1,35 +1,20 @@
 {
-  "generated_at": "2026-12-17T21:57:57.214471+00:00",
+  "generated_at": "2026-12-17T22:58:52.326201+00:00",
   "lane": "CFB",
   "plays": [
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 46.06554842,
+      "edge_pp": 46.56554842,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3288710",
       "matchup": "Boise State at Texas",
       "model_probability": 0.5806554841944609,
-      "price": 0.12,
+      "price": 0.115,
       "selected_team": "Texas",
       "sport": "CFB",
       "start_time": "2026-12-19T20:30:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 41.93428534,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3288430",
-      "matchup": "Cincinnati at Alabama",
-      "model_probability": 0.5743428533670604,
-      "price": 0.155,
-      "selected_team": "Alabama",
-      "sport": "CFB",
-      "start_time": "2026-12-18T19:30:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -80,13 +65,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 22.55236086,
+      "edge_pp": 22.05236086,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3288598",
       "matchup": "Iowa at Tennessee",
       "model_probability": 0.5905236086176388,
-      "price": 0.365,
+      "price": 0.37,
       "selected_team": "Tennessee",
       "sport": "CFB",
       "start_time": "2026-12-19T17:00:00+00:00",
@@ -125,13 +110,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 9.5014386,
+      "edge_pp": 9.0014386,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3301489",
       "matchup": "UConn at Florida Atlantic",
       "model_probability": 0.6200143860346583,
-      "price": 0.525,
+      "price": 0.53,
       "selected_team": "Florida Atlantic",
       "sport": "CFB",
       "start_time": "2026-12-18T16:00:00+00:00",
@@ -140,13 +125,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 6.87487697,
+      "edge_pp": 6.37487697,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3387313",
       "matchup": "Liberty at New Mexico",
       "model_probability": 0.4887487696690894,
-      "price": 0.42,
+      "price": 0.425,
       "selected_team": "Liberty",
       "sport": "CFB",
       "start_time": "2026-12-24T02:00:00+00:00",
@@ -155,10 +140,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-17T21:57:40.941858+00:00",
+  "source_feed_generated_at": "2026-12-17T22:58:35.703610+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 10
+    "buy": 9
   }
 }
