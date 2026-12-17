@@ -1,21 +1,7 @@
 {
-  "generated_at": "2026-12-17T17:43:29.158718+00:00",
+  "generated_at": "2026-12-17T17:44:34.078425+00:00",
   "lane": "NFL",
   "plays": [
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 16.30609609,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3178898",
-      "matchup": "SF at LAC",
-      "model_probability": 0.3305609608779403,
-      "price": 0.1675,
-      "sport": "NFL",
-      "start_time": "2026-12-18T01:15:00+00:00",
-      "venue": "POLYMARKET"
-    },
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
@@ -89,13 +75,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 30.18763594,
+      "edge_pp": 30.43763594,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3270685",
       "matchup": "NYJ at ARI",
       "model_probability": 0.6193763594018875,
-      "price": 0.3175,
+      "price": 0.315,
       "sport": "NFL",
       "start_time": "2026-12-20T21:05:00+00:00",
       "venue": "POLYMARKET"
@@ -141,11 +127,25 @@
       "sport": "NFL",
       "start_time": "2026-12-25T01:15:00+00:00",
       "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 16.30609609,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3178898",
+      "matchup": "SF at LAC",
+      "model_probability": 0.3305609608779403,
+      "price": 0.1675,
+      "sport": "NFL",
+      "start_time": "2026-12-18T01:15:00+00:00",
+      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-17T17:43:21.851937+00:00",
+  "source_feed_generated_at": "2026-12-17T17:44:32.446534+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
