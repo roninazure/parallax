@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-17T13:51:12.809326+00:00",
+  "generated_at": "2026-12-17T14:51:44.430529+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -10,20 +10,6 @@
   },
   "read_only": true,
   "research_candidates": [
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "liquidity",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3288765",
-      "matchup": "Texas Tech at Miami",
-      "resolution_time": "2026-12-20T00:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
     {
       "contract_side": "YES",
       "failed_gates": [
@@ -137,21 +123,6 @@
       "venue": "KALSHI"
     },
     {
-      "contract_side": "NO",
-      "failed_gates": [
-        "liquidity",
-        "cfb_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3387313",
-      "matchup": "Liberty at New Mexico",
-      "resolution_time": "2026-12-24T02:00:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
       "contract_side": "YES",
       "failed_gates": [
         "edge",
@@ -200,13 +171,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-17T13:50:30.936080+00:00",
+  "source_feed_generated_at": "2026-12-17T14:51:26.179718+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 7,
+    "buy": 9,
     "games": 0,
     "pass": 20,
-    "research_candidates": 13,
-    "watch": 13
+    "research_candidates": 11,
+    "watch": 11
   }
 }
