@@ -27,6 +27,78 @@
       "status": "BUY"
     },
     {
+      "away_team": "CLE",
+      "game_id": "2026_15_CLE_NYG",
+      "home_team": "NYG",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-20T18:00:00+00:00",
+      "status": "WATCH"
+    },
+    {
+      "away_team": "IND",
+      "game_id": "2026_15_IND_TEN",
+      "home_team": "TEN",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-20T18:00:00+00:00",
+      "status": "BUY"
+    },
+    {
+      "away_team": "JAX",
+      "game_id": "2026_15_JAX_HOU",
+      "home_team": "HOU",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-20T18:00:00+00:00",
+      "status": "WATCH"
+    },
+    {
+      "away_team": "MIA",
+      "game_id": "2026_15_MIA_GB",
+      "home_team": "GB",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-20T18:00:00+00:00",
+      "status": "BUY"
+    },
+    {
+      "away_team": "NO",
+      "game_id": "2026_15_NO_TB",
+      "home_team": "TB",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-20T18:00:00+00:00",
+      "status": "PASS"
+    },
+    {
+      "away_team": "NYJ",
+      "game_id": "2026_15_NYJ_ARI",
+      "home_team": "ARI",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-20T21:05:00+00:00",
+      "status": "BUY"
+    },
+    {
+      "away_team": "DAL",
+      "game_id": "2026_15_DAL_LA",
+      "home_team": "LA",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-20T21:25:00+00:00",
+      "status": "BUY"
+    },
+    {
+      "away_team": "DEN",
+      "game_id": "2026_15_DEN_LV",
+      "home_team": "LV",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-20T21:25:00+00:00",
+      "status": "PASS"
+    },
+    {
+      "away_team": "DET",
+      "game_id": "2026_15_DET_MIN",
+      "home_team": "MIN",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-21T01:20:00+00:00",
+      "status": "WATCH"
+    },
+    {
       "away_team": "ATL",
       "game_id": "2026_15_ATL_WAS",
       "home_team": "WAS",
@@ -51,84 +123,12 @@
       "status": "WITHHELD_INELIGIBLE"
     },
     {
-      "away_team": "CLE",
-      "game_id": "2026_15_CLE_NYG",
-      "home_team": "NYG",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-20T18:00:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
-    },
-    {
-      "away_team": "DAL",
-      "game_id": "2026_15_DAL_LA",
-      "home_team": "LA",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-20T21:25:00+00:00",
-      "status": "BUY"
-    },
-    {
-      "away_team": "DEN",
-      "game_id": "2026_15_DEN_LV",
-      "home_team": "LV",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-20T21:25:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
-    },
-    {
-      "away_team": "IND",
-      "game_id": "2026_15_IND_TEN",
-      "home_team": "TEN",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-20T18:00:00+00:00",
-      "status": "BUY"
-    },
-    {
-      "away_team": "JAX",
-      "game_id": "2026_15_JAX_HOU",
-      "home_team": "HOU",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-20T18:00:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
-    },
-    {
-      "away_team": "MIA",
-      "game_id": "2026_15_MIA_GB",
-      "home_team": "GB",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-20T18:00:00+00:00",
-      "status": "BUY"
-    },
-    {
-      "away_team": "NO",
-      "game_id": "2026_15_NO_TB",
-      "home_team": "TB",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-20T18:00:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
-    },
-    {
-      "away_team": "NYJ",
-      "game_id": "2026_15_NYJ_ARI",
-      "home_team": "ARI",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-20T21:05:00+00:00",
-      "status": "BUY"
-    },
-    {
-      "away_team": "DET",
-      "game_id": "2026_15_DET_MIN",
-      "home_team": "MIN",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-21T01:20:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
-    },
-    {
       "away_team": "NE",
       "game_id": "2026_15_NE_KC",
       "home_team": "KC",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-22T01:15:00+00:00",
-      "status": "WITHHELD_INCOMPLETE_DATA"
+      "status": "BUY"
     },
     {
       "away_team": "HOU",
@@ -139,38 +139,49 @@
       "status": "WATCH"
     }
   ],
-  "generated_at": "2026-12-17T23:36:16.324532+00:00",
+  "generated_at": "2026-12-17T23:37:20.215793+00:00",
   "lane": "NFL",
   "market_coverage": {},
   "read_only": true,
   "research_candidates": [
     {
-      "contract_side": "NO",
+      "contract_side": "YES",
       "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
+        "nfl_calibration_safety"
       ],
-      "fees_status": "UNCERTIFIED",
+      "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC21NEKC-KC",
-      "market_title": "Kansas City wins",
-      "resolution_time": "2026-12-22T01:15:00+00:00",
+      "market_id": "3270682",
+      "market_title": "Who will win in the upcoming football event Cleveland Browns vs New York Giants scheduled for December 20, 2026 at 6:00 PM UTC?",
+      "resolution_time": "2026-12-20T18:00:00+00:00",
       "sport": "NFL",
-      "venue": "KALSHI"
+      "venue": "PMUS"
     },
     {
       "contract_side": "YES",
       "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
+        "nfl_calibration_safety"
       ],
-      "fees_status": "UNCERTIFIED",
+      "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC21NEKC-NE",
-      "market_title": "New England wins",
-      "resolution_time": "2026-12-22T01:15:00+00:00",
+      "market_id": "3270684",
+      "market_title": "Who will win in the upcoming football event Jacksonville Jaguars vs Houston Texans scheduled for December 20, 2026 at 6:00 PM UTC?",
+      "resolution_time": "2026-12-20T18:00:00+00:00",
       "sport": "NFL",
-      "venue": "KALSHI"
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "nfl_calibration_safety"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3270688",
+      "market_title": "Who will win in the upcoming football event Detroit Lions vs Minnesota Vikings scheduled for December 21, 2026 at 1:20 AM UTC?",
+      "resolution_time": "2026-12-21T01:20:00+00:00",
+      "sport": "NFL",
+      "venue": "PMUS"
     },
     {
       "contract_side": "NO",
@@ -185,44 +196,16 @@
       "resolution_time": "2026-12-25T01:15:00+00:00",
       "sport": "NFL",
       "venue": "PMUS"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC24HOUPHI-HOU",
-      "market_title": "Houston wins",
-      "resolution_time": "2026-12-25T01:15:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC24HOUPHI-PHI",
-      "market_title": "Philadelphia wins",
-      "resolution_time": "2026-12-25T01:15:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-17T23:36:13.244299+00:00",
+  "source_feed_generated_at": "2026-12-17T23:37:19.465394+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 8,
+    "buy": 9,
     "games": 17,
-    "pass": 6,
-    "research_candidates": 5,
-    "watch": 5
+    "pass": 13,
+    "research_candidates": 4,
+    "watch": 4
   }
 }
