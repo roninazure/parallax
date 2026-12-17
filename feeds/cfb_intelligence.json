@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-17T14:51:44.430529+00:00",
+  "generated_at": "2026-12-17T15:53:10.433036+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -37,20 +37,6 @@
       "resolution_time": "2026-12-18T19:30:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "liquidity",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3357960",
-      "matchup": "Arizona State at Washington",
-      "resolution_time": "2026-12-23T01:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
     },
     {
       "contract_side": "YES",
@@ -95,6 +81,21 @@
       "venue": "KALSHI"
     },
     {
+      "contract_side": "NO",
+      "failed_gates": [
+        "liquidity",
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC18INDBYU-IND",
+      "matchup": "Indiana at BYU",
+      "resolution_time": "2026-12-19T01:00:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
       "contract_side": "YES",
       "failed_gates": [
         "fees_unknown",
@@ -103,20 +104,6 @@
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "KXNCAAFGAME-26DEC18INDBYU-BYU",
-      "matchup": "Indiana at BYU",
-      "resolution_time": "2026-12-19T01:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC18INDBYU-IND",
       "matchup": "Indiana at BYU",
       "resolution_time": "2026-12-19T01:00:00+00:00",
       "sport": "CFB",
@@ -140,6 +127,7 @@
     {
       "contract_side": "NO",
       "failed_gates": [
+        "liquidity",
         "fees_unknown",
         "edge",
         "cfb_calibration_safety",
@@ -171,13 +159,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-17T14:51:26.179718+00:00",
+  "source_feed_generated_at": "2026-12-17T15:52:20.380812+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 9,
+    "buy": 10,
     "games": 0,
     "pass": 20,
-    "research_candidates": 11,
-    "watch": 11
+    "research_candidates": 10,
+    "watch": 10
   }
 }
