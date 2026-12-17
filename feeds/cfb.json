@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:56:57.806426+00:00",
+  "generated_at": "2026-12-17T21:57:57.214471+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -50,6 +50,36 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
+      "edge_pp": 27.86987522,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3357960",
+      "matchup": "Arizona State at Washington",
+      "model_probability": 0.5536987521947043,
+      "price": 0.275,
+      "selected_team": "Washington",
+      "sport": "CFB",
+      "start_time": "2026-12-23T01:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 27.07740419,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3312824",
+      "matchup": "Western Michigan at Texas State",
+      "model_probability": 0.4757740419155624,
+      "price": 0.205,
+      "selected_team": "Texas State",
+      "sport": "CFB",
+      "start_time": "2026-12-21T19:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
       "edge_pp": 22.55236086,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
@@ -60,6 +90,21 @@
       "selected_team": "Tennessee",
       "sport": "CFB",
       "start_time": "2026-12-19T17:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 18.64935977,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3387309",
+      "matchup": "UTSA at Air Force",
+      "model_probability": 0.4564935976508441,
+      "price": 0.27,
+      "selected_team": "Air Force",
+      "sport": "CFB",
+      "start_time": "2026-12-23T22:30:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -110,10 +155,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-17T20:56:46.053448+00:00",
+  "source_feed_generated_at": "2026-12-17T21:57:40.941858+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 7
+    "buy": 10
   }
 }
