@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-18T15:13:46.332501+00:00",
+  "generated_at": "2026-12-18T16:00:53.971372+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -51,34 +51,6 @@
       "resolution_time": "2026-12-23T22:30:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC18CONNFAU-CONN",
-      "matchup": "UConn at Florida Atlantic",
-      "resolution_time": "2026-12-18T16:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC18CONNFAU-FAU",
-      "matchup": "UConn at Florida Atlantic",
-      "resolution_time": "2026-12-18T16:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
     },
     {
       "contract_side": "NO",
@@ -192,7 +164,7 @@
     "buy": 8,
     "games": 0,
     "pass": 20,
-    "research_candidates": 12,
+    "research_candidates": 10,
     "watch": 12
   }
 }
