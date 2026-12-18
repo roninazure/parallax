@@ -1,8 +1,8 @@
 {
-  "fees_status": "UNCERTIFIED",
+  "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-18T19:30:44.463077+00:00",
+  "generated_at": "2026-12-18T20:17:51.103390+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -13,52 +13,10 @@
     {
       "contract_side": "YES",
       "failed_gates": [
-        "fees_unknown",
+        "liquidity",
         "risk_reward"
       ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3288710",
-      "matchup": "Boise State at Texas",
-      "resolution_time": "2026-12-19T20:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3288765",
-      "matchup": "Texas Tech at Miami",
-      "resolution_time": "2026-12-20T00:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3312824",
-      "matchup": "Western Michigan at Texas State",
-      "resolution_time": "2026-12-21T19:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
+      "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "3357960",
       "matchup": "Arizona State at Washington",
@@ -69,16 +27,30 @@
     {
       "contract_side": "YES",
       "failed_gates": [
+        "liquidity",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3387309",
+      "matchup": "UTSA at Air Force",
+      "resolution_time": "2026-12-23T22:30:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
         "fees_unknown",
         "risk_reward"
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3288598",
-      "matchup": "Iowa at Tennessee",
-      "resolution_time": "2026-12-19T17:00:00+00:00",
+      "market_id": "KXNCAAFGAME-26DEC19TTUMIA-TTU",
+      "matchup": "Texas Tech at Miami",
+      "resolution_time": "2026-12-20T00:30:00+00:00",
       "sport": "CFB",
-      "venue": "PMUS"
+      "venue": "KALSHI"
     },
     {
       "contract_side": "NO",
@@ -88,26 +60,11 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3310088",
-      "matchup": "App State at Middle Tennessee",
-      "resolution_time": "2026-12-21T16:00:00+00:00",
+      "market_id": "KXNCAAFGAME-26DEC19TTUMIA-MIA",
+      "matchup": "Texas Tech at Miami",
+      "resolution_time": "2026-12-20T00:30:00+00:00",
       "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "liquidity",
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3387309",
-      "matchup": "UTSA at Air Force",
-      "resolution_time": "2026-12-23T22:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
+      "venue": "KALSHI"
     },
     {
       "contract_side": "NO",
@@ -138,28 +95,25 @@
       "venue": "KALSHI"
     },
     {
-      "contract_side": "YES",
+      "contract_side": "NO",
       "failed_gates": [
-        "fees_unknown",
-        "cfb_calibration_safety",
+        "liquidity",
         "risk_reward"
       ],
-      "fees_status": "UNCERTIFIED",
+      "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3288506",
-      "matchup": "Indiana at BYU",
-      "resolution_time": "2026-12-19T01:00:00+00:00",
+      "market_id": "3368704",
+      "matchup": "Louisiana at Jacksonville State",
+      "resolution_time": "2026-12-23T19:00:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
     {
       "contract_side": "NO",
       "failed_gates": [
-        "fees_unknown",
-        "cfb_calibration_safety",
-        "risk_reward"
+        "cfb_calibration_safety"
       ],
-      "fees_status": "UNCERTIFIED",
+      "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "3387313",
       "matchup": "Liberty at New Mexico",
@@ -170,12 +124,11 @@
     {
       "contract_side": "YES",
       "failed_gates": [
-        "fees_unknown",
         "edge",
         "cfb_calibration_safety",
         "risk_reward"
       ],
-      "fees_status": "UNCERTIFIED",
+      "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "3387311",
       "matchup": "Stanford at Oregon State",
@@ -217,13 +170,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-18T19:16:31.639121+00:00",
+  "source_feed_generated_at": "2026-12-18T20:17:22.170079+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 0,
+    "buy": 7,
     "games": 0,
-    "pass": 17,
-    "research_candidates": 14,
-    "watch": 17
+    "pass": 18,
+    "research_candidates": 11,
+    "watch": 11
   }
 }
