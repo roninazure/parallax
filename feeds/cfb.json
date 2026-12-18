@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:17:51.103390+00:00",
+  "generated_at": "2026-12-18T21:18:54.429243+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -20,13 +20,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 30.77744861,
+      "edge_pp": 31.27744861,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3288765",
       "matchup": "Texas Tech at Miami",
       "model_probability": 0.5927744861139228,
-      "price": 0.285,
+      "price": 0.28,
       "selected_team": "Miami",
       "sport": "CFB",
       "start_time": "2026-12-20T00:30:00+00:00",
@@ -95,13 +95,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 6.51016593,
+      "edge_pp": 8.51016593,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3288506",
       "matchup": "Indiana at BYU",
       "model_probability": 0.5851016593385077,
-      "price": 0.52,
+      "price": 0.5,
       "selected_team": "BYU",
       "sport": "CFB",
       "start_time": "2026-12-19T01:00:00+00:00",
@@ -110,7 +110,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-18T20:17:22.170079+00:00",
+  "source_feed_generated_at": "2026-12-18T21:18:12.627107+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
