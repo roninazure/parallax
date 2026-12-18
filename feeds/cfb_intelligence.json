@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-18T04:03:32.833641+00:00",
+  "generated_at": "2026-12-18T05:05:01.924760+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -123,6 +123,21 @@
       "venue": "PMUS"
     },
     {
+      "contract_side": "YES",
+      "failed_gates": [
+        "liquidity",
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3387309",
+      "matchup": "UTSA at Air Force",
+      "resolution_time": "2026-12-23T22:30:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
       "contract_side": "NO",
       "failed_gates": [
         "fees_unknown",
@@ -133,20 +148,6 @@
       "market_id": "3310088",
       "matchup": "App State at Middle Tennessee",
       "resolution_time": "2026-12-21T16:00:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3387309",
-      "matchup": "UTSA at Air Force",
-      "resolution_time": "2026-12-23T22:30:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -223,6 +224,7 @@
     {
       "contract_side": "NO",
       "failed_gates": [
+        "liquidity",
         "fees_unknown",
         "cfb_calibration_safety",
         "risk_reward"
@@ -300,7 +302,7 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-18T04:03:17.855146+00:00",
+  "source_feed_generated_at": "2026-12-18T05:04:12.993866+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
