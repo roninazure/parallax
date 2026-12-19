@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-19T00:21:44.039652+00:00",
+  "generated_at": "2026-12-19T01:00:24.437420+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -152,20 +152,6 @@
       "venue": "KALSHI"
     },
     {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3288506",
-      "matchup": "Indiana at BYU",
-      "resolution_time": "2026-12-19T01:00:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
       "contract_side": "NO",
       "failed_gates": [
         "liquidity",
@@ -194,36 +180,6 @@
       "resolution_time": "2026-12-24T02:00:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "cfb_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC18INDBYU-IND",
-      "matchup": "Indiana at BYU",
-      "resolution_time": "2026-12-19T01:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "cfb_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC18INDBYU-BYU",
-      "matchup": "Indiana at BYU",
-      "resolution_time": "2026-12-19T01:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
     },
     {
       "contract_side": "YES",
@@ -281,7 +237,7 @@
     "buy": 0,
     "games": 0,
     "pass": 18,
-    "research_candidates": 18,
+    "research_candidates": 15,
     "watch": 18
   }
 }
