@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-19T16:32:56.716275+00:00",
+  "generated_at": "2026-12-19T17:00:49.756808+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -49,20 +49,6 @@
       "market_id": "3357960",
       "matchup": "Arizona State at Washington",
       "resolution_time": "2026-12-23T01:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3288598",
-      "matchup": "Iowa at Tennessee",
-      "resolution_time": "2026-12-19T17:00:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -135,38 +121,6 @@
       "resolution_time": "2026-12-24T02:00:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "edge",
-        "cfb_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC19IOWATENN-TENN",
-      "matchup": "Iowa at Tennessee",
-      "resolution_time": "2026-12-19T17:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "edge",
-        "cfb_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC19IOWATENN-IOWA",
-      "matchup": "Iowa at Tennessee",
-      "resolution_time": "2026-12-19T17:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
     }
   ],
   "schema_version": "parallax.intelligence.v1",
@@ -176,7 +130,7 @@
     "buy": 0,
     "games": 0,
     "pass": 13,
-    "research_candidates": 11,
+    "research_candidates": 8,
     "watch": 11
   }
 }
