@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:43:42.599883+00:00",
+  "generated_at": "2026-12-19T21:10:39.774864+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -15,21 +15,6 @@
       "selected_team": "Miami",
       "sport": "CFB",
       "start_time": "2026-12-20T00:30:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 29.36987522,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3357960",
-      "matchup": "Arizona State at Washington",
-      "model_probability": 0.5536987521947043,
-      "price": 0.26,
-      "selected_team": "Washington",
-      "sport": "CFB",
-      "start_time": "2026-12-23T01:30:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -80,13 +65,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 19.64935977,
+      "edge_pp": 18.64935977,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3387309",
       "matchup": "UTSA at Air Force",
       "model_probability": 0.4564935976508441,
-      "price": 0.26,
+      "price": 0.27,
       "selected_team": "Air Force",
       "sport": "CFB",
       "start_time": "2026-12-23T22:30:00+00:00",
@@ -125,10 +110,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-19T20:43:05.878512+00:00",
+  "source_feed_generated_at": "2026-12-19T21:09:50.903852+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 8
+    "buy": 7
   }
 }
