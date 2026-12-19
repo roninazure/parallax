@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:10:52.847767+00:00",
+  "generated_at": "2026-12-19T23:12:09.910903+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -49,21 +49,6 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 24.70451394,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3357959",
-      "matchup": "Toledo at Georgia Southern",
-      "model_probability": 0.46204513936475133,
-      "price": 0.215,
-      "selected_team": "Georgia Southern",
-      "sport": "CFB",
-      "start_time": "2026-12-22T22:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
       "edge_pp": 20.85849625,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
@@ -79,14 +64,29 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 18.64935977,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3387309",
+      "matchup": "UTSA at Air Force",
+      "model_probability": 0.4564935976508441,
+      "price": 0.27,
+      "selected_team": "Air Force",
+      "sport": "CFB",
+      "start_time": "2026-12-23T22:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 15.04680704,
+      "edge_pp": 14.54680704,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397713",
       "matchup": "Marshall at Central Michigan",
       "model_probability": 0.5254680703996153,
-      "price": 0.375,
+      "price": 0.38,
       "selected_team": "Marshall",
       "sport": "CFB",
       "start_time": "2026-12-26T22:30:00+00:00",
@@ -110,7 +110,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-19T22:10:33.166433+00:00",
+  "source_feed_generated_at": "2026-12-19T23:11:13.109718+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
