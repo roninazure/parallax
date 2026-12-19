@@ -1,13 +1,74 @@
 {
-  "generated_at": "2026-12-19T13:31:02.969984+00:00",
+  "generated_at": "2026-12-19T14:32:05.413893+00:00",
   "lane": "CFB",
-  "plays": [],
+  "plays": [
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 45.06554842,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3288710",
+      "matchup": "Boise State at Texas",
+      "model_probability": 0.5806554841944609,
+      "price": 0.13,
+      "selected_team": "Texas",
+      "sport": "CFB",
+      "start_time": "2026-12-19T20:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 32.27744861,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3288765",
+      "matchup": "Texas Tech at Miami",
+      "model_probability": 0.5927744861139228,
+      "price": 0.27,
+      "selected_team": "Miami",
+      "sport": "CFB",
+      "start_time": "2026-12-20T00:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 22.05236086,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3288598",
+      "matchup": "Iowa at Tennessee",
+      "model_probability": 0.5905236086176388,
+      "price": 0.37,
+      "selected_team": "Tennessee",
+      "sport": "CFB",
+      "start_time": "2026-12-19T17:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 20.85849625,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3310088",
+      "matchup": "App State at Middle Tennessee",
+      "model_probability": 0.49858496247335515,
+      "price": 0.29,
+      "selected_team": "App State",
+      "sport": "CFB",
+      "start_time": "2026-12-21T16:00:00+00:00",
+      "venue": "POLYMARKET"
+    }
+  ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-19T13:30:36.697223+00:00",
+  "source_feed_generated_at": "2026-12-19T14:31:17.395115+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 0
+    "buy": 4
   }
 }
