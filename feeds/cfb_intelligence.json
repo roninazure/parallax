@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-19T02:22:16.447712+00:00",
+  "generated_at": "2026-12-19T03:23:44.503571+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -56,20 +56,6 @@
       "contract_side": "NO",
       "failed_gates": [
         "liquidity",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3368704",
-      "matchup": "Louisiana at Jacksonville State",
-      "resolution_time": "2026-12-23T19:00:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "liquidity",
         "cfb_calibration_safety",
         "risk_reward"
       ],
@@ -112,32 +98,16 @@
       "resolution_time": "2026-12-19T17:00:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "liquidity",
-        "edge",
-        "cfb_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3387311",
-      "matchup": "Stanford at Oregon State",
-      "resolution_time": "2026-12-24T00:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-19T02:22:15.232116+00:00",
+  "source_feed_generated_at": "2026-12-19T03:22:57.395081+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 8,
+    "buy": 6,
     "games": 0,
-    "pass": 16,
-    "research_candidates": 8,
-    "watch": 8
+    "pass": 14,
+    "research_candidates": 6,
+    "watch": 6
   }
 }
