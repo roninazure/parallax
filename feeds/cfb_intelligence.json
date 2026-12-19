@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-19T15:32:37.775979+00:00",
+  "generated_at": "2026-12-19T16:32:56.716275+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -35,20 +35,6 @@
       "market_id": "3288765",
       "matchup": "Texas Tech at Miami",
       "resolution_time": "2026-12-20T00:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3312824",
-      "matchup": "Western Michigan at Texas State",
-      "resolution_time": "2026-12-21T19:30:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -109,20 +95,6 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3397713",
-      "matchup": "Marshall at Central Michigan",
-      "resolution_time": "2026-12-26T22:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
       "contract_side": "YES",
       "failed_gates": [
         "fees_unknown",
@@ -153,9 +125,7 @@
     {
       "contract_side": "NO",
       "failed_gates": [
-        "liquidity",
         "fees_unknown",
-        "cfb_calibration_safety",
         "risk_reward"
       ],
       "fees_status": "UNCERTIFIED",
@@ -200,13 +170,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-19T15:32:07.435612+00:00",
+  "source_feed_generated_at": "2026-12-19T16:32:47.590551+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
     "games": 0,
-    "pass": 15,
-    "research_candidates": 13,
-    "watch": 13
+    "pass": 13,
+    "research_candidates": 11,
+    "watch": 11
   }
 }
