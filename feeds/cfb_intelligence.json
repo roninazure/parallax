@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-20T16:23:36.403339+00:00",
+  "generated_at": "2026-12-20T17:23:31.305818+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -41,7 +41,7 @@
     {
       "contract_side": "NO",
       "failed_gates": [
-        "liquidity",
+        "edge",
         "cfb_calibration_safety",
         "risk_reward"
       ],
@@ -54,29 +54,28 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "YES",
+      "contract_side": "NO",
       "failed_gates": [
-        "liquidity",
         "edge",
         "cfb_calibration_safety",
         "risk_reward"
       ],
       "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3338594",
-      "matchup": "Delaware at Miami (OH)",
-      "resolution_time": "2026-12-22T18:30:00+00:00",
+      "market_id": "3397708",
+      "matchup": "Wyoming at Tulane",
+      "resolution_time": "2026-12-24T19:30:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-20T16:22:32.953753+00:00",
+  "source_feed_generated_at": "2026-12-20T17:23:15.021148+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 9,
+    "buy": 8,
     "games": 0,
-    "pass": 15,
+    "pass": 16,
     "research_candidates": 4,
     "watch": 4
   }

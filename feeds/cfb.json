@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-20T16:23:36.403339+00:00",
+  "generated_at": "2026-12-20T17:23:31.305818+00:00",
   "lane": "CFB",
   "plays": [
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 29.36987522,
+      "edge_pp": 28.86987522,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3357960",
       "matchup": "Arizona State at Washington",
       "model_probability": 0.5536987521947043,
-      "price": 0.26,
+      "price": 0.265,
       "selected_team": "Washington",
       "sport": "CFB",
       "start_time": "2026-12-23T01:30:00+00:00",
@@ -121,29 +121,14 @@
       "sport": "CFB",
       "start_time": "2026-12-24T02:00:00+00:00",
       "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 8.08657601,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397715",
-      "matchup": "Minnesota at UCF",
-      "model_probability": 0.4958657600765838,
-      "price": 0.415,
-      "selected_team": "UCF",
-      "sport": "CFB",
-      "start_time": "2026-12-27T00:30:00+00:00",
-      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-20T16:22:32.953753+00:00",
+  "source_feed_generated_at": "2026-12-20T17:23:15.021148+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 9
+    "buy": 8
   }
 }
