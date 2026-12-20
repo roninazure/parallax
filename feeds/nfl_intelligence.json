@@ -163,7 +163,7 @@
       "status": "WATCH"
     }
   ],
-  "generated_at": "2026-12-20T18:54:33.674071+00:00",
+  "generated_at": "2026-12-20T18:55:37.910671+00:00",
   "lane": "NFL",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -407,38 +407,6 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "edge",
-        "nfl_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC26WASMIN-MIN",
-      "market_title": "Minnesota wins",
-      "resolution_time": "2026-12-27T01:00:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "edge",
-        "nfl_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC26WASMIN-WAS",
-      "market_title": "Washington wins",
-      "resolution_time": "2026-12-27T01:00:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
       "contract_side": "NO",
       "failed_gates": [
         "liquidity",
@@ -455,6 +423,34 @@
     {
       "contract_side": "NO",
       "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC27CARPIT-CAR",
+      "market_title": "Carolina wins",
+      "resolution_time": "2026-12-27T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC27CARPIT-PIT",
+      "market_title": "Pittsburgh wins",
+      "resolution_time": "2026-12-27T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
         "liquidity",
         "risk_reward"
       ],
@@ -465,6 +461,35 @@
       "resolution_time": "2026-12-27T18:00:00+00:00",
       "sport": "NFL",
       "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "liquidity",
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC27CLEBAL-BAL",
+      "market_title": "Baltimore wins",
+      "resolution_time": "2026-12-27T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC27CLEBAL-CLE",
+      "market_title": "Cleveland wins",
+      "resolution_time": "2026-12-27T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
     },
     {
       "contract_side": "NO",
@@ -538,13 +563,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-20T18:54:31.703996+00:00",
+  "source_feed_generated_at": "2026-12-20T18:55:18.459457+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 3,
     "games": 20,
-    "pass": 36,
-    "research_candidates": 25,
-    "watch": 25
+    "pass": 34,
+    "research_candidates": 27,
+    "watch": 27
   }
 }
