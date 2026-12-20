@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:18:47.099058+00:00",
+  "generated_at": "2026-12-20T11:19:40.113795+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -64,6 +64,21 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 19.64935977,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3387309",
+      "matchup": "UTSA at Air Force",
+      "model_probability": 0.4564935976508441,
+      "price": 0.26,
+      "selected_team": "Air Force",
+      "sport": "CFB",
+      "start_time": "2026-12-23T22:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
       "edge_pp": 14.54680704,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
@@ -75,6 +90,21 @@
       "selected_team": "Marshall",
       "sport": "CFB",
       "start_time": "2026-12-26T22:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 8.08657601,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397715",
+      "matchup": "Minnesota at UCF",
+      "model_probability": 0.4958657600765838,
+      "price": 0.415,
+      "selected_team": "UCF",
+      "sport": "CFB",
+      "start_time": "2026-12-27T00:30:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -95,10 +125,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-20T10:18:42.833921+00:00",
+  "source_feed_generated_at": "2026-12-20T11:19:25.123918+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 6
+    "buy": 8
   }
 }
