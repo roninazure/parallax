@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-20T05:15:53.706415+00:00",
+  "generated_at": "2026-12-20T06:16:02.136654+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -18,9 +18,9 @@
       ],
       "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3310088",
-      "matchup": "App State at Middle Tennessee",
-      "resolution_time": "2026-12-21T16:00:00+00:00",
+      "market_id": "3397711",
+      "matchup": "James Madison at Pittsburgh",
+      "resolution_time": "2026-12-26T19:00:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -83,12 +83,12 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-20T05:15:13.269149+00:00",
+  "source_feed_generated_at": "2026-12-20T06:15:57.233188+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 5,
+    "buy": 7,
     "games": 0,
-    "pass": 14,
+    "pass": 16,
     "research_candidates": 5,
     "watch": 5
   }
