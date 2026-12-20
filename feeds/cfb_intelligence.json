@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-20T00:12:03.466392+00:00",
+  "generated_at": "2026-12-20T00:30:13.633782+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -37,34 +37,6 @@
       "resolution_time": "2026-12-26T19:00:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC19TTUMIA-TTU",
-      "matchup": "Texas Tech at Miami",
-      "resolution_time": "2026-12-20T00:30:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC19TTUMIA-MIA",
-      "matchup": "Texas Tech at Miami",
-      "resolution_time": "2026-12-20T00:30:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
     },
     {
       "contract_side": "YES",
@@ -135,7 +107,7 @@
     "buy": 7,
     "games": 0,
     "pass": 17,
-    "research_candidates": 8,
+    "research_candidates": 6,
     "watch": 8
   }
 }
