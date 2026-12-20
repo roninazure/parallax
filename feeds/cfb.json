@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T07:16:58.065259+00:00",
+  "generated_at": "2026-12-20T08:17:56.453799+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -35,13 +35,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 24.20451394,
+      "edge_pp": 24.70451394,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3357959",
       "matchup": "Toledo at Georgia Southern",
       "model_probability": 0.46204513936475133,
-      "price": 0.22,
+      "price": 0.215,
       "selected_team": "Georgia Southern",
       "sport": "CFB",
       "start_time": "2026-12-22T22:00:00+00:00",
@@ -125,7 +125,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-20T07:16:39.223199+00:00",
+  "source_feed_generated_at": "2026-12-20T08:17:21.264866+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
