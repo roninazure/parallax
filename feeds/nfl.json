@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:49:22.126734+00:00",
+  "generated_at": "2026-12-20T12:50:26.321762+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -60,20 +60,6 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 15.75779149,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3301077",
-      "matchup": "NE at KC",
-      "model_probability": 0.3200779148943026,
-      "price": 0.1625,
-      "sport": "NFL",
-      "start_time": "2026-12-22T01:15:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
       "edge_pp": 28.68763594,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
@@ -89,15 +75,15 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 9.75313573,
+      "edge_pp": 15.75779149,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "3416792",
-      "matchup": "GB at CHI",
-      "model_probability": 0.43253135727124137,
-      "price": 0.335,
+      "market_id": "3301077",
+      "matchup": "NE at KC",
+      "model_probability": 0.3200779148943026,
+      "price": 0.1625,
       "sport": "NFL",
-      "start_time": "2026-12-25T18:00:00+00:00",
+      "start_time": "2026-12-22T01:15:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -131,6 +117,20 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
+      "edge_pp": 11.8594405,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3477435",
+      "matchup": "SF at KC",
+      "model_probability": 0.5260944049841387,
+      "price": 0.4075,
+      "sport": "NFL",
+      "start_time": "2026-12-27T21:25:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
       "edge_pp": 11.84698524,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
@@ -145,7 +145,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-20T12:49:21.553055+00:00",
+  "source_feed_generated_at": "2026-12-20T12:50:10.813904+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
