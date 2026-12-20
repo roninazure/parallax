@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:21:27.154563+00:00",
+  "generated_at": "2026-12-20T14:21:23.154074+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -30,21 +30,6 @@
       "selected_team": "Texas State",
       "sport": "CFB",
       "start_time": "2026-12-21T19:30:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 24.20451394,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3357959",
-      "matchup": "Toledo at Georgia Southern",
-      "model_probability": 0.46204513936475133,
-      "price": 0.22,
-      "selected_team": "Georgia Southern",
-      "sport": "CFB",
-      "start_time": "2026-12-22T22:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -110,10 +95,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-20T13:20:27.063675+00:00",
+  "source_feed_generated_at": "2026-12-20T14:21:09.053935+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 7
+    "buy": 6
   }
 }
