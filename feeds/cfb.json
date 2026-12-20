@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:16:02.136654+00:00",
+  "generated_at": "2026-12-20T07:16:58.065259+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -64,6 +64,21 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 19.64935977,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3387309",
+      "matchup": "UTSA at Air Force",
+      "model_probability": 0.4564935976508441,
+      "price": 0.26,
+      "selected_team": "Air Force",
+      "sport": "CFB",
+      "start_time": "2026-12-23T22:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
       "edge_pp": 14.54680704,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
@@ -110,10 +125,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-20T06:15:57.233188+00:00",
+  "source_feed_generated_at": "2026-12-20T07:16:39.223199+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 7
+    "buy": 8
   }
 }

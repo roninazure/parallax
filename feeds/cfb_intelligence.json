@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-20T06:16:02.136654+00:00",
+  "generated_at": "2026-12-20T07:16:58.065259+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -21,20 +21,6 @@
       "market_id": "3397711",
       "matchup": "James Madison at Pittsburgh",
       "resolution_time": "2026-12-26T19:00:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "liquidity",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3387309",
-      "matchup": "UTSA at Air Force",
-      "resolution_time": "2026-12-23T22:30:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -69,9 +55,7 @@
     {
       "contract_side": "NO",
       "failed_gates": [
-        "liquidity",
-        "cfb_calibration_safety",
-        "risk_reward"
+        "cfb_calibration_safety"
       ],
       "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
@@ -83,13 +67,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-20T06:15:57.233188+00:00",
+  "source_feed_generated_at": "2026-12-20T07:16:39.223199+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 7,
+    "buy": 8,
     "games": 0,
     "pass": 16,
-    "research_candidates": 5,
-    "watch": 5
+    "research_candidates": 4,
+    "watch": 4
   }
 }
