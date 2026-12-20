@@ -3,6 +3,14 @@
   "freshness_seconds": 900,
   "games": [
     {
+      "away_team": "DEN",
+      "game_id": "2026_15_DEN_LV",
+      "home_team": "LV",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-20T21:25:00+00:00",
+      "status": "WATCH"
+    },
+    {
       "away_team": "DET",
       "game_id": "2026_15_DET_MIN",
       "home_team": "MIN",
@@ -40,14 +48,6 @@
       "home_team": "NYG",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-20T18:00:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
-    },
-    {
-      "away_team": "DAL",
-      "game_id": "2026_15_DAL_LA",
-      "home_team": "LA",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-20T21:25:00+00:00",
       "status": "WITHHELD_INELIGIBLE"
     },
     {
@@ -91,9 +91,9 @@
       "status": "BUY"
     },
     {
-      "away_team": "DEN",
-      "game_id": "2026_15_DEN_LV",
-      "home_team": "LV",
+      "away_team": "DAL",
+      "game_id": "2026_15_DAL_LA",
+      "home_team": "LA",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-20T21:25:00+00:00",
       "status": "WITHHELD_INELIGIBLE"
@@ -104,7 +104,7 @@
       "home_team": "KC",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-22T01:15:00+00:00",
-      "status": "BUY"
+      "status": "WATCH"
     },
     {
       "away_team": "HOU",
@@ -184,7 +184,7 @@
       "home_team": "MIA",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-27T18:00:00+00:00",
-      "status": "BUY"
+      "status": "WATCH"
     },
     {
       "away_team": "NE",
@@ -227,11 +227,43 @@
       "status": "WATCH"
     }
   ],
-  "generated_at": "2026-12-20T09:08:14.111044+00:00",
+  "generated_at": "2026-12-20T09:09:18.331984+00:00",
   "lane": "NFL",
   "market_coverage": {},
   "read_only": true,
   "research_candidates": [
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "edge",
+        "nfl_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC20DENLV-DEN",
+      "market_title": "Denver wins",
+      "resolution_time": "2026-12-20T21:25:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "edge",
+        "nfl_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC20DENLV-LV",
+      "market_title": "Las Vegas wins",
+      "resolution_time": "2026-12-20T21:25:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
     {
       "contract_side": "YES",
       "failed_gates": [
@@ -274,6 +306,20 @@
       "resolution_time": "2026-12-21T01:20:00+00:00",
       "sport": "NFL",
       "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "stale_data"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3301077",
+      "market_title": "Who will win in the upcoming football event New England Patriots vs Kansas City Chiefs scheduled for December 22, 2026 at 1:15 AM UTC?",
+      "reason": "PARALLAX previously certified a BUY at $0.1600 at 2026-12-20T09:08:16.598188+00:00; that executable quote expired at 2026-12-20T09:09:08.489462+00:00. Revalidation is required before acting.",
+      "resolution_time": "2026-12-22T01:15:00+00:00",
+      "sport": "NFL",
+      "venue": "PMUS"
     },
     {
       "contract_side": "NO",
@@ -372,7 +418,7 @@
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "3533936",
       "market_title": "Who will win in the upcoming football event Carolina Panthers vs Pittsburgh Steelers scheduled for December 27, 2026 at 6:00 PM UTC?",
-      "reason": "PARALLAX previously certified a BUY at $0.5575 at 2026-12-20T09:07:29.861061+00:00; that executable quote expired at 2026-12-20T09:08:05.693456+00:00. Revalidation is required before acting.",
+      "reason": "PARALLAX previously certified a BUY at $0.5575 at 2026-12-20T09:08:16.808516+00:00; that executable quote expired at 2026-12-20T09:08:52.651458+00:00. Revalidation is required before acting.",
       "resolution_time": "2026-12-27T18:00:00+00:00",
       "sport": "NFL",
       "venue": "PMUS"
@@ -387,6 +433,20 @@
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "3477431",
       "market_title": "Who will win in the upcoming football event Cleveland Browns vs Baltimore Ravens scheduled for December 27, 2026 at 6:00 PM UTC?",
+      "resolution_time": "2026-12-27T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "stale_data"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3477430",
+      "market_title": "Who will win in the upcoming football event Los Angeles Chargers vs Miami Dolphins scheduled for December 27, 2026 at 6:00 PM UTC?",
+      "reason": "PARALLAX previously certified a BUY at $0.3775 at 2026-12-20T09:08:16.864837+00:00; that executable quote expired at 2026-12-20T09:08:52.684522+00:00. Revalidation is required before acting.",
       "resolution_time": "2026-12-27T18:00:00+00:00",
       "sport": "NFL",
       "venue": "PMUS"
@@ -428,7 +488,7 @@
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "3477434",
       "market_title": "Who will win in the upcoming football event Tennessee Titans vs Las Vegas Raiders scheduled for December 27, 2026 at 9:05 PM UTC?",
-      "reason": "PARALLAX previously certified a BUY at $0.5950 at 2026-12-20T09:07:29.994778+00:00; that executable quote expired at 2026-12-20T09:08:05.714568+00:00. Revalidation is required before acting.",
+      "reason": "PARALLAX previously certified a BUY at $0.5950 at 2026-12-20T09:08:16.943233+00:00; that executable quote expired at 2026-12-20T09:08:52.690866+00:00. Revalidation is required before acting.",
       "resolution_time": "2026-12-27T21:05:00+00:00",
       "sport": "NFL",
       "venue": "PMUS"
@@ -463,13 +523,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-20T09:08:12.254423+00:00",
+  "source_feed_generated_at": "2026-12-20T09:09:18.042107+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 7,
+    "buy": 5,
     "games": 28,
-    "pass": 20,
-    "research_candidates": 16,
-    "watch": 16
+    "pass": 24,
+    "research_candidates": 20,
+    "watch": 20
   }
 }
