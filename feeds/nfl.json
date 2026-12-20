@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:19:18.584457+00:00",
+  "generated_at": "2026-12-20T13:20:23.177648+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -103,20 +103,6 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 11.8594405,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3477435",
-      "matchup": "SF at KC",
-      "model_probability": 0.5260944049841387,
-      "price": 0.4075,
-      "sport": "NFL",
-      "start_time": "2026-12-27T21:25:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
       "edge_pp": 11.84698524,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
@@ -131,10 +117,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-20T13:19:09.427090+00:00",
+  "source_feed_generated_at": "2026-12-20T13:20:20.249678+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 9
+    "buy": 8
   }
 }
