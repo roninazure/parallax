@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:23:31.305818+00:00",
+  "generated_at": "2026-12-20T18:24:28.704755+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -45,21 +45,6 @@
       "selected_team": "Georgia Southern",
       "sport": "CFB",
       "start_time": "2026-12-22T22:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 20.43891761,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397711",
-      "matchup": "James Madison at Pittsburgh",
-      "model_probability": 0.5793891760841587,
-      "price": 0.375,
-      "selected_team": "James Madison",
-      "sport": "CFB",
-      "start_time": "2026-12-26T19:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -125,10 +110,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-20T17:23:15.021148+00:00",
+  "source_feed_generated_at": "2026-12-20T18:23:53.157670+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 8
+    "buy": 7
   }
 }
