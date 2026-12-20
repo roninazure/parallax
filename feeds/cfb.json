@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T09:18:56.974810+00:00",
+  "generated_at": "2026-12-20T10:18:47.099058+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -79,21 +79,6 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 8.08657601,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397715",
-      "matchup": "Minnesota at UCF",
-      "model_probability": 0.4958657600765838,
-      "price": 0.415,
-      "selected_team": "UCF",
-      "sport": "CFB",
-      "start_time": "2026-12-27T00:30:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
       "edge_pp": 7.37487697,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
@@ -110,10 +95,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-20T09:18:03.640054+00:00",
+  "source_feed_generated_at": "2026-12-20T10:18:42.833921+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 7
+    "buy": 6
   }
 }
