@@ -1,21 +1,7 @@
 {
-  "generated_at": "2026-12-20T21:07:13.113472+00:00",
+  "generated_at": "2026-12-20T21:08:17.454076+00:00",
   "lane": "NFL",
   "plays": [
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 13.09698524,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3477436",
-      "matchup": "JAX at DAL",
-      "model_probability": 0.4984698523575184,
-      "price": 0.3675,
-      "sport": "NFL",
-      "start_time": "2026-12-28T01:20:00+00:00",
-      "venue": "POLYMARKET"
-    },
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
@@ -29,11 +15,25 @@
       "sport": "NFL",
       "start_time": "2026-12-22T01:15:00+00:00",
       "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 12.09698524,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3477436",
+      "matchup": "JAX at DAL",
+      "model_probability": 0.4984698523575184,
+      "price": 0.3775,
+      "sport": "NFL",
+      "start_time": "2026-12-28T01:20:00+00:00",
+      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-20T21:07:11.854948+00:00",
+  "source_feed_generated_at": "2026-12-20T21:08:13.200515+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
