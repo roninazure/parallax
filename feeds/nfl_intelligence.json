@@ -163,7 +163,7 @@
       "status": "WATCH"
     }
   ],
-  "generated_at": "2026-12-20T20:09:20.985868+00:00",
+  "generated_at": "2026-12-20T20:10:24.931291+00:00",
   "lane": "NFL",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -449,21 +449,21 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "NO",
+      "contract_side": "YES",
       "failed_gates": [
         "fees_unknown",
         "risk_reward"
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC27LACMIA-LAC",
-      "market_title": "Los Angeles C wins",
+      "market_id": "KXNFLGAME-26DEC27TBATL-ATL",
+      "market_title": "Atlanta wins",
       "resolution_time": "2026-12-27T18:00:00+00:00",
       "sport": "NFL",
       "venue": "KALSHI"
     },
     {
-      "contract_side": "YES",
+      "contract_side": "NO",
       "failed_gates": [
         "liquidity",
         "fees_unknown",
@@ -471,36 +471,8 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC27LACMIA-MIA",
-      "market_title": "Miami wins",
-      "resolution_time": "2026-12-27T18:00:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC27NENYJ-NE",
-      "market_title": "New England wins",
-      "resolution_time": "2026-12-27T18:00:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC27NENYJ-NYJ",
-      "market_title": "New York J wins",
+      "market_id": "KXNFLGAME-26DEC27TBATL-TB",
+      "market_title": "Tampa Bay wins",
       "resolution_time": "2026-12-27T18:00:00+00:00",
       "sport": "NFL",
       "venue": "KALSHI"
@@ -518,6 +490,34 @@
       "resolution_time": "2026-12-27T21:05:00+00:00",
       "sport": "NFL",
       "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC27TENLV-LV",
+      "market_title": "Las Vegas wins",
+      "resolution_time": "2026-12-27T21:05:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-26DEC27TENLV-TEN",
+      "market_title": "Tennessee wins",
+      "resolution_time": "2026-12-27T21:05:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
     },
     {
       "contract_side": "NO",
@@ -549,7 +549,7 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-20T20:09:19.831938+00:00",
+  "source_feed_generated_at": "2026-12-20T20:10:06.397420+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 4,
