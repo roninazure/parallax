@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-20T19:04:12.900247+00:00",
+  "generated_at": "2026-12-20T19:05:17.126760+00:00",
   "lane": "NFL",
   "plays": [
     {
       "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 28.18763594,
+      "contract_side": "YES",
+      "edge_pp": 23.61621795,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "3270685",
-      "matchup": "NYJ at ARI",
-      "model_probability": 0.6193763594018875,
-      "price": 0.3375,
+      "market_id": "3477432",
+      "matchup": "NE at NYJ",
+      "model_probability": 0.6936621794582027,
+      "price": 0.4575,
       "sport": "NFL",
-      "start_time": "2026-12-20T21:05:00+00:00",
+      "start_time": "2026-12-27T18:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -32,22 +32,22 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 23.61621795,
+      "contract_side": "NO",
+      "edge_pp": 28.18763594,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "3477432",
-      "matchup": "NE at NYJ",
-      "model_probability": 0.6936621794582027,
-      "price": 0.4575,
+      "market_id": "3270685",
+      "matchup": "NYJ at ARI",
+      "model_probability": 0.6193763594018875,
+      "price": 0.3375,
       "sport": "NFL",
-      "start_time": "2026-12-27T18:00:00+00:00",
+      "start_time": "2026-12-20T21:05:00+00:00",
       "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-20T19:03:52.710374+00:00",
+  "source_feed_generated_at": "2026-12-20T19:05:16.572864+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
