@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:59:39.290706+00:00",
+  "generated_at": "2026-12-20T21:00:43.437628+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -29,28 +29,14 @@
       "sport": "NFL",
       "start_time": "2026-12-22T01:15:00+00:00",
       "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 8.94346577,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3533937",
-      "matchup": "TB at ATL",
-      "model_probability": 0.4769346577330815,
-      "price": 0.3875,
-      "sport": "NFL",
-      "start_time": "2026-12-27T18:00:00+00:00",
-      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-20T20:59:35.102517+00:00",
+  "source_feed_generated_at": "2026-12-20T21:00:43.298365+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 3
+    "buy": 2
   }
 }
