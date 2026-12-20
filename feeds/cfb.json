@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:26:46.120138+00:00",
+  "generated_at": "2026-12-20T23:27:59.843394+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -50,76 +50,16 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 20.43891761,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397711",
-      "matchup": "James Madison at Pittsburgh",
-      "model_probability": 0.5793891760841587,
-      "price": 0.375,
-      "selected_team": "James Madison",
-      "sport": "CFB",
-      "start_time": "2026-12-26T19:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 20.14935977,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3387309",
-      "matchup": "UTSA at Air Force",
-      "model_probability": 0.4564935976508441,
-      "price": 0.255,
-      "selected_team": "Air Force",
-      "sport": "CFB",
-      "start_time": "2026-12-23T22:30:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 19.35849625,
+      "edge_pp": 19.85849625,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3310088",
       "matchup": "App State at Middle Tennessee",
       "model_probability": 0.49858496247335515,
-      "price": 0.305,
+      "price": 0.3,
       "selected_team": "App State",
       "sport": "CFB",
       "start_time": "2026-12-21T16:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 12.54680704,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397713",
-      "matchup": "Marshall at Central Michigan",
-      "model_probability": 0.5254680703996153,
-      "price": 0.4,
-      "selected_team": "Marshall",
-      "sport": "CFB",
-      "start_time": "2026-12-26T22:30:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 8.58657601,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397715",
-      "matchup": "Minnesota at UCF",
-      "model_probability": 0.4958657600765838,
-      "price": 0.41,
-      "selected_team": "UCF",
-      "sport": "CFB",
-      "start_time": "2026-12-27T00:30:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -140,10 +80,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-20T22:26:41.877792+00:00",
+  "source_feed_generated_at": "2026-12-20T23:27:13.330396+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 9
+    "buy": 5
   }
 }

@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-20T23:26:55.532535+00:00",
+  "generated_at": "2026-12-20T23:27:59.843129+00:00",
   "lane": "NFL",
   "plays": [
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 12.1094405,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3477435",
+      "matchup": "SF at KC",
+      "model_probability": 0.5260944049841387,
+      "price": 0.405,
+      "sport": "NFL",
+      "start_time": "2026-12-27T21:25:00+00:00",
+      "venue": "POLYMARKET"
+    },
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
@@ -14,20 +28,6 @@
       "price": 0.1625,
       "sport": "NFL",
       "start_time": "2026-12-22T01:15:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 37.95173842,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3386829",
-      "matchup": "HOU at PHI",
-      "model_probability": 0.6270173842398835,
-      "price": 0.2475,
-      "sport": "NFL",
-      "start_time": "2026-12-25T01:15:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -47,21 +47,21 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 12.1094405,
+      "edge_pp": 37.95173842,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "3477435",
-      "matchup": "SF at KC",
-      "model_probability": 0.5260944049841387,
-      "price": 0.405,
+      "market_id": "3386829",
+      "matchup": "HOU at PHI",
+      "model_probability": 0.6270173842398835,
+      "price": 0.2475,
       "sport": "NFL",
-      "start_time": "2026-12-27T21:25:00+00:00",
+      "start_time": "2026-12-25T01:15:00+00:00",
       "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-20T23:26:53.466432+00:00",
+  "source_feed_generated_at": "2026-12-20T23:27:59.408183+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
