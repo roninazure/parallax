@@ -110,3 +110,41 @@ def test_cli_exit_codes_and_machine_readable_success(tmp_path):
     assert failure.returncode == 1
     assert "RECONCILIATION_FAILED" in failure.stderr
     assert not failure.stdout
+
+
+@pytest.mark.parametrize("sport", ["NBA", "NHL"])
+@pytest.mark.parametrize("mutation", ["extra", "swapped_venue"])
+def test_extra_fixture_or_swapped_venue_fails_closed(tmp_path, sport, mutation):
+    primary, secondary = tmp_path / "primary.csv", tmp_path / "secondary.csv"
+    _write(primary, _rows(sport, "a"))
+    rows = _rows(sport, "b")
+    if mutation == "extra":
+        rows.append({**rows[0], "game_id": "extra", "game_date": "2025-10-05"})
+    else:
+        rows[0]["home_team"], rows[0]["away_team"] = (
+            rows[0]["away_team"], rows[0]["home_team"]
+        )
+    _write(secondary, rows)
+    with pytest.raises(ValueError, match="do not reconcile"):
+        reconcile_files(primary=primary, secondary=secondary, sport=sport)
+
+
+@pytest.mark.parametrize("sport, other", [("NBA", "NHL"), ("NHL", "NBA")])
+def test_selected_league_fingerprints_ignore_other_league(tmp_path, sport, other):
+    primary, secondary = tmp_path / "primary.csv", tmp_path / "secondary.csv"
+    _write(primary, _rows(sport, "a"))
+    _write(secondary, _rows(sport, "b"))
+    baseline = reconcile_files(primary=primary, secondary=secondary, sport=sport)
+    # The unselected league has deliberately mismatched fixture counts.
+    _write(primary, _rows(sport, "a") + _rows(other, "a"))
+    _write(secondary, _rows(sport, "b") + _rows(other, "b")[:-1])
+    report = reconcile_files(primary=primary, secondary=secondary, sport=sport)
+    assert report["games_reconciled"] == baseline["games_reconciled"] == 4
+    for field in ("reconciled_fixture_sha256", "primary_history_fingerprint_sha256"):
+        assert report[field] == baseline[field]
+    for field in ("primary_source_sha256", "secondary_source_sha256"):
+        assert report[field] != baseline[field]
+    assert report["model_certified"] is False
+    assert report["production_eligible"] is False
+    with pytest.raises(ValueError, match="do not reconcile"):
+        reconcile_files(primary=primary, secondary=secondary, sport=other)
