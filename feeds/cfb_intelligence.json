@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-21T03:30:34.110705+00:00",
+  "generated_at": "2026-12-21T04:31:47.187440+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -66,6 +66,21 @@
       "venue": "PMUS"
     },
     {
+      "contract_side": "NO",
+      "failed_gates": [
+        "edge",
+        "cfb_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3397708",
+      "matchup": "Wyoming at Tulane",
+      "resolution_time": "2026-12-24T19:30:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
       "contract_side": "YES",
       "failed_gates": [
         "liquidity",
@@ -80,25 +95,10 @@
       "resolution_time": "2026-12-24T00:30:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "edge",
-        "cfb_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3397708",
-      "matchup": "Wyoming at Tulane",
-      "resolution_time": "2026-12-24T19:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-21T03:30:02.789163+00:00",
+  "source_feed_generated_at": "2026-12-21T04:30:50.205675+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 7,
