@@ -83,6 +83,14 @@
       "status": "WITHHELD_INELIGIBLE"
     },
     {
+      "away_team": "JAX",
+      "game_id": "2026_16_JAX_DAL",
+      "home_team": "DAL",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-28T01:20:00+00:00",
+      "status": "WITHHELD_INELIGIBLE"
+    },
+    {
       "away_team": "LAC",
       "game_id": "2026_16_LAC_MIA",
       "home_team": "MIA",
@@ -123,50 +131,27 @@
       "status": "WITHHELD_INELIGIBLE"
     },
     {
-      "away_team": "JAX",
-      "game_id": "2026_16_JAX_DAL",
-      "home_team": "DAL",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-28T01:20:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
-    },
-    {
       "away_team": "NYG",
       "game_id": "2026_16_NYG_DET",
       "home_team": "DET",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-29T01:15:00+00:00",
-      "status": "WATCH"
+      "status": "BUY"
     }
   ],
-  "generated_at": "2026-12-21T12:32:47.199710+00:00",
+  "generated_at": "2026-12-21T12:33:51.427755+00:00",
   "lane": "NFL",
   "market_coverage": {},
   "read_only": true,
-  "research_candidates": [
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "stale_data"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3505607",
-      "market_title": "Who will win in the upcoming football event New York Giants vs Detroit Lions scheduled for December 29, 2026 at 1:15 AM UTC?",
-      "reason": "PARALLAX previously certified a BUY at $0.7250 at 2026-12-21T12:32:04.492016+00:00; that executable quote expired at 2026-12-21T12:32:40.477039+00:00. Revalidation is required before acting.",
-      "resolution_time": "2026-12-29T01:15:00+00:00",
-      "sport": "NFL",
-      "venue": "PMUS"
-    }
-  ],
+  "research_candidates": [],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-21T12:32:46.649889+00:00",
+  "source_feed_generated_at": "2026-12-21T12:33:50.460618+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 6,
+    "buy": 7,
     "games": 17,
-    "pass": 1,
-    "research_candidates": 1,
-    "watch": 1
+    "pass": 0,
+    "research_candidates": 0,
+    "watch": 0
   }
 }
