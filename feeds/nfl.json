@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:01:06.676311+00:00",
+  "generated_at": "2026-12-21T02:02:11.209120+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -19,20 +19,6 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 18.14337916,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3533934",
-      "matchup": "CIN at IND",
-      "model_probability": 0.41893379157352295,
-      "price": 0.2375,
-      "sport": "NFL",
-      "start_time": "2026-12-26T21:30:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
       "edge_pp": 39.20173842,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
@@ -42,6 +28,20 @@
       "price": 0.235,
       "sport": "NFL",
       "start_time": "2026-12-25T01:15:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 18.14337916,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3533934",
+      "matchup": "CIN at IND",
+      "model_probability": 0.41893379157352295,
+      "price": 0.2375,
+      "sport": "NFL",
+      "start_time": "2026-12-26T21:30:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -89,7 +89,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-21T02:01:03.994696+00:00",
+  "source_feed_generated_at": "2026-12-21T02:01:56.680527+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
