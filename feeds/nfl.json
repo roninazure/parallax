@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T00:39:09.625517+00:00",
+  "generated_at": "2026-12-21T00:40:14.098855+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -33,20 +33,6 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 9.30864348,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3416793",
-      "matchup": "BUF at DEN",
-      "model_probability": 0.46558643478269235,
-      "price": 0.3725,
-      "sport": "NFL",
-      "start_time": "2026-12-25T21:30:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
       "edge_pp": 28.82738032,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
@@ -75,10 +61,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-21T00:39:06.653537+00:00",
+  "source_feed_generated_at": "2026-12-21T00:39:54.530104+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 5
+    "buy": 4
   }
 }
