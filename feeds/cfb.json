@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-21T04:31:47.187440+00:00",
+  "generated_at": "2026-12-21T05:31:38.903932+00:00",
   "lane": "CFB",
   "plays": [
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 31.07740419,
+      "edge_pp": 30.57740419,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3312824",
       "matchup": "Western Michigan at Texas State",
       "model_probability": 0.4757740419155624,
-      "price": 0.165,
+      "price": 0.17,
       "selected_team": "Texas State",
       "sport": "CFB",
       "start_time": "2026-12-21T19:30:00+00:00",
@@ -20,13 +20,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 29.86987522,
+      "edge_pp": 30.36987522,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3357960",
       "matchup": "Arizona State at Washington",
       "model_probability": 0.5536987521947043,
-      "price": 0.255,
+      "price": 0.25,
       "selected_team": "Washington",
       "sport": "CFB",
       "start_time": "2026-12-23T01:30:00+00:00",
@@ -106,14 +106,29 @@
       "sport": "CFB",
       "start_time": "2026-12-26T22:30:00+00:00",
       "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 8.37487697,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3387313",
+      "matchup": "Liberty at New Mexico",
+      "model_probability": 0.4887487696690894,
+      "price": 0.405,
+      "selected_team": "Liberty",
+      "sport": "CFB",
+      "start_time": "2026-12-24T02:00:00+00:00",
+      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-21T04:30:50.205675+00:00",
+  "source_feed_generated_at": "2026-12-21T05:31:32.755057+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 7
+    "buy": 8
   }
 }
