@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-21T18:41:02.899938+00:00",
+  "generated_at": "2026-12-21T19:42:05.349295+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -10,6 +10,20 @@
   },
   "read_only": true,
   "research_candidates": [
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "liquidity",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3397721",
+      "matchup": "East Carolina at South Carolina",
+      "resolution_time": "2026-12-29T19:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
     {
       "contract_side": "YES",
       "failed_gates": [
@@ -64,16 +78,32 @@
       "resolution_time": "2026-12-24T19:30:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "liquidity",
+        "edge",
+        "cfb_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3387311",
+      "matchup": "Stanford at Oregon State",
+      "resolution_time": "2026-12-24T00:30:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-21T18:40:39.113780+00:00",
+  "source_feed_generated_at": "2026-12-21T19:41:23.059446+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 8,
+    "buy": 7,
     "games": 0,
-    "pass": 16,
-    "research_candidates": 4,
-    "watch": 4
+    "pass": 15,
+    "research_candidates": 6,
+    "watch": 6
   }
 }
