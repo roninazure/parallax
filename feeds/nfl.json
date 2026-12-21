@@ -1,49 +1,7 @@
 {
-  "generated_at": "2026-12-21T05:16:41.216666+00:00",
+  "generated_at": "2026-12-21T05:17:45.363929+00:00",
   "lane": "NFL",
   "plays": [
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 14.85923694,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3477430",
-      "matchup": "LAC at MIA",
-      "model_probability": 0.4860923693882113,
-      "price": 0.3375,
-      "sport": "NFL",
-      "start_time": "2026-12-27T18:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 11.81990122,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3533937",
-      "matchup": "TB at ATL",
-      "model_probability": 0.5156990122122075,
-      "price": 0.3975,
-      "sport": "NFL",
-      "start_time": "2026-12-27T18:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 9.135243,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3477434",
-      "matchup": "TEN at LV",
-      "model_probability": 0.6613524299558882,
-      "price": 0.57,
-      "sport": "NFL",
-      "start_time": "2026-12-27T21:05:00+00:00",
-      "venue": "POLYMARKET"
-    },
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
@@ -71,14 +29,84 @@
       "sport": "NFL",
       "start_time": "2026-12-25T01:15:00+00:00",
       "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 26.57738032,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3533936",
+      "matchup": "CAR at PIT",
+      "model_probability": 0.7307738031501189,
+      "price": 0.465,
+      "sport": "NFL",
+      "start_time": "2026-12-27T18:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 10.46025014,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3477431",
+      "matchup": "CLE at BAL",
+      "model_probability": 0.6871025013650361,
+      "price": 0.5825,
+      "sport": "NFL",
+      "start_time": "2026-12-27T18:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 14.85923694,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3477430",
+      "matchup": "LAC at MIA",
+      "model_probability": 0.4860923693882113,
+      "price": 0.3375,
+      "sport": "NFL",
+      "start_time": "2026-12-27T18:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 25.8303931,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3477432",
+      "matchup": "NE at NYJ",
+      "model_probability": 0.6783039309945977,
+      "price": 0.42,
+      "sport": "NFL",
+      "start_time": "2026-12-27T18:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 11.81990122,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3533937",
+      "matchup": "TB at ATL",
+      "model_probability": 0.5156990122122075,
+      "price": 0.3975,
+      "sport": "NFL",
+      "start_time": "2026-12-27T18:00:00+00:00",
+      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-21T05:16:40.047042+00:00",
+  "source_feed_generated_at": "2026-12-21T05:17:36.414028+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 5
+    "buy": 7
   }
 }
