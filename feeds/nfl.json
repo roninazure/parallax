@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-21T02:04:20.939345+00:00",
+  "generated_at": "2026-12-21T02:06:29.940334+00:00",
   "lane": "NFL",
   "plays": [
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 9.385243,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3477434",
+      "matchup": "TEN at LV",
+      "model_probability": 0.6613524299558882,
+      "price": 0.5675,
+      "sport": "NFL",
+      "start_time": "2026-12-27T21:05:00+00:00",
+      "venue": "POLYMARKET"
+    },
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
@@ -14,20 +28,6 @@
       "price": 0.1625,
       "sport": "NFL",
       "start_time": "2026-12-22T01:15:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 39.70173842,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3386829",
-      "matchup": "HOU at PHI",
-      "model_probability": 0.6270173842398835,
-      "price": 0.23,
-      "sport": "NFL",
-      "start_time": "2026-12-25T01:15:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -60,14 +60,14 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 7.56990122,
+      "contract_side": "YES",
+      "edge_pp": 26.0803931,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "3533937",
-      "matchup": "TB at ATL",
-      "model_probability": 0.5156990122122075,
-      "price": 0.44,
+      "market_id": "3477432",
+      "matchup": "NE at NYJ",
+      "model_probability": 0.6783039309945977,
+      "price": 0.4175,
       "sport": "NFL",
       "start_time": "2026-12-27T18:00:00+00:00",
       "venue": "POLYMARKET"
@@ -75,21 +75,21 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 9.385243,
+      "edge_pp": 8.06990122,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "3477434",
-      "matchup": "TEN at LV",
-      "model_probability": 0.6613524299558882,
-      "price": 0.5675,
+      "market_id": "3533937",
+      "matchup": "TB at ATL",
+      "model_probability": 0.5156990122122075,
+      "price": 0.435,
       "sport": "NFL",
-      "start_time": "2026-12-27T21:05:00+00:00",
+      "start_time": "2026-12-27T18:00:00+00:00",
       "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-21T02:04:17.906433+00:00",
+  "source_feed_generated_at": "2026-12-21T02:06:29.126663+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
