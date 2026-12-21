@@ -1,22 +1,7 @@
 {
-  "generated_at": "2026-12-21T13:38:06.212117+00:00",
+  "generated_at": "2026-12-21T14:38:08.220924+00:00",
   "lane": "CFB",
   "plays": [
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 30.86987522,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3357960",
-      "matchup": "Arizona State at Washington",
-      "model_probability": 0.5536987521947043,
-      "price": 0.245,
-      "selected_team": "Washington",
-      "sport": "CFB",
-      "start_time": "2026-12-23T01:30:00+00:00",
-      "venue": "POLYMARKET"
-    },
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
@@ -30,6 +15,21 @@
       "selected_team": "Texas State",
       "sport": "CFB",
       "start_time": "2026-12-21T19:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 30.36987522,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3357960",
+      "matchup": "Arizona State at Washington",
+      "model_probability": 0.5536987521947043,
+      "price": 0.25,
+      "selected_team": "Washington",
+      "sport": "CFB",
+      "start_time": "2026-12-23T01:30:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -125,7 +125,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-21T13:37:08.005430+00:00",
+  "source_feed_generated_at": "2026-12-21T14:37:50.927163+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
