@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-21T11:35:55.712535+00:00",
+  "generated_at": "2026-12-21T12:37:04.210701+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -39,6 +39,34 @@
       "venue": "KALSHI"
     },
     {
+      "contract_side": "NO",
+      "failed_gates": [
+        "cfb_calibration_safety"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3368704",
+      "matchup": "Louisiana at Jacksonville State",
+      "resolution_time": "2026-12-23T19:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "edge",
+        "cfb_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3397708",
+      "matchup": "Wyoming at Tulane",
+      "resolution_time": "2026-12-24T19:30:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
       "contract_side": "YES",
       "failed_gates": [
         "liquidity",
@@ -56,13 +84,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-21T11:35:43.107163+00:00",
+  "source_feed_generated_at": "2026-12-21T12:36:26.321803+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 8,
     "games": 0,
-    "pass": 13,
-    "research_candidates": 3,
-    "watch": 3
+    "pass": 15,
+    "research_candidates": 5,
+    "watch": 5
   }
 }
