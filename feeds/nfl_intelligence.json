@@ -43,6 +43,14 @@
       "status": "WITHHELD_INELIGIBLE"
     },
     {
+      "away_team": "WAS",
+      "game_id": "2026_16_WAS_MIN",
+      "home_team": "MIN",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-27T01:00:00+00:00",
+      "status": "WATCH"
+    },
+    {
       "away_team": "CIN",
       "game_id": "2026_16_CIN_IND",
       "home_team": "IND",
@@ -51,36 +59,12 @@
       "status": "BUY"
     },
     {
-      "away_team": "WAS",
-      "game_id": "2026_16_WAS_MIN",
-      "home_team": "MIN",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-27T01:00:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
-    },
-    {
-      "away_team": "SF",
-      "game_id": "2026_16_SF_KC",
-      "home_team": "KC",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-27T21:25:00+00:00",
-      "status": "WATCH"
-    },
-    {
-      "away_team": "JAX",
-      "game_id": "2026_16_JAX_DAL",
-      "home_team": "DAL",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-28T01:20:00+00:00",
-      "status": "WATCH"
-    },
-    {
       "away_team": "ARI",
       "game_id": "2026_16_ARI_NO",
       "home_team": "NO",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-27T18:00:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
+      "status": "WATCH"
     },
     {
       "away_team": "CAR",
@@ -96,7 +80,7 @@
       "home_team": "BAL",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-27T18:00:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
+      "status": "WATCH"
     },
     {
       "away_team": "LAC",
@@ -120,7 +104,7 @@
       "home_team": "ATL",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-27T18:00:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
+      "status": "WATCH"
     },
     {
       "away_team": "TEN",
@@ -131,19 +115,89 @@
       "status": "BUY"
     },
     {
+      "away_team": "SF",
+      "game_id": "2026_16_SF_KC",
+      "home_team": "KC",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-27T21:25:00+00:00",
+      "status": "WATCH"
+    },
+    {
+      "away_team": "JAX",
+      "game_id": "2026_16_JAX_DAL",
+      "home_team": "DAL",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-28T01:20:00+00:00",
+      "status": "WATCH"
+    },
+    {
       "away_team": "NYG",
       "game_id": "2026_16_NYG_DET",
       "home_team": "DET",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-29T01:15:00+00:00",
-      "status": "WATCH"
+      "status": "BUY"
     }
   ],
-  "generated_at": "2026-12-21T14:58:27.939531+00:00",
+  "generated_at": "2026-12-21T14:59:32.074646+00:00",
   "lane": "NFL",
   "market_coverage": {},
   "read_only": true,
   "research_candidates": [
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "nfl_calibration_safety"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3533935",
+      "market_title": "Who will win in the upcoming football event Washington Commanders vs Minnesota Vikings scheduled for December 27, 2026 at 1:00 AM UTC?",
+      "resolution_time": "2026-12-27T01:00:00+00:00",
+      "sport": "NFL",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "nfl_calibration_safety"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3477433",
+      "market_title": "Who will win in the upcoming football event Arizona Cardinals vs New Orleans Saints scheduled for December 27, 2026 at 6:00 PM UTC?",
+      "resolution_time": "2026-12-27T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "liquidity",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3477431",
+      "market_title": "Who will win in the upcoming football event Cleveland Browns vs Baltimore Ravens scheduled for December 27, 2026 at 6:00 PM UTC?",
+      "resolution_time": "2026-12-27T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "liquidity",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3533937",
+      "market_title": "Who will win in the upcoming football event Tampa Bay Buccaneers vs Atlanta Falcons scheduled for December 27, 2026 at 6:00 PM UTC?",
+      "resolution_time": "2026-12-27T18:00:00+00:00",
+      "sport": "NFL",
+      "venue": "PMUS"
+    },
     {
       "contract_side": "NO",
       "failed_gates": [
@@ -171,30 +225,16 @@
       "resolution_time": "2026-12-28T01:20:00+00:00",
       "sport": "NFL",
       "venue": "PMUS"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "stale_data"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3505607",
-      "market_title": "Who will win in the upcoming football event New York Giants vs Detroit Lions scheduled for December 29, 2026 at 1:15 AM UTC?",
-      "reason": "PARALLAX previously certified a BUY at $0.7100 at 2026-12-21T14:57:03.600088+00:00; that executable quote expired at 2026-12-21T14:58:03.479016+00:00. Revalidation is required before acting.",
-      "resolution_time": "2026-12-29T01:15:00+00:00",
-      "sport": "NFL",
-      "venue": "PMUS"
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-21T14:58:25.950033+00:00",
+  "source_feed_generated_at": "2026-12-21T14:59:30.884450+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 8,
+    "buy": 9,
     "games": 17,
-    "pass": 3,
-    "research_candidates": 3,
-    "watch": 3
+    "pass": 11,
+    "research_candidates": 6,
+    "watch": 6
   }
 }
