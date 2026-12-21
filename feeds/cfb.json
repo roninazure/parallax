@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-21T01:28:48.814755+00:00",
+  "generated_at": "2026-12-21T02:30:21.927575+00:00",
   "lane": "CFB",
   "plays": [
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 30.57740419,
+      "edge_pp": 31.07740419,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3312824",
       "matchup": "Western Michigan at Texas State",
       "model_probability": 0.4757740419155624,
-      "price": 0.17,
+      "price": 0.165,
       "selected_team": "Texas State",
       "sport": "CFB",
       "start_time": "2026-12-21T19:30:00+00:00",
@@ -49,6 +49,21 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 20.64935977,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3387309",
+      "matchup": "UTSA at Air Force",
+      "model_probability": 0.4564935976508441,
+      "price": 0.25,
+      "selected_team": "Air Force",
+      "sport": "CFB",
+      "start_time": "2026-12-23T22:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
       "edge_pp": 20.43891761,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
@@ -60,21 +75,6 @@
       "selected_team": "James Madison",
       "sport": "CFB",
       "start_time": "2026-12-26T19:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 20.14935977,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3387309",
-      "matchup": "UTSA at Air Force",
-      "model_probability": 0.4564935976508441,
-      "price": 0.255,
-      "selected_team": "Air Force",
-      "sport": "CFB",
-      "start_time": "2026-12-23T22:30:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -106,29 +106,14 @@
       "sport": "CFB",
       "start_time": "2026-12-26T22:30:00+00:00",
       "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 8.87487697,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3387313",
-      "matchup": "Liberty at New Mexico",
-      "model_probability": 0.4887487696690894,
-      "price": 0.4,
-      "selected_team": "Liberty",
-      "sport": "CFB",
-      "start_time": "2026-12-24T02:00:00+00:00",
-      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-21T01:28:38.421402+00:00",
+  "source_feed_generated_at": "2026-12-21T02:29:20.838920+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 8
+    "buy": 7
   }
 }

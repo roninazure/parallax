@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-21T01:28:48.814755+00:00",
+  "generated_at": "2026-12-21T02:30:21.927575+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -41,6 +41,20 @@
     {
       "contract_side": "NO",
       "failed_gates": [
+        "liquidity",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3387313",
+      "matchup": "Liberty at New Mexico",
+      "resolution_time": "2026-12-24T02:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
         "cfb_calibration_safety"
       ],
       "fees_status": "NOT_BUY_CERTIFIED",
@@ -54,7 +68,6 @@
     {
       "contract_side": "NO",
       "failed_gates": [
-        "liquidity",
         "edge",
         "cfb_calibration_safety",
         "risk_reward"
@@ -69,13 +82,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-21T01:28:38.421402+00:00",
+  "source_feed_generated_at": "2026-12-21T02:29:20.838920+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 8,
+    "buy": 7,
     "games": 0,
     "pass": 16,
-    "research_candidates": 4,
-    "watch": 4
+    "research_candidates": 5,
+    "watch": 5
   }
 }
