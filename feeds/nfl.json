@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:59:15.974402+00:00",
+  "generated_at": "2026-12-21T00:00:20.452117+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -47,21 +47,21 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 13.02640292,
+      "edge_pp": 11.6094405,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "3477434",
-      "matchup": "TEN at LV",
-      "model_probability": 0.6677640291925938,
-      "price": 0.5375,
+      "market_id": "3477435",
+      "matchup": "SF at KC",
+      "model_probability": 0.5260944049841387,
+      "price": 0.41,
       "sport": "NFL",
-      "start_time": "2026-12-27T21:05:00+00:00",
+      "start_time": "2026-12-27T21:25:00+00:00",
       "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-20T23:59:12.167179+00:00",
+  "source_feed_generated_at": "2026-12-21T00:00:00.014960+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
