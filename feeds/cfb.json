@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-21T12:37:04.210701+00:00",
+  "generated_at": "2026-12-21T13:38:06.212117+00:00",
   "lane": "CFB",
   "plays": [
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 30.86987522,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3357960",
+      "matchup": "Arizona State at Washington",
+      "model_probability": 0.5536987521947043,
+      "price": 0.245,
+      "selected_team": "Washington",
+      "sport": "CFB",
+      "start_time": "2026-12-23T01:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
@@ -15,21 +30,6 @@
       "selected_team": "Texas State",
       "sport": "CFB",
       "start_time": "2026-12-21T19:30:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 30.36987522,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3357960",
-      "matchup": "Arizona State at Washington",
-      "model_probability": 0.5536987521947043,
-      "price": 0.25,
-      "selected_team": "Washington",
-      "sport": "CFB",
-      "start_time": "2026-12-23T01:30:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -50,13 +50,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 20.93891761,
+      "edge_pp": 21.43891761,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397711",
       "matchup": "James Madison at Pittsburgh",
       "model_probability": 0.5793891760841587,
-      "price": 0.37,
+      "price": 0.365,
       "selected_team": "James Madison",
       "sport": "CFB",
       "start_time": "2026-12-26T19:00:00+00:00",
@@ -80,13 +80,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 19.35849625,
+      "edge_pp": 19.85849625,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3310088",
       "matchup": "App State at Middle Tennessee",
       "model_probability": 0.49858496247335515,
-      "price": 0.305,
+      "price": 0.3,
       "selected_team": "App State",
       "sport": "CFB",
       "start_time": "2026-12-21T16:00:00+00:00",
@@ -125,7 +125,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-21T12:36:26.321803+00:00",
+  "source_feed_generated_at": "2026-12-21T13:37:08.005430+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
