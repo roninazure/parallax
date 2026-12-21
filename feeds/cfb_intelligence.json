@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-21T16:40:06.229348+00:00",
+  "generated_at": "2026-12-21T17:39:58.026014+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -27,6 +27,7 @@
     {
       "contract_side": "NO",
       "failed_gates": [
+        "liquidity",
         "fees_unknown",
         "risk_reward"
       ],
@@ -37,20 +38,6 @@
       "resolution_time": "2026-12-22T18:30:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "liquidity",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3397715",
-      "matchup": "Minnesota at UCF",
-      "resolution_time": "2026-12-27T00:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
     },
     {
       "contract_side": "NO",
@@ -68,7 +55,6 @@
     {
       "contract_side": "NO",
       "failed_gates": [
-        "edge",
         "cfb_calibration_safety",
         "risk_reward"
       ],
@@ -79,48 +65,16 @@
       "resolution_time": "2026-12-24T19:30:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "liquidity",
-        "edge",
-        "cfb_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3387311",
-      "matchup": "Stanford at Oregon State",
-      "resolution_time": "2026-12-24T00:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "liquidity",
-        "edge",
-        "cfb_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3338594",
-      "matchup": "Delaware at Miami (OH)",
-      "resolution_time": "2026-12-22T18:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-21T16:39:14.896901+00:00",
+  "source_feed_generated_at": "2026-12-21T17:39:56.946116+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 7,
+    "buy": 8,
     "games": 0,
-    "pass": 14,
-    "research_candidates": 7,
-    "watch": 7
+    "pass": 16,
+    "research_candidates": 4,
+    "watch": 4
   }
 }
