@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22T05:49:03.806498+00:00",
+  "generated_at": "2026-12-22T06:50:05.433969+00:00",
   "lane": "CFB",
   "plays": [],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-22T05:48:32.614298+00:00",
+  "source_feed_generated_at": "2026-12-22T06:49:14.330858+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
