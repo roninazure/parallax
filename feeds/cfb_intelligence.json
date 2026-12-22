@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-22T19:57:33.644381+00:00",
+  "generated_at": "2026-12-22T20:57:31.660034+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -139,6 +139,7 @@
     {
       "contract_side": "NO",
       "failed_gates": [
+        "liquidity",
         "fees_unknown",
         "edge",
         "cfb_calibration_safety",
@@ -149,22 +150,6 @@
       "market_id": "3397708",
       "matchup": "Wyoming at Tulane",
       "resolution_time": "2026-12-24T19:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "edge",
-        "cfb_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3387311",
-      "matchup": "Stanford at Oregon State",
-      "resolution_time": "2026-12-24T00:30:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -184,10 +169,26 @@
       "resolution_time": "2026-12-29T22:30:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "edge",
+        "cfb_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3387311",
+      "matchup": "Stanford at Oregon State",
+      "resolution_time": "2026-12-24T00:30:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-22T19:56:38.339421+00:00",
+  "source_feed_generated_at": "2026-12-22T20:57:18.046147+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
