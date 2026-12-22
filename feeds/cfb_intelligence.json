@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-22T18:56:11.790122+00:00",
+  "generated_at": "2026-12-22T19:57:33.644381+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -187,7 +187,7 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-22T18:55:58.835480+00:00",
+  "source_feed_generated_at": "2026-12-22T19:56:38.339421+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
