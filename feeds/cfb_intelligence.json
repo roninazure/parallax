@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-22T00:45:16.523129+00:00",
+  "generated_at": "2026-12-22T01:46:25.827564+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -83,7 +83,6 @@
     {
       "contract_side": "NO",
       "failed_gates": [
-        "liquidity",
         "fees_unknown",
         "risk_reward"
       ],
@@ -178,16 +177,15 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3338594",
-      "matchup": "Delaware at Miami (OH)",
-      "resolution_time": "2026-12-22T18:30:00+00:00",
+      "market_id": "3387311",
+      "matchup": "Stanford at Oregon State",
+      "resolution_time": "2026-12-24T00:30:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
     {
       "contract_side": "YES",
       "failed_gates": [
-        "liquidity",
         "fees_unknown",
         "edge",
         "cfb_calibration_safety",
@@ -195,9 +193,9 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3387311",
-      "matchup": "Stanford at Oregon State",
-      "resolution_time": "2026-12-24T00:30:00+00:00",
+      "market_id": "3338594",
+      "matchup": "Delaware at Miami (OH)",
+      "resolution_time": "2026-12-22T18:30:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -219,7 +217,7 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-22T00:44:52.769351+00:00",
+  "source_feed_generated_at": "2026-12-22T01:45:34.853666+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
