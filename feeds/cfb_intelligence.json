@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-23T01:00:34.625444+00:00",
+  "generated_at": "2026-12-23T01:30:30.782862+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -10,20 +10,6 @@
   },
   "read_only": true,
   "research_candidates": [
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3357960",
-      "matchup": "Arizona State at Washington",
-      "resolution_time": "2026-12-23T01:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
     {
       "contract_side": "NO",
       "failed_gates": [
@@ -168,7 +154,7 @@
     "buy": 0,
     "games": 0,
     "pass": 10,
-    "research_candidates": 10,
+    "research_candidates": 9,
     "watch": 10
   }
 }
