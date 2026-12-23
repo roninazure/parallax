@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-23T04:03:33.325276+00:00",
+  "generated_at": "2026-12-23T05:03:30.904550+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -10,21 +10,6 @@
   },
   "read_only": true,
   "research_candidates": [
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "liquidity",
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3397721",
-      "matchup": "East Carolina at South Carolina",
-      "resolution_time": "2026-12-29T19:00:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
     {
       "contract_side": "NO",
       "failed_gates": [
@@ -194,9 +179,9 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3387311",
-      "matchup": "Stanford at Oregon State",
-      "resolution_time": "2026-12-24T00:30:00+00:00",
+      "market_id": "3697112",
+      "matchup": "Miami at Utah",
+      "resolution_time": "2026-12-31T00:30:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -210,9 +195,9 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3697112",
-      "matchup": "Miami at Utah",
-      "resolution_time": "2026-12-31T00:30:00+00:00",
+      "market_id": "3387311",
+      "matchup": "Stanford at Oregon State",
+      "resolution_time": "2026-12-24T00:30:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -250,13 +235,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-23T04:02:41.342137+00:00",
+  "source_feed_generated_at": "2026-12-23T05:03:27.395057+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
     "games": 0,
-    "pass": 16,
-    "research_candidates": 16,
-    "watch": 16
+    "pass": 15,
+    "research_candidates": 15,
+    "watch": 15
   }
 }
