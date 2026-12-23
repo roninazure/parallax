@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-23T22:31:02.561158+00:00",
+  "generated_at": "2026-12-23T23:17:26.588575+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -49,6 +49,20 @@
       "market_id": "3397709",
       "matchup": "San Diego State at UNLV",
       "resolution_time": "2026-12-25T00:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3397713",
+      "matchup": "Marshall at Central Michigan",
+      "resolution_time": "2026-12-26T22:30:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -236,13 +250,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-23T22:16:15.405384+00:00",
+  "source_feed_generated_at": "2026-12-23T23:17:02.455264+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
     "games": 0,
     "pass": 16,
-    "research_candidates": 15,
+    "research_candidates": 16,
     "watch": 16
   }
 }
