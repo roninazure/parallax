@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-23T10:07:41.179354+00:00",
+  "generated_at": "2026-12-23T11:08:42.305754+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -28,7 +28,6 @@
     {
       "contract_side": "NO",
       "failed_gates": [
-        "liquidity",
         "fees_unknown",
         "risk_reward"
       ],
@@ -85,20 +84,6 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC23LIBUNM-UNM",
-      "matchup": "Liberty at New Mexico",
-      "resolution_time": "2026-12-24T02:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
       "contract_side": "NO",
       "failed_gates": [
         "fees_unknown",
@@ -107,6 +92,20 @@
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "KXNCAAFGAME-26DEC23LIBUNM-LIB",
+      "matchup": "Liberty at New Mexico",
+      "resolution_time": "2026-12-24T02:00:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC23LIBUNM-UNM",
       "matchup": "Liberty at New Mexico",
       "resolution_time": "2026-12-24T02:00:00+00:00",
       "sport": "CFB",
@@ -189,6 +188,7 @@
     {
       "contract_side": "YES",
       "failed_gates": [
+        "liquidity",
         "fees_unknown",
         "edge",
         "cfb_calibration_safety",
@@ -252,7 +252,7 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-23T10:07:09.879332+00:00",
+  "source_feed_generated_at": "2026-12-23T11:07:56.309963+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
