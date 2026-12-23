@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-23T13:09:44.337953+00:00",
+  "generated_at": "2026-12-23T14:10:48.053820+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -119,9 +119,9 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3387313",
-      "matchup": "Liberty at New Mexico",
-      "resolution_time": "2026-12-24T02:00:00+00:00",
+      "market_id": "3368704",
+      "matchup": "Louisiana at Jacksonville State",
+      "resolution_time": "2026-12-23T19:00:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -133,9 +133,9 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3368704",
-      "matchup": "Louisiana at Jacksonville State",
-      "resolution_time": "2026-12-23T19:00:00+00:00",
+      "market_id": "3387313",
+      "matchup": "Liberty at New Mexico",
+      "resolution_time": "2026-12-24T02:00:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -251,7 +251,7 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-23T13:09:29.202606+00:00",
+  "source_feed_generated_at": "2026-12-23T14:10:14.380447+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
