@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-23T22:17:07.522345+00:00",
+  "generated_at": "2026-12-23T22:31:02.561158+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -35,20 +35,6 @@
       "market_id": "3397727",
       "matchup": "Louisville at Auburn",
       "resolution_time": "2026-12-30T16:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3387309",
-      "matchup": "UTSA at Air Force",
-      "resolution_time": "2026-12-23T22:30:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -256,7 +242,7 @@
     "buy": 0,
     "games": 0,
     "pass": 16,
-    "research_candidates": 16,
+    "research_candidates": 15,
     "watch": 16
   }
 }
