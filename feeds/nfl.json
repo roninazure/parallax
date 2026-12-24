@@ -1,13 +1,28 @@
 {
-  "generated_at": "2026-12-24T17:24:41.764759+00:00",
+  "generated_at": "2026-12-24T17:30:07.326311+00:00",
   "lane": "NFL",
-  "plays": [],
+  "plays": [
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 35.20173842,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3386829",
+      "matchup": "HOU at PHI",
+      "model_probability": 0.6270173842398835,
+      "price": 0.275,
+      "sport": "NFL",
+      "start_time": "2026-12-25T01:15:00+00:00",
+      "venue": "POLYMARKET"
+    }
+  ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-24T17:24:37.924865+00:00",
+  "source_feed_generated_at": "2026-12-24T17:30:05.182022+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 0
+    "buy": 1
   }
 }
