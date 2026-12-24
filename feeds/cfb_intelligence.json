@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-24T10:26:40.319843+00:00",
+  "generated_at": "2026-12-24T11:28:17.204553+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -181,6 +181,21 @@
       "venue": "KALSHI"
     },
     {
+      "contract_side": "NO",
+      "failed_gates": [
+        "liquidity",
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3397737",
+      "matchup": "USC at Ole Miss",
+      "resolution_time": "2026-12-31T20:45:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
       "contract_side": "YES",
       "failed_gates": [
         "fees_unknown",
@@ -207,21 +222,6 @@
       "resolution_time": "2026-12-26T17:00:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "cfb_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3397737",
-      "matchup": "USC at Ole Miss",
-      "resolution_time": "2026-12-31T20:45:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
     },
     {
       "contract_side": "YES",
@@ -266,6 +266,22 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC24WYOTULN-TULN",
+      "matchup": "Wyoming at Tulane",
+      "resolution_time": "2026-12-24T19:30:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "edge",
+        "cfb_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "3397708",
       "matchup": "Wyoming at Tulane",
       "resolution_time": "2026-12-24T19:30:00+00:00",
@@ -287,26 +303,10 @@
       "resolution_time": "2026-12-24T19:30:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "edge",
-        "cfb_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC24WYOTULN-TULN",
-      "matchup": "Wyoming at Tulane",
-      "resolution_time": "2026-12-24T19:30:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-24T10:26:35.561511+00:00",
+  "source_feed_generated_at": "2026-12-24T11:27:30.867132+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
