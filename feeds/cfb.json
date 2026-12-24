@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:34:48.447658+00:00",
+  "generated_at": "2026-12-24T19:35:15.604450+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -35,16 +35,61 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 21.58244965,
+      "edge_pp": 22.58244965,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397709",
       "matchup": "San Diego State at UNLV",
       "model_probability": 0.5708244964559693,
-      "price": 0.355,
+      "price": 0.345,
       "selected_team": "UNLV",
       "sport": "CFB",
       "start_time": "2026-12-25T00:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 22.42418363,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397727",
+      "matchup": "Louisville at Auburn",
+      "model_probability": 0.5042418362842948,
+      "price": 0.28,
+      "selected_team": "Auburn",
+      "sport": "CFB",
+      "start_time": "2026-12-30T16:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 13.54680704,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397713",
+      "matchup": "Marshall at Central Michigan",
+      "model_probability": 0.5254680703996153,
+      "price": 0.39,
+      "selected_team": "Marshall",
+      "sport": "CFB",
+      "start_time": "2026-12-26T22:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 10.19144523,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397733",
+      "matchup": "Florida at Nebraska",
+      "model_probability": 0.5319144522590411,
+      "price": 0.43,
+      "selected_team": "Florida",
+      "sport": "CFB",
+      "start_time": "2026-12-31T17:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -65,10 +110,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-24T18:33:46.121061+00:00",
+  "source_feed_generated_at": "2026-12-24T19:34:36.487715+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 4
+    "buy": 7
   }
 }
