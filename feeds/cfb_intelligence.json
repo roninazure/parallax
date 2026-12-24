@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-24T20:36:28.659804+00:00",
+  "generated_at": "2026-12-24T21:36:28.390533+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -18,23 +18,9 @@
       ],
       "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3397721",
-      "matchup": "East Carolina at South Carolina",
-      "resolution_time": "2026-12-29T19:00:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "liquidity",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3697113",
-      "matchup": "Iowa at Notre Dame",
-      "resolution_time": "2027-01-01T17:00:00+00:00",
+      "market_id": "3397727",
+      "matchup": "Louisville at Auburn",
+      "resolution_time": "2026-12-30T16:30:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -97,8 +83,7 @@
     {
       "contract_side": "NO",
       "failed_gates": [
-        "liquidity",
-        "risk_reward"
+        "cfb_calibration_safety"
       ],
       "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
@@ -126,6 +111,7 @@
     {
       "contract_side": "NO",
       "failed_gates": [
+        "liquidity",
         "fees_unknown",
         "cfb_calibration_safety",
         "risk_reward"
@@ -147,9 +133,9 @@
       ],
       "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3397723",
-      "matchup": "Oklahoma State at Clemson",
-      "resolution_time": "2026-12-29T22:30:00+00:00",
+      "market_id": "3397710",
+      "matchup": "Virginia at Northwestern",
+      "resolution_time": "2026-12-26T17:00:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -162,21 +148,21 @@
       ],
       "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3397710",
-      "matchup": "Virginia at Northwestern",
-      "resolution_time": "2026-12-26T17:00:00+00:00",
+      "market_id": "3397723",
+      "matchup": "Oklahoma State at Clemson",
+      "resolution_time": "2026-12-29T22:30:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-24T20:35:27.194589+00:00",
+  "source_feed_generated_at": "2026-12-24T21:36:17.468722+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 6,
+    "buy": 7,
     "games": 0,
     "pass": 19,
-    "research_candidates": 11,
-    "watch": 11
+    "research_candidates": 10,
+    "watch": 10
   }
 }
