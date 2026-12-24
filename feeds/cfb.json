@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-24T22:37:30.711241+00:00",
+  "generated_at": "2026-12-24T23:38:35.620382+00:00",
   "lane": "CFB",
   "plays": [
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 39.15368252,
+      "edge_pp": 29.08244965,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "3668686",
-      "matchup": "BYU at Georgia",
-      "model_probability": 0.5265368252184208,
-      "price": 0.135,
-      "selected_team": "Georgia",
+      "market_id": "3397709",
+      "matchup": "San Diego State at UNLV",
+      "model_probability": 0.5708244964559693,
+      "price": 0.28,
+      "selected_team": "UNLV",
       "sport": "CFB",
-      "start_time": "2027-01-01T21:00:00+00:00",
+      "start_time": "2026-12-25T00:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -30,21 +30,6 @@
       "selected_team": "Notre Dame",
       "sport": "CFB",
       "start_time": "2027-01-01T17:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 26.08244965,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397709",
-      "matchup": "San Diego State at UNLV",
-      "model_probability": 0.5708244964559693,
-      "price": 0.31,
-      "selected_team": "UNLV",
-      "sport": "CFB",
-      "start_time": "2026-12-25T00:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -110,10 +95,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-24T22:37:07.950572+00:00",
+  "source_feed_generated_at": "2026-12-24T23:38:03.142515+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 7
+    "buy": 6
   }
 }
