@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-25T20:58:25.328755+00:00",
+  "generated_at": "2026-12-25T21:59:22.801687+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -83,20 +83,6 @@
     {
       "contract_side": "NO",
       "failed_gates": [
-        "liquidity",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3397733",
-      "matchup": "Florida at Nebraska",
-      "resolution_time": "2026-12-31T17:00:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
         "fees_unknown",
         "risk_reward"
       ],
@@ -158,9 +144,9 @@
       ],
       "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3397737",
-      "matchup": "USC at Ole Miss",
-      "resolution_time": "2026-12-31T20:45:00+00:00",
+      "market_id": "3697114",
+      "matchup": "Texas at Wake Forest",
+      "resolution_time": "2027-01-02T01:00:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -193,35 +179,6 @@
       "venue": "KALSHI"
     },
     {
-      "contract_side": "NO",
-      "failed_gates": [
-        "liquidity",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3697114",
-      "matchup": "Texas at Wake Forest",
-      "resolution_time": "2027-01-02T01:00:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "cfb_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC28ARMYVT-VT",
-      "matchup": "Army at Virginia Tech",
-      "resolution_time": "2026-12-28T19:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
       "contract_side": "YES",
       "failed_gates": [
         "cfb_calibration_safety"
@@ -233,6 +190,22 @@
       "resolution_time": "2026-12-26T17:00:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "edge",
+        "cfb_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC28ARMYVT-VT",
+      "matchup": "Army at Virginia Tech",
+      "resolution_time": "2026-12-28T19:00:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
     },
     {
       "contract_side": "YES",
@@ -264,32 +237,16 @@
       "resolution_time": "2026-12-29T22:30:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "liquidity",
-        "edge",
-        "cfb_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3697112",
-      "matchup": "Miami at Utah",
-      "resolution_time": "2026-12-31T00:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-25T20:57:54.939993+00:00",
+  "source_feed_generated_at": "2026-12-25T21:58:53.963365+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 3,
+    "buy": 5,
     "games": 0,
-    "pass": 22,
-    "research_candidates": 19,
-    "watch": 19
+    "pass": 23,
+    "research_candidates": 16,
+    "watch": 16
   }
 }
