@@ -1,22 +1,7 @@
 {
-  "generated_at": "2026-12-25T08:47:15.906908+00:00",
+  "generated_at": "2026-12-25T09:48:13.716548+00:00",
   "lane": "CFB",
   "plays": [
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 39.15368252,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3668686",
-      "matchup": "BYU at Georgia",
-      "model_probability": 0.5265368252184208,
-      "price": 0.135,
-      "selected_team": "Georgia",
-      "sport": "CFB",
-      "start_time": "2027-01-01T21:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
@@ -95,10 +80,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-25T08:46:18.914588+00:00",
+  "source_feed_generated_at": "2026-12-25T09:47:17.967931+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 6
+    "buy": 5
   }
 }
