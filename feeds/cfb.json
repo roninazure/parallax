@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:42:08.308523+00:00",
+  "generated_at": "2026-12-25T04:43:18.532482+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -49,21 +49,6 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 10.19144523,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397733",
-      "matchup": "Florida at Nebraska",
-      "model_probability": 0.5319144522590411,
-      "price": 0.43,
-      "selected_team": "Florida",
-      "sport": "CFB",
-      "start_time": "2026-12-31T17:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
       "edge_pp": 7.38966676,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
@@ -80,13 +65,28 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 6.88869567,
+      "edge_pp": 6.64475822,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397737",
+      "matchup": "USC at Ole Miss",
+      "model_probability": 0.5414475822179667,
+      "price": 0.475,
+      "selected_team": "USC",
+      "sport": "CFB",
+      "start_time": "2026-12-31T20:45:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 6.38869567,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3697114",
       "matchup": "Texas at Wake Forest",
       "model_probability": 0.46388695671756786,
-      "price": 0.395,
+      "price": 0.4,
       "selected_team": "Texas",
       "sport": "CFB",
       "start_time": "2027-01-02T01:00:00+00:00",
@@ -95,7 +95,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-25T03:41:35.002654+00:00",
+  "source_feed_generated_at": "2026-12-25T04:42:34.029709+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
