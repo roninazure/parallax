@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-24T23:38:35.620382+00:00",
+  "generated_at": "2026-12-25T00:39:37.691649+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -18,9 +18,9 @@
       ],
       "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3668686",
-      "matchup": "BYU at Georgia",
-      "resolution_time": "2027-01-01T21:00:00+00:00",
+      "market_id": "3397721",
+      "matchup": "East Carolina at South Carolina",
+      "resolution_time": "2026-12-29T19:00:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -95,6 +95,20 @@
       "venue": "KALSHI"
     },
     {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC26JMUPITT-PITT",
+      "matchup": "James Madison at Pittsburgh",
+      "resolution_time": "2026-12-26T19:00:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
       "contract_side": "NO",
       "failed_gates": [
         "fees_unknown",
@@ -112,33 +126,6 @@
       "contract_side": "YES",
       "failed_gates": [
         "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC26JMUPITT-PITT",
-      "matchup": "James Madison at Pittsburgh",
-      "resolution_time": "2026-12-26T19:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "cfb_calibration_safety"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3397737",
-      "matchup": "USC at Ole Miss",
-      "resolution_time": "2026-12-31T20:45:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
         "edge",
         "cfb_calibration_safety",
         "risk_reward"
@@ -146,22 +133,6 @@
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "KXNCAAFGAME-26DEC26UVANW-UVA",
-      "matchup": "Virginia at Northwestern",
-      "resolution_time": "2026-12-26T17:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "edge",
-        "cfb_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC26UVANW-NW",
       "matchup": "Virginia at Northwestern",
       "resolution_time": "2026-12-26T17:00:00+00:00",
       "sport": "CFB",
@@ -196,16 +167,32 @@
       "resolution_time": "2026-12-26T17:00:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "edge",
+        "cfb_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC26UVANW-NW",
+      "matchup": "Virginia at Northwestern",
+      "resolution_time": "2026-12-26T17:00:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-24T23:38:03.142515+00:00",
+  "source_feed_generated_at": "2026-12-25T00:38:57.748163+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 6,
+    "buy": 7,
     "games": 0,
     "pass": 21,
-    "research_candidates": 13,
-    "watch": 13
+    "research_candidates": 12,
+    "watch": 12
   }
 }
