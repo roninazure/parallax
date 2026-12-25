@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-25T02:40:45.550243+00:00",
+  "generated_at": "2026-12-25T03:42:08.308523+00:00",
   "lane": "CFB",
   "plays": [
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 26.3976535,
+      "edge_pp": 26.8976535,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3697113",
       "matchup": "Iowa at Notre Dame",
       "model_probability": 0.5139765349754848,
-      "price": 0.25,
+      "price": 0.245,
       "selected_team": "Notre Dame",
       "sport": "CFB",
       "start_time": "2027-01-01T17:00:00+00:00",
@@ -20,16 +20,61 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 24.93891761,
+      "edge_pp": 25.43891761,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397711",
       "matchup": "James Madison at Pittsburgh",
       "model_probability": 0.5793891760841587,
-      "price": 0.33,
+      "price": 0.325,
       "selected_team": "James Madison",
       "sport": "CFB",
       "start_time": "2026-12-26T19:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 14.04680704,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397713",
+      "matchup": "Marshall at Central Michigan",
+      "model_probability": 0.5254680703996153,
+      "price": 0.385,
+      "selected_team": "Marshall",
+      "sport": "CFB",
+      "start_time": "2026-12-26T22:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 10.19144523,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397733",
+      "matchup": "Florida at Nebraska",
+      "model_probability": 0.5319144522590411,
+      "price": 0.43,
+      "selected_team": "Florida",
+      "sport": "CFB",
+      "start_time": "2026-12-31T17:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 7.38966676,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397725",
+      "matchup": "Houston at Oregon",
+      "model_probability": 0.47389666759460003,
+      "price": 0.4,
+      "selected_team": "Oregon",
+      "sport": "CFB",
+      "start_time": "2026-12-30T02:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -50,10 +95,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-25T02:40:36.012943+00:00",
+  "source_feed_generated_at": "2026-12-25T03:41:35.002654+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 3
+    "buy": 6
   }
 }
