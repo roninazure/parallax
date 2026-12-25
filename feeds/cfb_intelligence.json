@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-25T15:54:01.382087+00:00",
+  "generated_at": "2026-12-25T16:54:06.680580+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -14,6 +14,34 @@
       "contract_side": "YES",
       "failed_gates": [
         "liquidity",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3397727",
+      "matchup": "Louisville at Auburn",
+      "resolution_time": "2026-12-30T16:30:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "liquidity",
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC26ILLUNC-UNC",
+      "matchup": "Illinois at North Carolina",
+      "resolution_time": "2026-12-26T20:30:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
         "fees_unknown",
         "risk_reward"
       ],
@@ -28,16 +56,30 @@
     {
       "contract_side": "NO",
       "failed_gates": [
-        "fees_unknown",
+        "liquidity",
         "risk_reward"
       ],
-      "fees_status": "UNCERTIFIED",
+      "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC26ILLUNC-UNC",
-      "matchup": "Illinois at North Carolina",
-      "resolution_time": "2026-12-26T20:30:00+00:00",
+      "market_id": "3397713",
+      "matchup": "Marshall at Central Michigan",
+      "resolution_time": "2026-12-26T22:30:00+00:00",
       "sport": "CFB",
-      "venue": "KALSHI"
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "liquidity",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3397733",
+      "matchup": "Florida at Nebraska",
+      "resolution_time": "2026-12-31T17:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
     },
     {
       "contract_side": "NO",
@@ -112,6 +154,34 @@
     {
       "contract_side": "NO",
       "failed_gates": [
+        "liquidity",
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC26UVANW-NW",
+      "matchup": "Virginia at Northwestern",
+      "resolution_time": "2026-12-26T17:00:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "cfb_calibration_safety"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3397737",
+      "matchup": "USC at Ole Miss",
+      "resolution_time": "2026-12-31T20:45:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
         "fees_unknown",
         "cfb_calibration_safety",
         "risk_reward"
@@ -134,21 +204,6 @@
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "KXNCAAFGAME-26DEC26UVANW-UVA",
-      "matchup": "Virginia at Northwestern",
-      "resolution_time": "2026-12-26T17:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "cfb_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC26UVANW-NW",
       "matchup": "Virginia at Northwestern",
       "resolution_time": "2026-12-26T17:00:00+00:00",
       "sport": "CFB",
@@ -201,13 +256,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-25T15:53:00.088501+00:00",
+  "source_feed_generated_at": "2026-12-25T16:53:59.106439+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 3,
+    "buy": 4,
     "games": 0,
-    "pass": 18,
-    "research_candidates": 13,
-    "watch": 13
+    "pass": 23,
+    "research_candidates": 17,
+    "watch": 17
   }
 }
