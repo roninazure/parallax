@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-25T05:44:37.118947+00:00",
+  "generated_at": "2026-12-25T06:45:06.246932+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -21,6 +21,20 @@
       "market_id": "3668686",
       "matchup": "BYU at Georgia",
       "resolution_time": "2027-01-01T21:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "liquidity",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3397711",
+      "matchup": "James Madison at Pittsburgh",
+      "resolution_time": "2026-12-26T19:00:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -65,6 +79,20 @@
       "resolution_time": "2026-12-26T20:30:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "liquidity",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3397733",
+      "matchup": "Florida at Nebraska",
+      "resolution_time": "2026-12-31T17:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
     },
     {
       "contract_side": "YES",
@@ -121,6 +149,20 @@
       "resolution_time": "2026-12-26T19:00:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "liquidity",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3697114",
+      "matchup": "Texas at Wake Forest",
+      "resolution_time": "2027-01-02T01:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
     },
     {
       "contract_side": "NO",
@@ -232,13 +274,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-25T05:43:34.179632+00:00",
+  "source_feed_generated_at": "2026-12-25T06:44:34.434993+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 6,
+    "buy": 3,
     "games": 0,
     "pass": 23,
-    "research_candidates": 15,
-    "watch": 15
+    "research_candidates": 18,
+    "watch": 18
   }
 }
