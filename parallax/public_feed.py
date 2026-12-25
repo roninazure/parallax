@@ -1084,6 +1084,11 @@ def sanitize_completed_scan(
         if play is not None and (
             play["action"] != "BUY" or index in eligible_buy_indexes
         ):
+            # The NFL eligibility set already checks the certificate's economic
+            # team, canonical label and membership in the exact slate game.
+            # Never expose identity on an expired, WATCH or PASS signal.
+            if normalized_lane == "nfl" and index in nfl_buy_indexes and play["action"] == "BUY":
+                play["selected_team"] = row["selected_team"]
             plays.append(play)
     source_as_of = _source_as_of(decoded, rows)
     counts = {action: sum(play["action"] == action for play in plays) for action in PUBLIC_ACTIONS}

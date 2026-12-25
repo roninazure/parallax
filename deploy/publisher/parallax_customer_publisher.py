@@ -209,11 +209,25 @@ def build(lane: str, source: dict, db: Path, now: datetime) -> dict:
             if not has_football_scope(play):
                 raise ValueError(f"{lane}: incomplete football fee certificate")
             customer_play.update(FOOTBALL_SCOPE)
-        # Forward only upstream-certified CFB identity; never infer from tickers.
+        # Forward only upstream-certified identity; never infer a team from YES/NO.
         if lane == "cfb":
             selected_team = play.get("selected_team")
             if isinstance(selected_team, str) and selected_team.strip():
                 customer_play["selected_team"] = selected_team.strip()
+        elif lane == "nfl" and display is not None:
+            away, _, home = display[0].partition(" at ")
+            away_name, home_name = NFL_TEAMS.get(away), NFL_TEAMS.get(home)
+            selected_team = play.get("selected_team")
+            # Independently corroborate the certified label against the matched
+            # slate game and displayed matchup. Missing/conflicting evidence
+            # leaves the field absent (existing dashboard warning).
+            if (
+                away_name and home_name
+                and isinstance(selected_team, str)
+                and selected_team in (away_name, home_name)
+                and matchup.strip() in (display[0], f"{away_name} at {home_name}")
+            ):
+                customer_play["selected_team"] = selected_team
         buys.append(customer_play)
     expected = source["summary"]["buy"]
     if len(buys) != expected:
