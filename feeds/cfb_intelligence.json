@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-26T17:18:08.895328+00:00",
+  "generated_at": "2026-12-26T18:18:38.275010+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -67,20 +67,6 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC26JMUPITT-JMU",
-      "matchup": "James Madison at Pittsburgh",
-      "resolution_time": "2026-12-26T19:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
       "contract_side": "YES",
       "failed_gates": [
         "fees_unknown",
@@ -89,6 +75,20 @@
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "KXNCAAFGAME-26DEC26JMUPITT-PITT",
+      "matchup": "James Madison at Pittsburgh",
+      "resolution_time": "2026-12-26T19:00:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC26JMUPITT-JMU",
       "matchup": "James Madison at Pittsburgh",
       "resolution_time": "2026-12-26T19:00:00+00:00",
       "sport": "CFB",
@@ -126,6 +126,48 @@
       "contract_side": "NO",
       "failed_gates": [
         "liquidity",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3397733",
+      "matchup": "Florida at Nebraska",
+      "resolution_time": "2026-12-31T17:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "liquidity",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3697114",
+      "matchup": "Texas at Wake Forest",
+      "resolution_time": "2027-01-02T01:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "liquidity",
+        "cfb_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3397723",
+      "matchup": "Oklahoma State at Clemson",
+      "resolution_time": "2026-12-29T22:30:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
         "fees_unknown",
         "edge",
         "cfb_calibration_safety",
@@ -138,21 +180,6 @@
       "resolution_time": "2026-12-28T19:00:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "edge",
-        "cfb_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3397723",
-      "matchup": "Oklahoma State at Clemson",
-      "resolution_time": "2026-12-29T22:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
     },
     {
       "contract_side": "YES",
@@ -172,13 +199,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-26T17:17:25.075371+00:00",
+  "source_feed_generated_at": "2026-12-26T18:18:20.004550+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 8,
+    "buy": 6,
     "games": 0,
     "pass": 21,
-    "research_candidates": 11,
-    "watch": 11
+    "research_candidates": 13,
+    "watch": 13
   }
 }
