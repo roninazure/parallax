@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-26T17:00:47.743225+00:00",
+  "generated_at": "2026-12-26T17:18:08.895328+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -18,9 +18,9 @@
       ],
       "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3668686",
-      "matchup": "BYU at Georgia",
-      "resolution_time": "2027-01-01T21:00:00+00:00",
+      "market_id": "3397727",
+      "matchup": "Louisville at Auburn",
+      "resolution_time": "2026-12-30T16:30:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -67,20 +67,6 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC26JMUPITT-PITT",
-      "matchup": "James Madison at Pittsburgh",
-      "resolution_time": "2026-12-26T19:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
       "contract_side": "NO",
       "failed_gates": [
         "fees_unknown",
@@ -89,6 +75,20 @@
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "KXNCAAFGAME-26DEC26JMUPITT-JMU",
+      "matchup": "James Madison at Pittsburgh",
+      "resolution_time": "2026-12-26T19:00:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC26JMUPITT-PITT",
       "matchup": "James Madison at Pittsburgh",
       "resolution_time": "2026-12-26T19:00:00+00:00",
       "sport": "CFB",
@@ -126,19 +126,6 @@
       "contract_side": "NO",
       "failed_gates": [
         "liquidity",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3697114",
-      "matchup": "Texas at Wake Forest",
-      "resolution_time": "2027-01-02T01:00:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
         "fees_unknown",
         "edge",
         "cfb_calibration_safety",
@@ -146,7 +133,7 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC28ARMYVT-ARMY",
+      "market_id": "KXNCAAFGAME-26DEC28ARMYVT-VT",
       "matchup": "Army at Virginia Tech",
       "resolution_time": "2026-12-28T19:00:00+00:00",
       "sport": "CFB",
@@ -168,7 +155,7 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "NO",
+      "contract_side": "YES",
       "failed_gates": [
         "fees_unknown",
         "edge",
@@ -177,7 +164,7 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC28ARMYVT-VT",
+      "market_id": "KXNCAAFGAME-26DEC28ARMYVT-ARMY",
       "matchup": "Army at Virginia Tech",
       "resolution_time": "2026-12-28T19:00:00+00:00",
       "sport": "CFB",
@@ -185,13 +172,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-26T16:16:30.175176+00:00",
+  "source_feed_generated_at": "2026-12-26T17:17:25.075371+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 6,
+    "buy": 8,
     "games": 0,
-    "pass": 24,
-    "research_candidates": 12,
-    "watch": 14
+    "pass": 21,
+    "research_candidates": 11,
+    "watch": 11
   }
 }
