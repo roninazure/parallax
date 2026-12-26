@@ -1,22 +1,7 @@
 {
-  "generated_at": "2026-12-25T23:00:27.648513+00:00",
+  "generated_at": "2026-12-26T00:01:30.292174+00:00",
   "lane": "CFB",
   "plays": [
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 39.15368252,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3668686",
-      "matchup": "BYU at Georgia",
-      "model_probability": 0.5265368252184208,
-      "price": 0.135,
-      "selected_team": "Georgia",
-      "sport": "CFB",
-      "start_time": "2027-01-01T21:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
@@ -49,6 +34,21 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 11.08657601,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397715",
+      "matchup": "Minnesota at UCF",
+      "model_probability": 0.4958657600765838,
+      "price": 0.385,
+      "selected_team": "UCF",
+      "sport": "CFB",
+      "start_time": "2026-12-27T00:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
       "edge_pp": 10.69144523,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
@@ -60,21 +60,6 @@
       "selected_team": "Florida",
       "sport": "CFB",
       "start_time": "2026-12-31T17:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 10.58657601,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397715",
-      "matchup": "Minnesota at UCF",
-      "model_probability": 0.4958657600765838,
-      "price": 0.39,
-      "selected_team": "UCF",
-      "sport": "CFB",
-      "start_time": "2026-12-27T00:30:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -110,10 +95,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-25T22:59:52.939835+00:00",
+  "source_feed_generated_at": "2026-12-26T00:00:52.090339+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 7
+    "buy": 6
   }
 }
