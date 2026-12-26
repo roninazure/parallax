@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-26T02:03:29.156446+00:00",
+  "generated_at": "2026-12-26T03:04:32.039224+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -21,6 +21,20 @@
       "market_id": "3668686",
       "matchup": "BYU at Georgia",
       "resolution_time": "2027-01-01T21:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "liquidity",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3397727",
+      "matchup": "Louisville at Auburn",
+      "resolution_time": "2026-12-30T16:30:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -123,6 +137,21 @@
       "venue": "KALSHI"
     },
     {
+      "contract_side": "NO",
+      "failed_gates": [
+        "liquidity",
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC26UVANW-NW",
+      "matchup": "Virginia at Northwestern",
+      "resolution_time": "2026-12-26T17:00:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
       "contract_side": "YES",
       "failed_gates": [
         "fees_unknown",
@@ -131,20 +160,6 @@
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "KXNCAAFGAME-26DEC26UVANW-UVA",
-      "matchup": "Virginia at Northwestern",
-      "resolution_time": "2026-12-26T17:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC26UVANW-NW",
       "matchup": "Virginia at Northwestern",
       "resolution_time": "2026-12-26T17:00:00+00:00",
       "sport": "CFB",
@@ -166,7 +181,6 @@
     {
       "contract_side": "NO",
       "failed_gates": [
-        "liquidity",
         "fees_unknown",
         "cfb_calibration_safety",
         "risk_reward"
@@ -198,7 +212,6 @@
     {
       "contract_side": "YES",
       "failed_gates": [
-        "liquidity",
         "edge",
         "cfb_calibration_safety",
         "risk_reward"
@@ -213,13 +226,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-26T02:02:50.172479+00:00",
+  "source_feed_generated_at": "2026-12-26T03:03:49.248550+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 5,
+    "buy": 6,
     "games": 0,
-    "pass": 21,
-    "research_candidates": 14,
-    "watch": 14
+    "pass": 23,
+    "research_candidates": 15,
+    "watch": 15
   }
 }
