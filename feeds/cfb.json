@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:18:38.275010+00:00",
+  "generated_at": "2026-12-26T19:20:05.507234+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -15,21 +15,6 @@
       "selected_team": "Georgia",
       "sport": "CFB",
       "start_time": "2027-01-01T21:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 35.43891761,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397711",
-      "matchup": "James Madison at Pittsburgh",
-      "model_probability": 0.5793891760841587,
-      "price": 0.225,
-      "selected_team": "James Madison",
-      "sport": "CFB",
-      "start_time": "2026-12-26T19:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -50,13 +35,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 17.04680704,
+      "edge_pp": 20.54680704,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397713",
       "matchup": "Marshall at Central Michigan",
       "model_probability": 0.5254680703996153,
-      "price": 0.355,
+      "price": 0.32,
       "selected_team": "Marshall",
       "sport": "CFB",
       "start_time": "2026-12-26T22:30:00+00:00",
@@ -79,6 +64,21 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 10.69144523,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397733",
+      "matchup": "Florida at Nebraska",
+      "model_probability": 0.5319144522590411,
+      "price": 0.425,
+      "selected_team": "Florida",
+      "sport": "CFB",
+      "start_time": "2026-12-31T17:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
       "edge_pp": 7.38966676,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
@@ -95,7 +95,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-26T18:18:20.004550+00:00",
+  "source_feed_generated_at": "2026-12-26T19:19:10.560054+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
