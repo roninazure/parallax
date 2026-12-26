@@ -8,7 +8,7 @@
       "home_team": "IND",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-26T21:30:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
+      "status": "NO_MARKET"
     },
     {
       "away_team": "WAS",
@@ -16,7 +16,7 @@
       "home_team": "MIN",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-27T01:00:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
+      "status": "NO_MARKET"
     },
     {
       "away_team": "ARI",
@@ -107,9 +107,12 @@
       "status": "WATCH"
     }
   ],
-  "generated_at": "2026-12-26T03:55:53.622157+00:00",
+  "generated_at": "2026-12-26T03:56:57.773230+00:00",
   "lane": "NFL",
-  "market_coverage": {},
+  "market_coverage": {
+    "KALSHI": "PARTIAL",
+    "PMUS": "COMPLETE"
+  },
   "read_only": true,
   "research_candidates": [
     {
@@ -284,7 +287,7 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-26T03:55:50.219032+00:00",
+  "source_feed_generated_at": "2026-12-26T03:56:57.417607+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
