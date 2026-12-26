@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:10:24.946757+00:00",
+  "generated_at": "2026-12-26T10:11:19.858140+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -20,13 +20,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 29.93891761,
+      "edge_pp": 30.43891761,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397711",
       "matchup": "James Madison at Pittsburgh",
       "model_probability": 0.5793891760841587,
-      "price": 0.28,
+      "price": 0.275,
       "selected_team": "James Madison",
       "sport": "CFB",
       "start_time": "2026-12-26T19:00:00+00:00",
@@ -50,13 +50,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 11.58657601,
+      "edge_pp": 12.08657601,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397715",
       "matchup": "Minnesota at UCF",
       "model_probability": 0.4958657600765838,
-      "price": 0.38,
+      "price": 0.375,
       "selected_team": "UCF",
       "sport": "CFB",
       "start_time": "2026-12-27T00:30:00+00:00",
@@ -125,7 +125,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-26T09:09:45.232939+00:00",
+  "source_feed_generated_at": "2026-12-26T10:10:44.377976+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
