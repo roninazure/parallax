@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-26T00:01:30.292174+00:00",
+  "generated_at": "2026-12-26T01:02:31.133431+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -39,20 +39,6 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC26ILLUNC-UNC",
-      "matchup": "Illinois at North Carolina",
-      "resolution_time": "2026-12-26T20:30:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
       "contract_side": "YES",
       "failed_gates": [
         "fees_unknown",
@@ -61,6 +47,20 @@
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "KXNCAAFGAME-26DEC26ILLUNC-ILL",
+      "matchup": "Illinois at North Carolina",
+      "resolution_time": "2026-12-26T20:30:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC26ILLUNC-UNC",
       "matchup": "Illinois at North Carolina",
       "resolution_time": "2026-12-26T20:30:00+00:00",
       "sport": "CFB",
@@ -123,20 +123,6 @@
       "venue": "KALSHI"
     },
     {
-      "contract_side": "NO",
-      "failed_gates": [
-        "liquidity",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3697114",
-      "matchup": "Texas at Wake Forest",
-      "resolution_time": "2027-01-02T01:00:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
       "contract_side": "YES",
       "failed_gates": [
         "fees_unknown",
@@ -163,6 +149,19 @@
       "resolution_time": "2026-12-26T17:00:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "cfb_calibration_safety"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3397737",
+      "matchup": "USC at Ole Miss",
+      "resolution_time": "2026-12-31T20:45:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
     },
     {
       "contract_side": "YES",
@@ -226,7 +225,7 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-26T00:00:52.090339+00:00",
+  "source_feed_generated_at": "2026-12-26T01:01:53.437298+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 6,

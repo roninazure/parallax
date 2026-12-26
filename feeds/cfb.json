@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:01:30.292174+00:00",
+  "generated_at": "2026-12-26T01:02:31.133431+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -20,13 +20,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 25.93891761,
+      "edge_pp": 26.43891761,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397711",
       "matchup": "James Madison at Pittsburgh",
       "model_probability": 0.5793891760841587,
-      "price": 0.32,
+      "price": 0.315,
       "selected_team": "James Madison",
       "sport": "CFB",
       "start_time": "2026-12-26T19:00:00+00:00",
@@ -65,16 +65,16 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 6.64475822,
+      "edge_pp": 6.88869567,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "3397737",
-      "matchup": "USC at Ole Miss",
-      "model_probability": 0.5414475822179667,
-      "price": 0.475,
-      "selected_team": "USC",
+      "market_id": "3697114",
+      "matchup": "Texas at Wake Forest",
+      "model_probability": 0.46388695671756786,
+      "price": 0.395,
+      "selected_team": "Texas",
       "sport": "CFB",
-      "start_time": "2026-12-31T20:45:00+00:00",
+      "start_time": "2027-01-02T01:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -95,7 +95,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-26T00:00:52.090339+00:00",
+  "source_feed_generated_at": "2026-12-26T01:01:53.437298+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
