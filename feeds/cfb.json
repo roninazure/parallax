@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:08:43.826494+00:00",
+  "generated_at": "2026-12-26T08:09:25.110175+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -20,13 +20,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 29.43891761,
+      "edge_pp": 29.93891761,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397711",
       "matchup": "James Madison at Pittsburgh",
       "model_probability": 0.5793891760841587,
-      "price": 0.285,
+      "price": 0.28,
       "selected_team": "James Madison",
       "sport": "CFB",
       "start_time": "2026-12-26T19:00:00+00:00",
@@ -50,13 +50,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 11.58657601,
+      "edge_pp": 12.08657601,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397715",
       "matchup": "Minnesota at UCF",
       "model_probability": 0.4958657600765838,
-      "price": 0.38,
+      "price": 0.375,
       "selected_team": "UCF",
       "sport": "CFB",
       "start_time": "2026-12-27T00:30:00+00:00",
@@ -65,13 +65,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 10.69144523,
+      "edge_pp": 10.19144523,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397733",
       "matchup": "Florida at Nebraska",
       "model_probability": 0.5319144522590411,
-      "price": 0.425,
+      "price": 0.43,
       "selected_team": "Florida",
       "sport": "CFB",
       "start_time": "2026-12-31T17:00:00+00:00",
@@ -95,6 +95,21 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
+      "edge_pp": 6.51887955,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397710",
+      "matchup": "Virginia at Northwestern",
+      "model_probability": 0.4951887955247642,
+      "price": 0.43,
+      "selected_team": "Northwestern",
+      "sport": "CFB",
+      "start_time": "2026-12-26T17:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
       "edge_pp": 6.38966676,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
@@ -110,10 +125,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-26T07:07:45.918820+00:00",
+  "source_feed_generated_at": "2026-12-26T08:08:45.231681+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 7
+    "buy": 8
   }
 }
