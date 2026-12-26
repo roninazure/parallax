@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-26T20:20:04.774035+00:00",
+  "generated_at": "2026-12-26T20:30:45.961845+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -23,35 +23,6 @@
       "resolution_time": "2027-01-01T17:00:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "liquidity",
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC26ILLUNC-UNC",
-      "matchup": "Illinois at North Carolina",
-      "resolution_time": "2026-12-26T20:30:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC26ILLUNC-ILL",
-      "matchup": "Illinois at North Carolina",
-      "resolution_time": "2026-12-26T20:30:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
     },
     {
       "contract_side": "NO",
@@ -180,7 +151,7 @@
     "buy": 6,
     "games": 0,
     "pass": 19,
-    "research_candidates": 11,
+    "research_candidates": 9,
     "watch": 11
   }
 }
