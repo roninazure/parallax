@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:13:14.136104+00:00",
+  "generated_at": "2026-12-26T13:14:16.523405+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -15,6 +15,21 @@
       "selected_team": "Georgia",
       "sport": "CFB",
       "start_time": "2027-01-01T21:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 29.93891761,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397711",
+      "matchup": "James Madison at Pittsburgh",
+      "model_probability": 0.5793891760841587,
+      "price": 0.28,
+      "selected_team": "James Madison",
+      "sport": "CFB",
+      "start_time": "2026-12-26T19:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -65,13 +80,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 7.01887955,
+      "edge_pp": 6.51887955,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397710",
       "matchup": "Virginia at Northwestern",
       "model_probability": 0.4951887955247642,
-      "price": 0.425,
+      "price": 0.43,
       "selected_team": "Northwestern",
       "sport": "CFB",
       "start_time": "2026-12-26T17:00:00+00:00",
@@ -80,10 +95,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-26T12:12:40.432456+00:00",
+  "source_feed_generated_at": "2026-12-26T13:13:39.751615+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 5
+    "buy": 6
   }
 }

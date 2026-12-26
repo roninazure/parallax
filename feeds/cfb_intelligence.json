@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-26T12:13:14.136104+00:00",
+  "generated_at": "2026-12-26T13:14:16.523405+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -11,16 +11,16 @@
   "read_only": true,
   "research_candidates": [
     {
-      "contract_side": "NO",
+      "contract_side": "YES",
       "failed_gates": [
         "liquidity",
         "risk_reward"
       ],
       "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3397711",
-      "matchup": "James Madison at Pittsburgh",
-      "resolution_time": "2026-12-26T19:00:00+00:00",
+      "market_id": "3397727",
+      "matchup": "Louisville at Auburn",
+      "resolution_time": "2026-12-30T16:30:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -121,6 +121,20 @@
       "resolution_time": "2026-12-27T00:30:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "liquidity",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3397733",
+      "matchup": "Florida at Nebraska",
+      "resolution_time": "2026-12-31T17:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
     },
     {
       "contract_side": "YES",
@@ -229,13 +243,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-26T12:12:40.432456+00:00",
+  "source_feed_generated_at": "2026-12-26T13:13:39.751615+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 5,
+    "buy": 6,
     "games": 0,
-    "pass": 20,
-    "research_candidates": 15,
-    "watch": 15
+    "pass": 22,
+    "research_candidates": 16,
+    "watch": 16
   }
 }
