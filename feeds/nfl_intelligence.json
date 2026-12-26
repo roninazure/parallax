@@ -3,20 +3,20 @@
   "freshness_seconds": 900,
   "games": [
     {
+      "away_team": "CIN",
+      "game_id": "2026_16_CIN_IND",
+      "home_team": "IND",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-26T21:30:00+00:00",
+      "status": "NO_MARKET"
+    },
+    {
       "away_team": "WAS",
       "game_id": "2026_16_WAS_MIN",
       "home_team": "MIN",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-27T01:00:00+00:00",
       "status": "NO_MARKET"
-    },
-    {
-      "away_team": "CIN",
-      "game_id": "2026_16_CIN_IND",
-      "home_team": "IND",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-26T21:30:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
     },
     {
       "away_team": "ARI",
@@ -107,9 +107,12 @@
       "status": "WATCH"
     }
   ],
-  "generated_at": "2026-12-26T02:06:41.891999+00:00",
+  "generated_at": "2026-12-26T02:07:46.080352+00:00",
   "lane": "NFL",
-  "market_coverage": {},
+  "market_coverage": {
+    "KALSHI": "PARTIAL",
+    "PMUS": "COMPLETE"
+  },
   "read_only": true,
   "research_candidates": [
     {
@@ -284,7 +287,7 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-26T02:06:37.598114+00:00",
+  "source_feed_generated_at": "2026-12-26T02:07:44.207711+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
