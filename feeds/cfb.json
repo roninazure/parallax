@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T03:04:32.039224+00:00",
+  "generated_at": "2026-12-26T04:05:32.298439+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -65,13 +65,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 6.88869567,
+      "edge_pp": 7.38869567,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3697114",
       "matchup": "Texas at Wake Forest",
       "model_probability": 0.46388695671756786,
-      "price": 0.395,
+      "price": 0.39,
       "selected_team": "Texas",
       "sport": "CFB",
       "start_time": "2027-01-02T01:00:00+00:00",
@@ -95,7 +95,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-26T03:03:49.248550+00:00",
+  "source_feed_generated_at": "2026-12-26T04:04:48.086465+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
