@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:11:19.858140+00:00",
+  "generated_at": "2026-12-26T11:12:15.167809+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -65,21 +65,6 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 10.19144523,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397733",
-      "matchup": "Florida at Nebraska",
-      "model_probability": 0.5319144522590411,
-      "price": 0.43,
-      "selected_team": "Florida",
-      "sport": "CFB",
-      "start_time": "2026-12-31T17:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
       "edge_pp": 7.38869567,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
@@ -125,10 +110,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-26T10:10:44.377976+00:00",
+  "source_feed_generated_at": "2026-12-26T11:11:43.557577+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 8
+    "buy": 7
   }
 }
