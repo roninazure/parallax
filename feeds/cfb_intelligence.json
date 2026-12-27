@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-27T13:35:13.219729+00:00",
+  "generated_at": "2026-12-27T14:36:28.285657+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -46,9 +46,9 @@
       ],
       "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3397727",
-      "matchup": "Louisville at Auburn",
-      "resolution_time": "2026-12-30T16:30:00+00:00",
+      "market_id": "3397721",
+      "matchup": "East Carolina at South Carolina",
+      "resolution_time": "2026-12-29T19:00:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -154,6 +154,21 @@
     {
       "contract_side": "YES",
       "failed_gates": [
+        "edge",
+        "cfb_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3697112",
+      "matchup": "Miami at Utah",
+      "resolution_time": "2026-12-31T00:30:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
         "fees_unknown",
         "edge",
         "cfb_calibration_safety",
@@ -161,7 +176,7 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC28ARMYVT-ARMY",
+      "market_id": "KXNCAAFGAME-26DEC28ARMYVT-VT",
       "matchup": "Army at Virginia Tech",
       "resolution_time": "2026-12-28T19:00:00+00:00",
       "sport": "CFB",
@@ -177,7 +192,7 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC28ARMYVT-VT",
+      "market_id": "KXNCAAFGAME-26DEC28ARMYVT-ARMY",
       "matchup": "Army at Virginia Tech",
       "resolution_time": "2026-12-28T19:00:00+00:00",
       "sport": "CFB",
@@ -185,13 +200,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-27T13:34:31.529680+00:00",
+  "source_feed_generated_at": "2026-12-27T14:35:26.556554+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 7,
     "games": 0,
-    "pass": 21,
-    "research_candidates": 12,
-    "watch": 12
+    "pass": 20,
+    "research_candidates": 13,
+    "watch": 13
   }
 }
