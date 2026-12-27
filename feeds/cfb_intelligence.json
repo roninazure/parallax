@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-27T01:24:17.215750+00:00",
+  "generated_at": "2026-12-27T02:25:32.058281+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -53,20 +53,6 @@
       "venue": "KALSHI"
     },
     {
-      "contract_side": "YES",
-      "failed_gates": [
-        "liquidity",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3397727",
-      "matchup": "Louisville at Auburn",
-      "resolution_time": "2026-12-30T16:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
       "contract_side": "NO",
       "failed_gates": [
         "liquidity",
@@ -81,38 +67,51 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "YES",
+      "contract_side": "NO",
       "failed_gates": [
-        "liquidity",
+        "fees_unknown",
         "risk_reward"
       ],
-      "fees_status": "NOT_BUY_CERTIFIED",
+      "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3397725",
+      "market_id": "KXNCAAFGAME-26DEC29HOUORE-ORE",
       "matchup": "Houston at Oregon",
       "resolution_time": "2026-12-30T02:00:00+00:00",
       "sport": "CFB",
-      "venue": "PMUS"
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC29HOUORE-HOU",
+      "matchup": "Houston at Oregon",
+      "resolution_time": "2026-12-30T02:00:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
     },
     {
       "contract_side": "NO",
       "failed_gates": [
         "liquidity",
-        "cfb_calibration_safety",
         "risk_reward"
       ],
       "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3397737",
-      "matchup": "USC at Ole Miss",
-      "resolution_time": "2026-12-31T20:45:00+00:00",
+      "market_id": "3697114",
+      "matchup": "Texas at Wake Forest",
+      "resolution_time": "2027-01-02T01:00:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
     {
       "contract_side": "YES",
       "failed_gates": [
-        "liquidity",
+        "edge",
         "cfb_calibration_safety",
         "risk_reward"
       ],
@@ -123,23 +122,6 @@
       "resolution_time": "2026-12-29T22:30:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "liquidity",
-        "fees_unknown",
-        "edge",
-        "cfb_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC28ARMYVT-VT",
-      "matchup": "Army at Virginia Tech",
-      "resolution_time": "2026-12-28T19:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
     },
     {
       "contract_side": "YES",
@@ -156,15 +138,31 @@
       "resolution_time": "2026-12-28T19:00:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "edge",
+        "cfb_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC28ARMYVT-VT",
+      "matchup": "Army at Virginia Tech",
+      "resolution_time": "2026-12-28T19:00:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-27T01:24:01.587984+00:00",
+  "source_feed_generated_at": "2026-12-27T02:24:41.787403+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 5,
+    "buy": 1,
     "games": 0,
-    "pass": 17,
+    "pass": 13,
     "research_candidates": 10,
     "watch": 10
   }
