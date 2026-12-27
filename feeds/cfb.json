@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T23:23:12.220020+00:00",
+  "generated_at": "2026-12-27T00:23:18.205351+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -20,21 +20,6 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 31.39203464,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397721",
-      "matchup": "East Carolina at South Carolina",
-      "model_probability": 0.4739203463844249,
-      "price": 0.16,
-      "selected_team": "South Carolina",
-      "sport": "CFB",
-      "start_time": "2026-12-29T19:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
       "edge_pp": 27.3976535,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
@@ -45,6 +30,21 @@
       "selected_team": "Notre Dame",
       "sport": "CFB",
       "start_time": "2027-01-01T17:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 11.58657601,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397715",
+      "matchup": "Minnesota at UCF",
+      "model_probability": 0.4958657600765838,
+      "price": 0.38,
+      "selected_team": "UCF",
+      "sport": "CFB",
+      "start_time": "2026-12-27T00:30:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -64,23 +64,23 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 10.08657601,
+      "contract_side": "NO",
+      "edge_pp": 6.38869567,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "3397715",
-      "matchup": "Minnesota at UCF",
-      "model_probability": 0.4958657600765838,
-      "price": 0.395,
-      "selected_team": "UCF",
+      "market_id": "3697114",
+      "matchup": "Texas at Wake Forest",
+      "model_probability": 0.46388695671756786,
+      "price": 0.4,
+      "selected_team": "Texas",
       "sport": "CFB",
-      "start_time": "2026-12-27T00:30:00+00:00",
+      "start_time": "2027-01-02T01:00:00+00:00",
       "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-26T23:22:25.223470+00:00",
+  "source_feed_generated_at": "2026-12-27T00:23:15.390888+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
