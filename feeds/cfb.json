@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:32:27.679797+00:00",
+  "generated_at": "2026-12-27T11:32:58.648585+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -64,21 +64,6 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 11.19144523,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397733",
-      "matchup": "Florida at Nebraska",
-      "model_probability": 0.5319144522590411,
-      "price": 0.42,
-      "selected_team": "Florida",
-      "sport": "CFB",
-      "start_time": "2026-12-31T17:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
       "edge_pp": 7.38966676,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
@@ -91,29 +76,14 @@
       "sport": "CFB",
       "start_time": "2026-12-30T02:00:00+00:00",
       "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 6.64475822,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397737",
-      "matchup": "USC at Ole Miss",
-      "model_probability": 0.5414475822179667,
-      "price": 0.475,
-      "selected_team": "USC",
-      "sport": "CFB",
-      "start_time": "2026-12-31T20:45:00+00:00",
-      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-27T10:31:46.444985+00:00",
+  "source_feed_generated_at": "2026-12-27T11:32:41.065950+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 7
+    "buy": 5
   }
 }
