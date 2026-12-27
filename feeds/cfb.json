@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T04:26:31.774730+00:00",
+  "generated_at": "2026-12-27T05:27:59.582709+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -76,44 +76,14 @@
       "sport": "CFB",
       "start_time": "2026-12-31T17:00:00+00:00",
       "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 7.88966676,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397725",
-      "matchup": "Houston at Oregon",
-      "model_probability": 0.47389666759460003,
-      "price": 0.395,
-      "selected_team": "Oregon",
-      "sport": "CFB",
-      "start_time": "2026-12-30T02:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 6.38869567,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3697114",
-      "matchup": "Texas at Wake Forest",
-      "model_probability": 0.46388695671756786,
-      "price": 0.4,
-      "selected_team": "Texas",
-      "sport": "CFB",
-      "start_time": "2027-01-02T01:00:00+00:00",
-      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-27T04:26:16.257575+00:00",
+  "source_feed_generated_at": "2026-12-27T05:27:11.487122+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 7
+    "buy": 5
   }
 }
