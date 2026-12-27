@@ -3,6 +3,22 @@
   "freshness_seconds": 900,
   "games": [
     {
+      "away_team": "SF",
+      "game_id": "2026_16_SF_KC",
+      "home_team": "KC",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-27T21:25:00+00:00",
+      "status": "NO_MARKET"
+    },
+    {
+      "away_team": "JAX",
+      "game_id": "2026_16_JAX_DAL",
+      "home_team": "DAL",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-28T01:20:00+00:00",
+      "status": "NO_MARKET"
+    },
+    {
       "away_team": "ARI",
       "game_id": "2026_16_ARI_NO",
       "home_team": "NO",
@@ -27,14 +43,6 @@
       "status": "WITHHELD_INELIGIBLE"
     },
     {
-      "away_team": "JAX",
-      "game_id": "2026_16_JAX_DAL",
-      "home_team": "DAL",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-28T01:20:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
-    },
-    {
       "away_team": "LAC",
       "game_id": "2026_16_LAC_MIA",
       "home_team": "MIA",
@@ -48,14 +56,6 @@
       "home_team": "NYJ",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-27T18:00:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
-    },
-    {
-      "away_team": "SF",
-      "game_id": "2026_16_SF_KC",
-      "home_team": "KC",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-27T21:25:00+00:00",
       "status": "WITHHELD_INELIGIBLE"
     },
     {
@@ -80,7 +80,7 @@
       "home_team": "DET",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-29T01:15:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
+      "status": "NO_MARKET"
     },
     {
       "away_team": "BAL",
@@ -88,14 +88,6 @@
       "home_team": "CIN",
       "schedule_status": "SCHEDULED",
       "start_time": "2027-01-01T01:15:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
-    },
-    {
-      "away_team": "KC",
-      "game_id": "2026_17_KC_LAC",
-      "home_team": "LAC",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2027-01-03T01:00:00+00:00",
       "status": "NO_MARKET"
     },
     {
@@ -104,16 +96,24 @@
       "home_team": "JAX",
       "schedule_status": "SCHEDULED",
       "start_time": "2027-01-02T21:30:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
+      "status": "NO_MARKET"
+    },
+    {
+      "away_team": "KC",
+      "game_id": "2026_17_KC_LAC",
+      "home_team": "LAC",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2027-01-03T01:00:00+00:00",
+      "status": "NO_MARKET"
     }
   ],
-  "generated_at": "2026-12-27T03:55:15.524459+00:00",
+  "generated_at": "2026-12-27T03:56:19.849237+00:00",
   "lane": "NFL",
   "market_coverage": {},
   "read_only": true,
   "research_candidates": [],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-27T03:55:14.500426+00:00",
+  "source_feed_generated_at": "2026-12-27T03:56:16.684446+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
