@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T06:28:20.920622+00:00",
+  "generated_at": "2026-12-27T07:29:30.427512+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -65,13 +65,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 10.69144523,
+      "edge_pp": 11.19144523,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397733",
       "matchup": "Florida at Nebraska",
       "model_probability": 0.5319144522590411,
-      "price": 0.425,
+      "price": 0.42,
       "selected_team": "Florida",
       "sport": "CFB",
       "start_time": "2026-12-31T17:00:00+00:00",
@@ -95,40 +95,25 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 7.38869567,
+      "edge_pp": 6.88869567,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3697114",
       "matchup": "Texas at Wake Forest",
       "model_probability": 0.46388695671756786,
-      "price": 0.39,
+      "price": 0.395,
       "selected_team": "Texas",
       "sport": "CFB",
       "start_time": "2027-01-02T01:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 6.64475822,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397737",
-      "matchup": "USC at Ole Miss",
-      "model_probability": 0.5414475822179667,
-      "price": 0.475,
-      "selected_team": "USC",
-      "sport": "CFB",
-      "start_time": "2026-12-31T20:45:00+00:00",
       "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-27T06:28:05.975557+00:00",
+  "source_feed_generated_at": "2026-12-27T07:29:01.119883+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 8
+    "buy": 7
   }
 }
