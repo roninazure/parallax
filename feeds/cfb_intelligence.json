@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-27T03:26:04.654542+00:00",
+  "generated_at": "2026-12-27T04:26:31.774730+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -39,6 +39,20 @@
       "venue": "KALSHI"
     },
     {
+      "contract_side": "YES",
+      "failed_gates": [
+        "liquidity",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3397727",
+      "matchup": "Louisville at Auburn",
+      "resolution_time": "2026-12-30T16:30:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
       "contract_side": "NO",
       "failed_gates": [
         "liquidity",
@@ -53,8 +67,37 @@
       "venue": "PMUS"
     },
     {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC30LOUAUB-LOU",
+      "matchup": "Louisville at Auburn",
+      "resolution_time": "2026-12-30T16:30:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
       "contract_side": "NO",
       "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC30LOUAUB-AUB",
+      "matchup": "Louisville at Auburn",
+      "resolution_time": "2026-12-30T16:30:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "liquidity",
         "fees_unknown",
         "risk_reward"
       ],
@@ -83,14 +126,13 @@
     {
       "contract_side": "NO",
       "failed_gates": [
-        "liquidity",
-        "risk_reward"
+        "cfb_calibration_safety"
       ],
       "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3697114",
-      "matchup": "Texas at Wake Forest",
-      "resolution_time": "2027-01-02T01:00:00+00:00",
+      "market_id": "3397737",
+      "matchup": "USC at Ole Miss",
+      "resolution_time": "2026-12-31T20:45:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -143,13 +185,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-27T03:25:21.675905+00:00",
+  "source_feed_generated_at": "2026-12-27T04:26:16.257575+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 2,
+    "buy": 7,
     "games": 0,
-    "pass": 13,
-    "research_candidates": 9,
-    "watch": 9
+    "pass": 21,
+    "research_candidates": 12,
+    "watch": 12
   }
 }
