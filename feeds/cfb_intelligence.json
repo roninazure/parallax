@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-27T00:23:18.205351+00:00",
+  "generated_at": "2026-12-27T00:30:47.603650+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -79,34 +79,6 @@
       "resolution_time": "2027-01-02T20:30:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC26MINNUCF-UCF",
-      "matchup": "Minnesota at UCF",
-      "resolution_time": "2026-12-27T00:30:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC26MINNUCF-MINN",
-      "matchup": "Minnesota at UCF",
-      "resolution_time": "2026-12-27T00:30:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
     },
     {
       "contract_side": "YES",
@@ -192,7 +164,7 @@
     "buy": 5,
     "games": 0,
     "pass": 19,
-    "research_candidates": 12,
+    "research_candidates": 10,
     "watch": 12
   }
 }
