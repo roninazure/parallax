@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-27T15:36:43.678353+00:00",
+  "generated_at": "2026-12-27T16:38:08.760762+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -10,20 +10,6 @@
   },
   "read_only": true,
   "research_candidates": [
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "liquidity",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3668686",
-      "matchup": "BYU at Georgia",
-      "resolution_time": "2027-01-01T21:00:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
     {
       "contract_side": "NO",
       "failed_gates": [
@@ -53,6 +39,21 @@
       "venue": "KALSHI"
     },
     {
+      "contract_side": "YES",
+      "failed_gates": [
+        "liquidity",
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC30LOUAUB-LOU",
+      "matchup": "Louisville at Auburn",
+      "resolution_time": "2026-12-30T16:30:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
       "contract_side": "NO",
       "failed_gates": [
         "liquidity",
@@ -65,20 +66,6 @@
       "resolution_time": "2027-01-02T20:30:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC30LOUAUB-LOU",
-      "matchup": "Louisville at Auburn",
-      "resolution_time": "2026-12-30T16:30:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
     },
     {
       "contract_side": "NO",
@@ -185,13 +172,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-27T15:36:21.332743+00:00",
+  "source_feed_generated_at": "2026-12-27T16:37:14.666055+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 7,
+    "buy": 8,
     "games": 0,
     "pass": 21,
-    "research_candidates": 12,
-    "watch": 12
+    "research_candidates": 11,
+    "watch": 11
   }
 }
