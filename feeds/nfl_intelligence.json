@@ -3,6 +3,30 @@
   "freshness_seconds": 900,
   "games": [
     {
+      "away_team": "ARI",
+      "game_id": "2026_16_ARI_NO",
+      "home_team": "NO",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-27T18:00:00+00:00",
+      "status": "WATCH"
+    },
+    {
+      "away_team": "CAR",
+      "game_id": "2026_16_CAR_PIT",
+      "home_team": "PIT",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-27T18:00:00+00:00",
+      "status": "NO_MARKET"
+    },
+    {
+      "away_team": "CLE",
+      "game_id": "2026_16_CLE_BAL",
+      "home_team": "BAL",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2026-12-27T18:00:00+00:00",
+      "status": "NO_MARKET"
+    },
+    {
       "away_team": "LAC",
       "game_id": "2026_16_LAC_MIA",
       "home_team": "MIA",
@@ -24,7 +48,7 @@
       "home_team": "ATL",
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-27T18:00:00+00:00",
-      "status": "WATCH"
+      "status": "NO_MARKET"
     },
     {
       "away_team": "TEN",
@@ -49,30 +73,6 @@
       "schedule_status": "SCHEDULED",
       "start_time": "2026-12-28T01:20:00+00:00",
       "status": "NO_MARKET"
-    },
-    {
-      "away_team": "ARI",
-      "game_id": "2026_16_ARI_NO",
-      "home_team": "NO",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-27T18:00:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
-    },
-    {
-      "away_team": "CAR",
-      "game_id": "2026_16_CAR_PIT",
-      "home_team": "PIT",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-27T18:00:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
-    },
-    {
-      "away_team": "CLE",
-      "game_id": "2026_16_CLE_BAL",
-      "home_team": "BAL",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2026-12-27T18:00:00+00:00",
-      "status": "WITHHELD_INELIGIBLE"
     },
     {
       "away_team": "NYG",
@@ -107,9 +107,12 @@
       "status": "WATCH"
     }
   ],
-  "generated_at": "2026-12-27T02:19:02.037703+00:00",
+  "generated_at": "2026-12-27T02:20:06.415664+00:00",
   "lane": "NFL",
-  "market_coverage": {},
+  "market_coverage": {
+    "KALSHI": "PARTIAL",
+    "PMUS": "COMPLETE"
+  },
   "read_only": true,
   "research_candidates": [
     {
@@ -120,8 +123,8 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC27TBATL-ATL",
-      "market_title": "Atlanta wins",
+      "market_id": "KXNFLGAME-26DEC27ARINO-ARI",
+      "market_title": "Arizona wins",
       "resolution_time": "2026-12-27T18:00:00+00:00",
       "sport": "NFL",
       "venue": "KALSHI"
@@ -134,8 +137,8 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC27TBATL-TB",
-      "market_title": "Tampa Bay wins",
+      "market_id": "KXNFLGAME-26DEC27ARINO-NO",
+      "market_title": "New Orleans wins",
       "resolution_time": "2026-12-27T18:00:00+00:00",
       "sport": "NFL",
       "venue": "KALSHI"
@@ -285,7 +288,7 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-27T02:19:01.958518+00:00",
+  "source_feed_generated_at": "2026-12-27T02:19:59.975807+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
