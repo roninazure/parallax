@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-28T11:55:31.608001+00:00",
+  "generated_at": "2026-12-28T12:55:35.712484+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -13,7 +13,6 @@
     {
       "contract_side": "NO",
       "failed_gates": [
-        "liquidity",
         "fees_unknown",
         "risk_reward"
       ],
@@ -28,7 +27,6 @@
     {
       "contract_side": "YES",
       "failed_gates": [
-        "liquidity",
         "fees_unknown",
         "risk_reward"
       ],
@@ -39,20 +37,6 @@
       "resolution_time": "2026-12-29T19:00:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "liquidity",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3397727",
-      "matchup": "Louisville at Auburn",
-      "resolution_time": "2026-12-30T16:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
     },
     {
       "contract_side": "YES",
@@ -153,20 +137,6 @@
       "venue": "KALSHI"
     },
     {
-      "contract_side": "NO",
-      "failed_gates": [
-        "liquidity",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3397733",
-      "matchup": "Florida at Nebraska",
-      "resolution_time": "2026-12-31T17:00:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
       "contract_side": "YES",
       "failed_gates": [
         "cfb_calibration_safety",
@@ -197,13 +167,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-28T11:54:30.100297+00:00",
+  "source_feed_generated_at": "2026-12-28T12:55:15.896841+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 7,
+    "buy": 4,
     "games": 0,
-    "pass": 20,
-    "research_candidates": 13,
-    "watch": 13
+    "pass": 15,
+    "research_candidates": 11,
+    "watch": 11
   }
 }
