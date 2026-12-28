@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-28T14:58:00.347006+00:00",
+  "generated_at": "2026-12-28T15:58:07.200228+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -69,6 +69,20 @@
     {
       "contract_side": "NO",
       "failed_gates": [
+        "liquidity",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3397741",
+      "matchup": "Memphis at Louisiana Tech",
+      "resolution_time": "2027-01-02T20:30:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
         "fees_unknown",
         "risk_reward"
       ],
@@ -125,14 +139,27 @@
     {
       "contract_side": "YES",
       "failed_gates": [
-        "cfb_calibration_safety",
-        "risk_reward"
+        "cfb_calibration_safety"
       ],
       "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "3397723",
       "matchup": "Oklahoma State at Clemson",
       "resolution_time": "2026-12-29T22:30:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "cfb_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3397737",
+      "matchup": "USC at Ole Miss",
+      "resolution_time": "2026-12-31T20:45:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -153,13 +180,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-28T14:56:56.008818+00:00",
+  "source_feed_generated_at": "2026-12-28T15:57:50.925662+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 4,
+    "buy": 8,
     "games": 0,
-    "pass": 14,
-    "research_candidates": 10,
-    "watch": 10
+    "pass": 20,
+    "research_candidates": 12,
+    "watch": 12
   }
 }
