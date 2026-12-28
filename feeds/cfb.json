@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T04:48:55.758554+00:00",
+  "generated_at": "2026-12-28T05:49:29.841867+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -50,13 +50,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 15.84606058,
+      "edge_pp": 16.34606058,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397730",
       "matchup": "Penn State at Kentucky",
       "model_probability": 0.5184606058118706,
-      "price": 0.36,
+      "price": 0.355,
       "selected_team": "Kentucky",
       "sport": "CFB",
       "start_time": "2026-12-30T20:00:00+00:00",
@@ -80,16 +80,31 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 9.38966676,
+      "edge_pp": 9.88966676,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397725",
       "matchup": "Houston at Oregon",
       "model_probability": 0.47389666759460003,
-      "price": 0.38,
+      "price": 0.375,
       "selected_team": "Oregon",
       "sport": "CFB",
       "start_time": "2026-12-30T02:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 7.38869567,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3697114",
+      "matchup": "Texas at Wake Forest",
+      "model_probability": 0.46388695671756786,
+      "price": 0.39,
+      "selected_team": "Texas",
+      "sport": "CFB",
+      "start_time": "2027-01-02T01:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -110,10 +125,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-28T04:48:10.510025+00:00",
+  "source_feed_generated_at": "2026-12-28T05:49:05.527108+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 7
+    "buy": 8
   }
 }
