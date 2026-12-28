@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-28T22:03:36.662402+00:00",
+  "generated_at": "2026-12-28T23:04:51.055026+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -14,16 +14,15 @@
       "contract_side": "YES",
       "failed_gates": [
         "liquidity",
-        "fees_unknown",
         "risk_reward"
       ],
-      "fees_status": "UNCERTIFIED",
+      "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC29ECUSCAR-ECU",
-      "matchup": "East Carolina at South Carolina",
-      "resolution_time": "2026-12-29T19:00:00+00:00",
+      "market_id": "3668686",
+      "matchup": "BYU at Georgia",
+      "resolution_time": "2027-01-01T21:00:00+00:00",
       "sport": "CFB",
-      "venue": "KALSHI"
+      "venue": "PMUS"
     },
     {
       "contract_side": "NO",
@@ -34,6 +33,20 @@
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "KXNCAAFGAME-26DEC29ECUSCAR-SCAR",
+      "matchup": "East Carolina at South Carolina",
+      "resolution_time": "2026-12-29T19:00:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC29ECUSCAR-ECU",
       "matchup": "East Carolina at South Carolina",
       "resolution_time": "2026-12-29T19:00:00+00:00",
       "sport": "CFB",
@@ -82,20 +95,6 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "YES",
-      "failed_gates": [
-        "liquidity",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3397730",
-      "matchup": "Penn State at Kentucky",
-      "resolution_time": "2026-12-30T20:00:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
-    {
       "contract_side": "NO",
       "failed_gates": [
         "fees_unknown",
@@ -122,19 +121,6 @@
       "resolution_time": "2026-12-30T02:00:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "cfb_calibration_safety"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3397723",
-      "matchup": "Oklahoma State at Clemson",
-      "resolution_time": "2026-12-29T22:30:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
     },
     {
       "contract_side": "NO",
@@ -168,13 +154,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-28T22:03:06.307185+00:00",
+  "source_feed_generated_at": "2026-12-28T23:03:57.190938+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 7,
+    "buy": 8,
     "games": 0,
     "pass": 18,
-    "research_candidates": 11,
-    "watch": 11
+    "research_candidates": 10,
+    "watch": 10
   }
 }
