@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:15:49.412907+00:00",
+  "generated_at": "2026-12-29T12:16:19.019953+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -20,21 +20,6 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 31.89203464,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397721",
-      "matchup": "East Carolina at South Carolina",
-      "model_probability": 0.4739203463844249,
-      "price": 0.155,
-      "selected_team": "South Carolina",
-      "sport": "CFB",
-      "start_time": "2026-12-29T19:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
       "edge_pp": 29.92418363,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
@@ -49,17 +34,17 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 28.8976535,
+      "contract_side": "NO",
+      "edge_pp": 25.86621877,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "3697113",
-      "matchup": "Iowa at Notre Dame",
-      "model_probability": 0.5139765349754848,
-      "price": 0.225,
-      "selected_team": "Notre Dame",
+      "market_id": "3397741",
+      "matchup": "Memphis at Louisiana Tech",
+      "model_probability": 0.47866218768027113,
+      "price": 0.22,
+      "selected_team": "Memphis",
       "sport": "CFB",
-      "start_time": "2027-01-01T17:00:00+00:00",
+      "start_time": "2027-01-02T20:30:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -95,13 +80,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 8.69144523,
+      "edge_pp": 8.19144523,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397733",
       "matchup": "Florida at Nebraska",
       "model_probability": 0.5319144522590411,
-      "price": 0.445,
+      "price": 0.45,
       "selected_team": "Florida",
       "sport": "CFB",
       "start_time": "2026-12-31T17:00:00+00:00",
@@ -140,10 +125,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-29T11:14:51.269384+00:00",
+  "source_feed_generated_at": "2026-12-29T12:15:45.935893+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 9
+    "buy": 8
   }
 }
