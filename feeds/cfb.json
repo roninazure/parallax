@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:21:24.114720+00:00",
+  "generated_at": "2026-12-29T19:23:01.913741+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -15,21 +15,6 @@
       "selected_team": "Georgia",
       "sport": "CFB",
       "start_time": "2027-01-01T21:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 31.39203464,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397721",
-      "matchup": "East Carolina at South Carolina",
-      "model_probability": 0.4739203463844249,
-      "price": 0.16,
-      "selected_team": "South Carolina",
-      "sport": "CFB",
-      "start_time": "2026-12-29T19:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -80,13 +65,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 12.56461905,
+      "edge_pp": 14.56461905,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397723",
       "matchup": "Oklahoma State at Clemson",
       "model_probability": 0.49564619047055364,
-      "price": 0.37,
+      "price": 0.35,
       "selected_team": "Clemson",
       "sport": "CFB",
       "start_time": "2026-12-29T22:30:00+00:00",
@@ -95,16 +80,31 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 11.38966676,
+      "edge_pp": 11.88966676,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397725",
       "matchup": "Houston at Oregon",
       "model_probability": 0.47389666759460003,
-      "price": 0.36,
+      "price": 0.355,
       "selected_team": "Oregon",
       "sport": "CFB",
       "start_time": "2026-12-30T02:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 7.31498188,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397740",
+      "matchup": "Oklahoma at Wisconsin",
+      "model_probability": 0.5181498188278886,
+      "price": 0.445,
+      "selected_team": "Oklahoma",
+      "sport": "CFB",
+      "start_time": "2027-01-02T17:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -140,7 +140,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-29T18:21:17.392158+00:00",
+  "source_feed_generated_at": "2026-12-29T19:22:07.840164+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
