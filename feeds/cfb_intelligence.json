@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-29T10:14:00.223324+00:00",
+  "generated_at": "2026-12-29T11:15:49.412907+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -81,20 +81,6 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC29HOUORE-HOU",
-      "matchup": "Houston at Oregon",
-      "resolution_time": "2026-12-30T02:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
       "contract_side": "NO",
       "failed_gates": [
         "fees_unknown",
@@ -103,6 +89,20 @@
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "KXNCAAFGAME-26DEC29HOUORE-ORE",
+      "matchup": "Houston at Oregon",
+      "resolution_time": "2026-12-30T02:00:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC29HOUORE-HOU",
       "matchup": "Houston at Oregon",
       "resolution_time": "2026-12-30T02:00:00+00:00",
       "sport": "CFB",
@@ -157,12 +157,12 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-29T10:13:56.094100+00:00",
+  "source_feed_generated_at": "2026-12-29T11:14:51.269384+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 8,
+    "buy": 9,
     "games": 0,
-    "pass": 20,
+    "pass": 21,
     "research_candidates": 10,
     "watch": 10
   }
