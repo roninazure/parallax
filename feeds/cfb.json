@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:24:09.522546+00:00",
+  "generated_at": "2026-12-29T22:25:27.198855+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -20,6 +20,21 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
+      "edge_pp": 30.92418363,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397727",
+      "matchup": "Louisville at Auburn",
+      "model_probability": 0.5042418362842948,
+      "price": 0.195,
+      "selected_team": "Auburn",
+      "sport": "CFB",
+      "start_time": "2026-12-30T16:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
       "edge_pp": 28.8976535,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
@@ -34,14 +49,29 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 26.86621877,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397741",
+      "matchup": "Memphis at Louisiana Tech",
+      "model_probability": 0.47866218768027113,
+      "price": 0.21,
+      "selected_team": "Memphis",
+      "sport": "CFB",
+      "start_time": "2027-01-02T20:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 15.06461905,
+      "edge_pp": 15.56461905,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397723",
       "matchup": "Oklahoma State at Clemson",
       "model_probability": 0.49564619047055364,
-      "price": 0.345,
+      "price": 0.34,
       "selected_team": "Clemson",
       "sport": "CFB",
       "start_time": "2026-12-29T22:30:00+00:00",
@@ -65,16 +95,61 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 11.84606058,
+      "edge_pp": 10.34606058,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397730",
       "matchup": "Penn State at Kentucky",
       "model_probability": 0.5184606058118706,
-      "price": 0.4,
+      "price": 0.415,
       "selected_team": "Kentucky",
       "sport": "CFB",
       "start_time": "2026-12-30T20:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 7.31498188,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397740",
+      "matchup": "Oklahoma at Wisconsin",
+      "model_probability": 0.5181498188278886,
+      "price": 0.445,
+      "selected_team": "Oklahoma",
+      "sport": "CFB",
+      "start_time": "2027-01-02T17:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 7.19144523,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397733",
+      "matchup": "Florida at Nebraska",
+      "model_probability": 0.5319144522590411,
+      "price": 0.46,
+      "selected_team": "Florida",
+      "sport": "CFB",
+      "start_time": "2026-12-31T17:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 6.85524178,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397737",
+      "matchup": "USC at Ole Miss",
+      "model_probability": 0.45855241778203326,
+      "price": 0.39,
+      "selected_team": "Ole Miss",
+      "sport": "CFB",
+      "start_time": "2026-12-31T20:45:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -95,10 +170,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-29T21:23:41.832491+00:00",
+  "source_feed_generated_at": "2026-12-29T22:24:33.993522+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 6
+    "buy": 11
   }
 }
