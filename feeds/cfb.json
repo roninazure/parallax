@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:19:54.674129+00:00",
+  "generated_at": "2026-12-29T17:20:36.310222+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -15,21 +15,6 @@
       "selected_team": "Georgia",
       "sport": "CFB",
       "start_time": "2027-01-01T21:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 31.89203464,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397721",
-      "matchup": "East Carolina at South Carolina",
-      "model_probability": 0.4739203463844249,
-      "price": 0.155,
-      "selected_team": "South Carolina",
-      "sport": "CFB",
-      "start_time": "2026-12-29T19:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -80,13 +65,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 16.34606058,
+      "edge_pp": 16.84606058,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397730",
       "matchup": "Penn State at Kentucky",
       "model_probability": 0.5184606058118706,
-      "price": 0.355,
+      "price": 0.35,
       "selected_team": "Kentucky",
       "sport": "CFB",
       "start_time": "2026-12-30T20:00:00+00:00",
@@ -125,6 +110,21 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
+      "edge_pp": 7.19144523,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397733",
+      "matchup": "Florida at Nebraska",
+      "model_probability": 0.5319144522590411,
+      "price": 0.46,
+      "selected_team": "Florida",
+      "sport": "CFB",
+      "start_time": "2026-12-31T17:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
       "edge_pp": 6.38869567,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
@@ -140,7 +140,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-29T16:19:25.918159+00:00",
+  "source_feed_generated_at": "2026-12-29T17:20:20.834589+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
