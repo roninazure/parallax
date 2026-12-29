@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-29T22:25:27.198855+00:00",
+  "generated_at": "2026-12-29T23:25:42.603422+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -69,6 +69,21 @@
     {
       "contract_side": "YES",
       "failed_gates": [
+        "edge",
+        "cfb_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3397730",
+      "matchup": "Penn State at Kentucky",
+      "resolution_time": "2026-12-30T20:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
         "fees_unknown",
         "edge",
         "cfb_calibration_safety",
@@ -115,13 +130,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-29T22:24:33.993522+00:00",
+  "source_feed_generated_at": "2026-12-29T23:25:15.951070+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 11,
+    "buy": 3,
     "games": 0,
-    "pass": 18,
-    "research_candidates": 7,
-    "watch": 7
+    "pass": 15,
+    "research_candidates": 8,
+    "watch": 8
   }
 }
