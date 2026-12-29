@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-29T15:19:20.344399+00:00",
+  "generated_at": "2026-12-29T16:19:54.674129+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -95,20 +95,17 @@
       "venue": "KALSHI"
     },
     {
-      "contract_side": "NO",
+      "contract_side": "YES",
       "failed_gates": [
-        "liquidity",
-        "fees_unknown",
-        "cfb_calibration_safety",
-        "risk_reward"
+        "cfb_calibration_safety"
       ],
-      "fees_status": "UNCERTIFIED",
+      "fees_status": "NOT_BUY_CERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC30MIAUTAH-MIA",
-      "matchup": "Miami at Utah",
-      "resolution_time": "2026-12-31T00:30:00+00:00",
+      "market_id": "3397737",
+      "matchup": "USC at Ole Miss",
+      "resolution_time": "2026-12-31T20:45:00+00:00",
       "sport": "CFB",
-      "venue": "KALSHI"
+      "venue": "PMUS"
     },
     {
       "contract_side": "YES",
@@ -121,6 +118,22 @@
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "KXNCAAFGAME-26DEC30MIAUTAH-UTAH",
+      "matchup": "Miami at Utah",
+      "resolution_time": "2026-12-31T00:30:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "edge",
+        "cfb_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC30MIAUTAH-MIA",
       "matchup": "Miami at Utah",
       "resolution_time": "2026-12-31T00:30:00+00:00",
       "sport": "CFB",
@@ -143,13 +156,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-29T15:18:30.950540+00:00",
+  "source_feed_generated_at": "2026-12-29T16:19:25.918159+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 10,
+    "buy": 9,
     "games": 0,
-    "pass": 21,
-    "research_candidates": 9,
-    "watch": 9
+    "pass": 19,
+    "research_candidates": 10,
+    "watch": 10
   }
 }

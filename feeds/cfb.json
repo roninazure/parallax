@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-29T15:19:20.344399+00:00",
+  "generated_at": "2026-12-29T16:19:54.674129+00:00",
   "lane": "CFB",
   "plays": [
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 39.15368252,
+      "edge_pp": 39.65368252,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3668686",
       "matchup": "BYU at Georgia",
       "model_probability": 0.5265368252184208,
-      "price": 0.135,
+      "price": 0.13,
       "selected_team": "Georgia",
       "sport": "CFB",
       "start_time": "2027-01-01T21:00:00+00:00",
@@ -35,13 +35,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 29.92418363,
+      "edge_pp": 30.92418363,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397727",
       "matchup": "Louisville at Auburn",
       "model_probability": 0.5042418362842948,
-      "price": 0.205,
+      "price": 0.195,
       "selected_team": "Auburn",
       "sport": "CFB",
       "start_time": "2026-12-30T16:30:00+00:00",
@@ -65,13 +65,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 25.86621877,
+      "edge_pp": 26.86621877,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397741",
       "matchup": "Memphis at Louisiana Tech",
       "model_probability": 0.47866218768027113,
-      "price": 0.22,
+      "price": 0.21,
       "selected_team": "Memphis",
       "sport": "CFB",
       "start_time": "2027-01-02T20:30:00+00:00",
@@ -110,31 +110,16 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 8.56461905,
+      "edge_pp": 9.06461905,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397723",
       "matchup": "Oklahoma State at Clemson",
       "model_probability": 0.49564619047055364,
-      "price": 0.41,
+      "price": 0.405,
       "selected_team": "Clemson",
       "sport": "CFB",
       "start_time": "2026-12-29T22:30:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 8.19144523,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397733",
-      "matchup": "Florida at Nebraska",
-      "model_probability": 0.5319144522590411,
-      "price": 0.45,
-      "selected_team": "Florida",
-      "sport": "CFB",
-      "start_time": "2026-12-31T17:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -155,10 +140,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-29T15:18:30.950540+00:00",
+  "source_feed_generated_at": "2026-12-29T16:19:25.918159+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 10
+    "buy": 9
   }
 }
