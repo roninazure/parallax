@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:17:41.309410+00:00",
+  "generated_at": "2026-12-29T15:19:20.344399+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -45,6 +45,21 @@
       "selected_team": "Auburn",
       "sport": "CFB",
       "start_time": "2026-12-30T16:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 28.8976535,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3697113",
+      "matchup": "Iowa at Notre Dame",
+      "model_probability": 0.5139765349754848,
+      "price": 0.225,
+      "selected_team": "Notre Dame",
+      "sport": "CFB",
+      "start_time": "2027-01-01T17:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -95,13 +110,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 8.06461905,
+      "edge_pp": 8.56461905,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397723",
       "matchup": "Oklahoma State at Clemson",
       "model_probability": 0.49564619047055364,
-      "price": 0.415,
+      "price": 0.41,
       "selected_team": "Clemson",
       "sport": "CFB",
       "start_time": "2026-12-29T22:30:00+00:00",
@@ -110,13 +125,28 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 6.88869567,
+      "edge_pp": 8.19144523,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397733",
+      "matchup": "Florida at Nebraska",
+      "model_probability": 0.5319144522590411,
+      "price": 0.45,
+      "selected_team": "Florida",
+      "sport": "CFB",
+      "start_time": "2026-12-31T17:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 6.38869567,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3697114",
       "matchup": "Texas at Wake Forest",
       "model_probability": 0.46388695671756786,
-      "price": 0.395,
+      "price": 0.4,
       "selected_team": "Texas",
       "sport": "CFB",
       "start_time": "2027-01-02T01:00:00+00:00",
@@ -125,10 +155,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-29T14:17:36.054209+00:00",
+  "source_feed_generated_at": "2026-12-29T15:18:30.950540+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 8
+    "buy": 10
   }
 }
