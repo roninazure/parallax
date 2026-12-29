@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:16:19.019953+00:00",
+  "generated_at": "2026-12-29T13:17:06.485865+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -15,6 +15,21 @@
       "selected_team": "Georgia",
       "sport": "CFB",
       "start_time": "2027-01-01T21:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 31.89203464,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397721",
+      "matchup": "East Carolina at South Carolina",
+      "model_probability": 0.4739203463844249,
+      "price": 0.155,
+      "selected_team": "South Carolina",
+      "sport": "CFB",
+      "start_time": "2026-12-29T19:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -125,10 +140,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-29T12:15:45.935893+00:00",
+  "source_feed_generated_at": "2026-12-29T13:16:41.345130+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 8
+    "buy": 9
   }
 }
