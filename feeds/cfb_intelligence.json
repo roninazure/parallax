@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-29T20:23:06.841953+00:00",
+  "generated_at": "2026-12-29T21:24:09.522546+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -10,20 +10,6 @@
   },
   "read_only": true,
   "research_candidates": [
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC30LOUAUB-LOU",
-      "matchup": "Louisville at Auburn",
-      "resolution_time": "2026-12-30T16:30:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
     {
       "contract_side": "NO",
       "failed_gates": [
@@ -33,6 +19,20 @@
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "KXNCAAFGAME-26DEC30LOUAUB-AUB",
+      "matchup": "Louisville at Auburn",
+      "resolution_time": "2026-12-30T16:30:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC30LOUAUB-LOU",
       "matchup": "Louisville at Auburn",
       "resolution_time": "2026-12-30T16:30:00+00:00",
       "sport": "CFB",
@@ -65,19 +65,6 @@
       "resolution_time": "2026-12-30T02:00:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "cfb_calibration_safety"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3397737",
-      "matchup": "USC at Ole Miss",
-      "resolution_time": "2026-12-31T20:45:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
     },
     {
       "contract_side": "YES",
@@ -128,13 +115,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-29T20:22:58.533016+00:00",
+  "source_feed_generated_at": "2026-12-29T21:23:41.832491+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 10,
+    "buy": 6,
     "games": 0,
-    "pass": 18,
-    "research_candidates": 8,
-    "watch": 8
+    "pass": 13,
+    "research_candidates": 7,
+    "watch": 7
   }
 }
