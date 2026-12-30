@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-30T02:29:01.930490+00:00",
+  "generated_at": "2026-12-30T03:28:49.809932+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -10,20 +10,6 @@
   },
   "read_only": true,
   "research_candidates": [
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "liquidity",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3397735",
-      "matchup": "SMU at UCLA",
-      "resolution_time": "2026-12-31T19:00:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
-    },
     {
       "contract_side": "YES",
       "failed_gates": [
@@ -79,20 +65,6 @@
       "resolution_time": "2026-12-31T19:00:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "liquidity",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "3397733",
-      "matchup": "Florida at Nebraska",
-      "resolution_time": "2026-12-31T17:00:00+00:00",
-      "sport": "CFB",
-      "venue": "PMUS"
     },
     {
       "contract_side": "YES",
@@ -174,13 +146,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-30T02:28:01.165205+00:00",
+  "source_feed_generated_at": "2026-12-30T03:28:46.128376+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 8,
+    "buy": 4,
     "games": 0,
-    "pass": 21,
-    "research_candidates": 11,
-    "watch": 11
+    "pass": 15,
+    "research_candidates": 9,
+    "watch": 9
   }
 }
