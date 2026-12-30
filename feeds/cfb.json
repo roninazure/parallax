@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:26:17.894230+00:00",
+  "generated_at": "2026-12-30T01:28:10.406945+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -20,13 +20,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 31.42418363,
+      "edge_pp": 30.92418363,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397727",
       "matchup": "Louisville at Auburn",
       "model_probability": 0.5042418362842948,
-      "price": 0.19,
+      "price": 0.195,
       "selected_team": "Auburn",
       "sport": "CFB",
       "start_time": "2026-12-30T16:30:00+00:00",
@@ -65,13 +65,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 14.38966676,
+      "edge_pp": 15.38966676,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397725",
       "matchup": "Houston at Oregon",
       "model_probability": 0.47389666759460003,
-      "price": 0.33,
+      "price": 0.32,
       "selected_team": "Oregon",
       "sport": "CFB",
       "start_time": "2026-12-30T02:00:00+00:00",
@@ -80,13 +80,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 7.19144523,
+      "edge_pp": 7.69144523,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397733",
       "matchup": "Florida at Nebraska",
       "model_probability": 0.5319144522590411,
-      "price": 0.46,
+      "price": 0.455,
       "selected_team": "Florida",
       "sport": "CFB",
       "start_time": "2026-12-31T17:00:00+00:00",
@@ -125,7 +125,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-30T00:26:11.022001+00:00",
+  "source_feed_generated_at": "2026-12-30T01:27:05.982009+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
