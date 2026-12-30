@@ -1,22 +1,7 @@
 {
-  "generated_at": "2026-12-30T18:44:07.696958+00:00",
+  "generated_at": "2026-12-30T19:44:40.855199+00:00",
   "lane": "CFB",
   "plays": [
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 30.09843314,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397735",
-      "matchup": "SMU at UCLA",
-      "model_probability": 0.565984331431995,
-      "price": 0.265,
-      "selected_team": "UCLA",
-      "sport": "CFB",
-      "start_time": "2026-12-31T19:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
@@ -64,21 +49,6 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 9.05937455,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397739",
-      "matchup": "Baylor at Missouri",
-      "model_probability": 0.5255937454777678,
-      "price": 0.435,
-      "selected_team": "Missouri",
-      "sport": "CFB",
-      "start_time": "2027-01-01T00:30:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
       "edge_pp": 7.69144523,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
@@ -106,29 +76,14 @@
       "sport": "CFB",
       "start_time": "2027-01-02T01:00:00+00:00",
       "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 6.85524178,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397737",
-      "matchup": "USC at Ole Miss",
-      "model_probability": 0.45855241778203326,
-      "price": 0.39,
-      "selected_team": "Ole Miss",
-      "sport": "CFB",
-      "start_time": "2026-12-31T20:45:00+00:00",
-      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-30T18:43:06.054164+00:00",
+  "source_feed_generated_at": "2026-12-30T19:43:56.038099+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 8
+    "buy": 5
   }
 }
