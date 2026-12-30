@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:32:08.733228+00:00",
+  "generated_at": "2026-12-30T07:32:54.522485+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -20,13 +20,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 32.42418363,
+      "edge_pp": 32.92418363,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397727",
       "matchup": "Louisville at Auburn",
       "model_probability": 0.5042418362842948,
-      "price": 0.18,
+      "price": 0.175,
       "selected_team": "Auburn",
       "sport": "CFB",
       "start_time": "2026-12-30T16:30:00+00:00",
@@ -140,7 +140,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-30T06:31:40.723786+00:00",
+  "source_feed_generated_at": "2026-12-30T07:32:39.580576+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
