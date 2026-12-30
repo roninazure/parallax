@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:32:54.522485+00:00",
+  "generated_at": "2026-12-30T08:34:28.760882+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -45,21 +45,6 @@
       "selected_team": "UCLA",
       "sport": "CFB",
       "start_time": "2026-12-31T19:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 28.8976535,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3697113",
-      "matchup": "Iowa at Notre Dame",
-      "model_probability": 0.5139765349754848,
-      "price": 0.225,
-      "selected_team": "Notre Dame",
-      "sport": "CFB",
-      "start_time": "2027-01-01T17:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -140,10 +125,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-30T07:32:39.580576+00:00",
+  "source_feed_generated_at": "2026-12-30T08:33:38.650401+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 9
+    "buy": 8
   }
 }
