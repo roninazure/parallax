@@ -1,7 +1,52 @@
 {
-  "generated_at": "2026-12-30T19:44:40.855199+00:00",
+  "generated_at": "2026-12-30T20:45:09.528298+00:00",
   "lane": "CFB",
   "plays": [
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 40.15368252,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3668686",
+      "matchup": "BYU at Georgia",
+      "model_probability": 0.5265368252184208,
+      "price": 0.125,
+      "selected_team": "Georgia",
+      "sport": "CFB",
+      "start_time": "2027-01-01T21:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 30.33259767,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397742",
+      "matchup": "Ohio at North Dakota State",
+      "model_probability": 0.5383259767319976,
+      "price": 0.235,
+      "selected_team": "North Dakota State",
+      "sport": "CFB",
+      "start_time": "2027-01-02T21:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 30.09843314,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397735",
+      "matchup": "SMU at UCLA",
+      "model_probability": 0.565984331431995,
+      "price": 0.265,
+      "selected_team": "UCLA",
+      "sport": "CFB",
+      "start_time": "2026-12-31T19:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
@@ -35,16 +80,46 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 9.34606058,
+      "edge_pp": 21.98679519,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
-      "market_id": "3397730",
-      "matchup": "Penn State at Kentucky",
-      "model_probability": 0.5184606058118706,
-      "price": 0.425,
-      "selected_team": "Kentucky",
+      "market_id": "3397743",
+      "matchup": "Iowa State at LSU",
+      "model_probability": 0.524867951863796,
+      "price": 0.305,
+      "selected_team": "LSU",
       "sport": "CFB",
-      "start_time": "2026-12-30T20:00:00+00:00",
+      "start_time": "2027-01-03T00:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 9.05937455,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397739",
+      "matchup": "Baylor at Missouri",
+      "model_probability": 0.5255937454777678,
+      "price": 0.435,
+      "selected_team": "Missouri",
+      "sport": "CFB",
+      "start_time": "2027-01-01T00:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 8.31498188,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397740",
+      "matchup": "Oklahoma at Wisconsin",
+      "model_probability": 0.5181498188278886,
+      "price": 0.435,
+      "selected_team": "Oklahoma",
+      "sport": "CFB",
+      "start_time": "2027-01-02T17:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -80,10 +155,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-30T19:43:56.038099+00:00",
+  "source_feed_generated_at": "2026-12-30T20:44:55.271441+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 5
+    "buy": 10
   }
 }
