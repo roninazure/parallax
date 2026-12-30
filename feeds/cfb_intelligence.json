@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-30T22:47:45.692900+00:00",
+  "generated_at": "2026-12-30T23:48:10.627625+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -98,6 +98,38 @@
     {
       "contract_side": "YES",
       "failed_gates": [
+        "fees_unknown",
+        "edge",
+        "cfb_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC30MIAUTAH-UTAH",
+      "matchup": "Miami at Utah",
+      "resolution_time": "2026-12-31T00:30:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "edge",
+        "cfb_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC30MIAUTAH-MIA",
+      "matchup": "Miami at Utah",
+      "resolution_time": "2026-12-31T00:30:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
         "edge",
         "cfb_calibration_safety",
         "risk_reward"
@@ -136,25 +168,9 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC30MIAUTAH-UTAH",
-      "matchup": "Miami at Utah",
-      "resolution_time": "2026-12-31T00:30:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "edge",
-        "cfb_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC30MIAUTAH-MIA",
-      "matchup": "Miami at Utah",
-      "resolution_time": "2026-12-31T00:30:00+00:00",
+      "market_id": "KXNCAAFGAME-26DEC31FLANEB-NEB",
+      "matchup": "Florida at Nebraska",
+      "resolution_time": "2026-12-31T17:00:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
     },
@@ -173,26 +189,10 @@
       "resolution_time": "2026-12-31T17:00:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "edge",
-        "cfb_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC31FLANEB-NEB",
-      "matchup": "Florida at Nebraska",
-      "resolution_time": "2026-12-31T17:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-30T22:46:53.565621+00:00",
+  "source_feed_generated_at": "2026-12-30T23:47:52.832778+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 10,
