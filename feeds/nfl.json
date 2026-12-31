@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:45:09.046774+00:00",
+  "generated_at": "2026-12-31T13:46:12.951219+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -16,14 +16,29 @@
       "sport": "NFL",
       "start_time": "2027-01-03T01:00:00+00:00",
       "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 8.50341698,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "4001010",
+      "matchup": "LA at TB",
+      "model_probability": 0.4360341697614234,
+      "price": 0.351,
+      "selected_team": "Tampa Bay Buccaneers",
+      "sport": "NFL",
+      "start_time": "2027-01-03T18:00:00+00:00",
+      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-31T13:45:07.183401+00:00",
+  "source_feed_generated_at": "2026-12-31T13:46:03.317216+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
-    "buy": 1
+    "buy": 2
   }
 }
