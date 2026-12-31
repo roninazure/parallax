@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-31T00:30:33.297134+00:00",
+  "generated_at": "2026-12-31T00:48:51.088597+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -10,6 +10,34 @@
   },
   "read_only": true,
   "research_candidates": [
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-27JAN01IOWAND-ND",
+      "matchup": "Iowa at Notre Dame",
+      "resolution_time": "2027-01-01T17:00:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-27JAN01IOWAND-IOWA",
+      "matchup": "Iowa at Notre Dame",
+      "resolution_time": "2027-01-01T17:00:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
     {
       "contract_side": "NO",
       "failed_gates": [
@@ -67,6 +95,20 @@
       "venue": "KALSHI"
     },
     {
+      "contract_side": "NO",
+      "failed_gates": [
+        "liquidity",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3397733",
+      "matchup": "Florida at Nebraska",
+      "resolution_time": "2026-12-31T17:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
+    {
       "contract_side": "YES",
       "failed_gates": [
         "cfb_calibration_safety"
@@ -80,24 +122,9 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "edge",
-        "cfb_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC31BAYMIZZ-BAY",
-      "matchup": "Baylor at Missouri",
-      "resolution_time": "2027-01-01T00:30:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
       "contract_side": "NO",
       "failed_gates": [
+        "liquidity",
         "fees_unknown",
         "edge",
         "cfb_calibration_safety",
@@ -121,15 +148,16 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC31FLANEB-NEB",
-      "matchup": "Florida at Nebraska",
-      "resolution_time": "2026-12-31T17:00:00+00:00",
+      "market_id": "KXNCAAFGAME-26DEC31BAYMIZZ-BAY",
+      "matchup": "Baylor at Missouri",
+      "resolution_time": "2027-01-01T00:30:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
     },
     {
       "contract_side": "NO",
       "failed_gates": [
+        "liquidity",
         "fees_unknown",
         "edge",
         "cfb_calibration_safety",
@@ -142,16 +170,32 @@
       "resolution_time": "2026-12-31T17:00:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "edge",
+        "cfb_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC31FLANEB-NEB",
+      "matchup": "Florida at Nebraska",
+      "resolution_time": "2026-12-31T17:00:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-30T23:47:52.832778+00:00",
+  "source_feed_generated_at": "2026-12-31T00:48:50.019791+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 10,
+    "buy": 9,
     "games": 0,
-    "pass": 22,
-    "research_candidates": 9,
+    "pass": 21,
+    "research_candidates": 12,
     "watch": 12
   }
 }
