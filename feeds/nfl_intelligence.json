@@ -8,15 +8,7 @@
       "home_team": "CIN",
       "schedule_status": "SCHEDULED",
       "start_time": "2027-01-01T01:15:00+00:00",
-      "status": "WATCH"
-    },
-    {
-      "away_team": "WAS",
-      "game_id": "2026_17_WAS_JAX",
-      "home_team": "JAX",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2027-01-02T21:30:00+00:00",
-      "status": "WATCH"
+      "status": "WITHHELD_INELIGIBLE"
     },
     {
       "away_team": "KC",
@@ -27,52 +19,12 @@
       "status": "BUY"
     },
     {
-      "away_team": "BUF",
-      "game_id": "2026_17_BUF_MIA",
-      "home_team": "MIA",
+      "away_team": "WAS",
+      "game_id": "2026_17_WAS_JAX",
+      "home_team": "JAX",
       "schedule_status": "SCHEDULED",
-      "start_time": "2027-01-03T18:00:00+00:00",
-      "status": "NO_MARKET"
-    },
-    {
-      "away_team": "IND",
-      "game_id": "2026_17_IND_CLE",
-      "home_team": "CLE",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2027-01-03T18:00:00+00:00",
-      "status": "NO_MARKET"
-    },
-    {
-      "away_team": "LA",
-      "game_id": "2026_17_LA_TB",
-      "home_team": "TB",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2027-01-03T18:00:00+00:00",
-      "status": "BUY"
-    },
-    {
-      "away_team": "MIN",
-      "game_id": "2026_17_MIN_NYJ",
-      "home_team": "NYJ",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2027-01-03T18:00:00+00:00",
-      "status": "NO_MARKET"
-    },
-    {
-      "away_team": "NO",
-      "game_id": "2026_17_NO_ATL",
-      "home_team": "ATL",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2027-01-03T18:00:00+00:00",
-      "status": "NO_MARKET"
-    },
-    {
-      "away_team": "NYG",
-      "game_id": "2026_17_NYG_DAL",
-      "home_team": "DAL",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2027-01-03T18:00:00+00:00",
-      "status": "NO_MARKET"
+      "start_time": "2027-01-02T21:30:00+00:00",
+      "status": "WITHHELD_INELIGIBLE"
     },
     {
       "away_team": "PIT",
@@ -88,7 +40,7 @@
       "home_team": "CAR",
       "schedule_status": "SCHEDULED",
       "start_time": "2027-01-03T18:00:00+00:00",
-      "status": "WATCH"
+      "status": "NO_MARKET"
     },
     {
       "away_team": "LV",
@@ -96,7 +48,7 @@
       "home_team": "ARI",
       "schedule_status": "SCHEDULED",
       "start_time": "2027-01-03T21:05:00+00:00",
-      "status": "WATCH"
+      "status": "NO_MARKET"
     },
     {
       "away_team": "DET",
@@ -104,7 +56,7 @@
       "home_team": "CHI",
       "schedule_status": "SCHEDULED",
       "start_time": "2027-01-03T21:25:00+00:00",
-      "status": "WATCH"
+      "status": "NO_MARKET"
     },
     {
       "away_team": "PHI",
@@ -112,7 +64,7 @@
       "home_team": "SF",
       "schedule_status": "SCHEDULED",
       "start_time": "2027-01-03T21:25:00+00:00",
-      "status": "WATCH"
+      "status": "NO_MARKET"
     },
     {
       "away_team": "DEN",
@@ -123,167 +75,67 @@
       "status": "WATCH"
     },
     {
+      "away_team": "BUF",
+      "game_id": "2026_17_BUF_MIA",
+      "home_team": "MIA",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2027-01-03T18:00:00+00:00",
+      "status": "WITHHELD_INELIGIBLE"
+    },
+    {
+      "away_team": "IND",
+      "game_id": "2026_17_IND_CLE",
+      "home_team": "CLE",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2027-01-03T18:00:00+00:00",
+      "status": "WITHHELD_INELIGIBLE"
+    },
+    {
+      "away_team": "LA",
+      "game_id": "2026_17_LA_TB",
+      "home_team": "TB",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2027-01-03T18:00:00+00:00",
+      "status": "BUY"
+    },
+    {
+      "away_team": "MIN",
+      "game_id": "2026_17_MIN_NYJ",
+      "home_team": "NYJ",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2027-01-03T18:00:00+00:00",
+      "status": "WITHHELD_INELIGIBLE"
+    },
+    {
+      "away_team": "NO",
+      "game_id": "2026_17_NO_ATL",
+      "home_team": "ATL",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2027-01-03T18:00:00+00:00",
+      "status": "WITHHELD_INELIGIBLE"
+    },
+    {
+      "away_team": "NYG",
+      "game_id": "2026_17_NYG_DAL",
+      "home_team": "DAL",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2027-01-03T18:00:00+00:00",
+      "status": "WITHHELD_INELIGIBLE"
+    },
+    {
       "away_team": "HOU",
       "game_id": "2026_17_HOU_GB",
       "home_team": "GB",
       "schedule_status": "SCHEDULED",
       "start_time": "2027-01-05T01:15:00+00:00",
-      "status": "NO_MARKET"
+      "status": "WATCH"
     }
   ],
-  "generated_at": "2026-12-31T15:56:24.888877+00:00",
+  "generated_at": "2026-12-31T15:57:28.901821+00:00",
   "lane": "NFL",
-  "market_coverage": {
-    "KALSHI": "PARTIAL",
-    "PMUS": "COMPLETE"
-  },
+  "market_coverage": {},
   "read_only": true,
   "research_candidates": [
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC31BALCIN-BAL",
-      "market_title": "Baltimore wins",
-      "resolution_time": "2027-01-01T01:15:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-26DEC31BALCIN-CIN",
-      "market_title": "Cincinnati wins",
-      "resolution_time": "2027-01-01T01:15:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "liquidity",
-        "edge",
-        "nfl_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "NOT_BUY_CERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "4001008",
-      "market_title": "Who will win in the upcoming football event Washington Commanders vs Jacksonville Jaguars scheduled for January 2, 2027 at 9:30 PM UTC?",
-      "resolution_time": "2027-01-02T21:30:00+00:00",
-      "sport": "NFL",
-      "venue": "PMUS"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "edge",
-        "nfl_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-27JAN03SEACAR-SEA",
-      "market_title": "Seattle wins",
-      "resolution_time": "2027-01-03T18:00:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-27JAN03LVARI-ARI",
-      "market_title": "Arizona wins",
-      "resolution_time": "2027-01-03T21:05:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "liquidity",
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-27JAN03LVARI-LV",
-      "market_title": "Las Vegas wins",
-      "resolution_time": "2027-01-03T21:05:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-27JAN03DETCHI-CHI",
-      "market_title": "Chicago wins",
-      "resolution_time": "2027-01-03T21:25:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-27JAN03DETCHI-DET",
-      "market_title": "Detroit wins",
-      "resolution_time": "2027-01-03T21:25:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-27JAN03PHISF-PHI",
-      "market_title": "Philadelphia wins",
-      "resolution_time": "2027-01-03T21:25:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-27JAN03PHISF-SF",
-      "market_title": "San Francisco wins",
-      "resolution_time": "2027-01-03T21:25:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
     {
       "contract_side": "NO",
       "failed_gates": [
@@ -300,22 +152,6 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "edge",
-        "nfl_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-27JAN03DENNE-DEN",
-      "market_title": "Denver wins",
-      "resolution_time": "2027-01-04T01:20:00+00:00",
-      "sport": "NFL",
-      "venue": "KALSHI"
-    },
-    {
       "contract_side": "YES",
       "failed_gates": [
         "fees_unknown",
@@ -325,21 +161,37 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNFLGAME-27JAN03DENNE-NE",
-      "market_title": "New England wins",
-      "resolution_time": "2027-01-04T01:20:00+00:00",
+      "market_id": "KXNFLGAME-27JAN04HOUGB-GB",
+      "market_title": "Green Bay wins",
+      "resolution_time": "2027-01-05T01:15:00+00:00",
+      "sport": "NFL",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "edge",
+        "nfl_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNFLGAME-27JAN04HOUGB-HOU",
+      "market_title": "Houston wins",
+      "resolution_time": "2027-01-05T01:15:00+00:00",
       "sport": "NFL",
       "venue": "KALSHI"
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-31T15:56:03.021960+00:00",
+  "source_feed_generated_at": "2026-12-31T15:57:26.863537+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 2,
     "games": 16,
-    "pass": 17,
-    "research_candidates": 13,
-    "watch": 13
+    "pass": 3,
+    "research_candidates": 3,
+    "watch": 3
   }
 }
