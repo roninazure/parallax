@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-31T05:54:21.378287+00:00",
+  "generated_at": "2026-12-31T06:55:28.397366+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -10,6 +10,20 @@
   },
   "read_only": true,
   "research_candidates": [
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "liquidity",
+        "risk_reward"
+      ],
+      "fees_status": "NOT_BUY_CERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "3697113",
+      "matchup": "Iowa at Notre Dame",
+      "resolution_time": "2027-01-01T17:00:00+00:00",
+      "sport": "CFB",
+      "venue": "PMUS"
+    },
     {
       "contract_side": "NO",
       "failed_gates": [
@@ -160,13 +174,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-31T05:53:35.160055+00:00",
+  "source_feed_generated_at": "2026-12-31T06:54:31.996624+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 11,
+    "buy": 10,
     "games": 0,
     "pass": 21,
-    "research_candidates": 10,
-    "watch": 10
+    "research_candidates": 11,
+    "watch": 11
   }
 }
