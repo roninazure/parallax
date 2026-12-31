@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-31T17:00:40.817075+00:00",
+  "generated_at": "2026-12-31T17:04:58.570767+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -46,34 +46,6 @@
       ],
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC31SMUUCLA-UCLA",
-      "matchup": "SMU at UCLA",
-      "resolution_time": "2026-12-31T19:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC31SMUUCLA-SMU",
-      "matchup": "SMU at UCLA",
-      "resolution_time": "2026-12-31T19:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "KXNCAAFGAME-26DEC31USCMISS-MISS",
       "matchup": "USC at Ole Miss",
       "resolution_time": "2026-12-31T20:45:00+00:00",
@@ -91,6 +63,34 @@
       "market_id": "KXNCAAFGAME-26DEC31USCMISS-USC",
       "matchup": "USC at Ole Miss",
       "resolution_time": "2026-12-31T20:45:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC31SMUUCLA-UCLA",
+      "matchup": "SMU at UCLA",
+      "resolution_time": "2026-12-31T19:00:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-26DEC31SMUUCLA-SMU",
+      "matchup": "SMU at UCLA",
+      "resolution_time": "2026-12-31T19:00:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
     },
@@ -128,13 +128,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-31T16:03:22.865995+00:00",
+  "source_feed_generated_at": "2026-12-31T17:04:13.390966+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 11,
+    "buy": 10,
     "games": 0,
-    "pass": 21,
+    "pass": 18,
     "research_candidates": 8,
-    "watch": 10
+    "watch": 8
   }
 }

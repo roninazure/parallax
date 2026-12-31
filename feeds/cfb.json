@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:03:53.769482+00:00",
+  "generated_at": "2026-12-31T17:04:58.570767+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -95,13 +95,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 11.85524178,
+      "edge_pp": 14.35524178,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397737",
       "matchup": "USC at Ole Miss",
       "model_probability": 0.45855241778203326,
-      "price": 0.34,
+      "price": 0.315,
       "selected_team": "Ole Miss",
       "sport": "CFB",
       "start_time": "2026-12-31T20:45:00+00:00",
@@ -110,13 +110,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 8.55937455,
+      "edge_pp": 10.05937455,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397739",
       "matchup": "Baylor at Missouri",
       "model_probability": 0.5255937454777678,
-      "price": 0.44,
+      "price": 0.425,
       "selected_team": "Missouri",
       "sport": "CFB",
       "start_time": "2027-01-01T00:30:00+00:00",
@@ -125,13 +125,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 8.31498188,
+      "edge_pp": 7.31498188,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397740",
       "matchup": "Oklahoma at Wisconsin",
       "model_probability": 0.5181498188278886,
-      "price": 0.435,
+      "price": 0.445,
       "selected_team": "Oklahoma",
       "sport": "CFB",
       "start_time": "2027-01-02T17:00:00+00:00",
@@ -151,29 +151,14 @@
       "sport": "CFB",
       "start_time": "2027-01-02T01:00:00+00:00",
       "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 6.69144523,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397733",
-      "matchup": "Florida at Nebraska",
-      "model_probability": 0.5319144522590411,
-      "price": 0.465,
-      "selected_team": "Florida",
-      "sport": "CFB",
-      "start_time": "2026-12-31T17:00:00+00:00",
-      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-31T16:03:22.865995+00:00",
+  "source_feed_generated_at": "2026-12-31T17:04:13.390966+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 11
+    "buy": 10
   }
 }
