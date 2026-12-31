@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:59:59.339022+00:00",
+  "generated_at": "2026-12-31T13:00:09.065781+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -95,13 +95,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 9.55937455,
+      "edge_pp": 10.05937455,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397739",
       "matchup": "Baylor at Missouri",
       "model_probability": 0.5255937454777678,
-      "price": 0.43,
+      "price": 0.425,
       "selected_team": "Missouri",
       "sport": "CFB",
       "start_time": "2027-01-01T00:30:00+00:00",
@@ -170,7 +170,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-31T11:59:08.151092+00:00",
+  "source_feed_generated_at": "2026-12-31T13:00:04.971538+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
