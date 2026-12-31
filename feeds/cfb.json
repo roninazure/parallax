@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:53:05.667755+00:00",
+  "generated_at": "2026-12-31T05:54:21.378287+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -20,13 +20,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 32.09843314,
+      "edge_pp": 32.59843314,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397735",
       "matchup": "SMU at UCLA",
       "model_probability": 0.565984331431995,
-      "price": 0.245,
+      "price": 0.24,
       "selected_team": "UCLA",
       "sport": "CFB",
       "start_time": "2026-12-31T19:00:00+00:00",
@@ -65,13 +65,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 27.86621877,
+      "edge_pp": 28.36621877,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397741",
       "matchup": "Memphis at Louisiana Tech",
       "model_probability": 0.47866218768027113,
-      "price": 0.2,
+      "price": 0.195,
       "selected_team": "Memphis",
       "sport": "CFB",
       "start_time": "2027-01-02T20:30:00+00:00",
@@ -95,16 +95,31 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 9.05937455,
+      "edge_pp": 9.55937455,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397739",
       "matchup": "Baylor at Missouri",
       "model_probability": 0.5255937454777678,
-      "price": 0.435,
+      "price": 0.43,
       "selected_team": "Missouri",
       "sport": "CFB",
       "start_time": "2027-01-01T00:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 9.19144523,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397733",
+      "matchup": "Florida at Nebraska",
+      "model_probability": 0.5319144522590411,
+      "price": 0.44,
+      "selected_team": "Florida",
+      "sport": "CFB",
+      "start_time": "2026-12-31T17:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -120,21 +135,6 @@
       "selected_team": "Oklahoma",
       "sport": "CFB",
       "start_time": "2027-01-02T17:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 8.69144523,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397733",
-      "matchup": "Florida at Nebraska",
-      "model_probability": 0.5319144522590411,
-      "price": 0.445,
-      "selected_team": "Florida",
-      "sport": "CFB",
-      "start_time": "2026-12-31T17:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -170,7 +170,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-31T04:52:38.455574+00:00",
+  "source_feed_generated_at": "2026-12-31T05:53:35.160055+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
