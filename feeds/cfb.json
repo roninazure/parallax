@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:07:47.375746+00:00",
+  "generated_at": "2026-12-31T22:08:14.180894+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -35,13 +35,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 28.3976535,
+      "edge_pp": 28.8976535,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3697113",
       "matchup": "Iowa at Notre Dame",
       "model_probability": 0.5139765349754848,
-      "price": 0.23,
+      "price": 0.225,
       "selected_team": "Notre Dame",
       "sport": "CFB",
       "start_time": "2027-01-01T17:00:00+00:00",
@@ -110,7 +110,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-31T21:07:26.947345+00:00",
+  "source_feed_generated_at": "2026-12-31T22:08:13.657186+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
