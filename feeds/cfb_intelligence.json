@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2026-12-31T20:45:07.249633+00:00",
+  "generated_at": "2026-12-31T21:07:47.375746+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -35,6 +35,34 @@
       "market_id": "KXNCAAFGAME-27JAN01IOWAND-IOWA",
       "matchup": "Iowa at Notre Dame",
       "resolution_time": "2027-01-01T17:00:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-27JAN01TEXWAKE-WAKE",
+      "matchup": "Texas at Wake Forest",
+      "resolution_time": "2027-01-02T01:00:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-27JAN01TEXWAKE-TEX",
+      "matchup": "Texas at Wake Forest",
+      "resolution_time": "2027-01-02T01:00:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
     },
@@ -81,13 +109,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2026-12-31T20:06:45.119413+00:00",
+  "source_feed_generated_at": "2026-12-31T21:07:26.947345+00:00",
   "state": "LIVE",
   "summary": {
-    "buy": 8,
+    "buy": 7,
     "games": 0,
-    "pass": 15,
-    "research_candidates": 5,
+    "pass": 14,
+    "research_candidates": 7,
     "watch": 7
   }
 }
