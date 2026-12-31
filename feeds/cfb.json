@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:50:27.236555+00:00",
+  "generated_at": "2026-12-31T02:51:46.935673+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -64,29 +64,14 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 27.36621877,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397741",
-      "matchup": "Memphis at Louisiana Tech",
-      "model_probability": 0.47866218768027113,
-      "price": 0.205,
-      "selected_team": "Memphis",
-      "sport": "CFB",
-      "start_time": "2027-01-02T20:30:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 22.48679519,
+      "edge_pp": 21.98679519,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397743",
       "matchup": "Iowa State at LSU",
       "model_probability": 0.524867951863796,
-      "price": 0.3,
+      "price": 0.305,
       "selected_team": "LSU",
       "sport": "CFB",
       "start_time": "2027-01-03T00:30:00+00:00",
@@ -95,13 +80,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 9.05937455,
+      "edge_pp": 9.55937455,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397739",
       "matchup": "Baylor at Missouri",
       "model_probability": 0.5255937454777678,
-      "price": 0.435,
+      "price": 0.43,
       "selected_team": "Missouri",
       "sport": "CFB",
       "start_time": "2027-01-01T00:30:00+00:00",
@@ -151,11 +136,26 @@
       "sport": "CFB",
       "start_time": "2027-01-02T01:00:00+00:00",
       "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 6.85524178,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397737",
+      "matchup": "USC at Ole Miss",
+      "model_probability": 0.45855241778203326,
+      "price": 0.39,
+      "selected_team": "Ole Miss",
+      "sport": "CFB",
+      "start_time": "2026-12-31T20:45:00+00:00",
+      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-31T01:49:47.193653+00:00",
+  "source_feed_generated_at": "2026-12-31T02:50:44.435718+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
