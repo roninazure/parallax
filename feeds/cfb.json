@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:00:09.065781+00:00",
+  "generated_at": "2026-12-31T14:02:19.504922+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -49,21 +49,6 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 28.8976535,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3697113",
-      "matchup": "Iowa at Notre Dame",
-      "model_probability": 0.5139765349754848,
-      "price": 0.225,
-      "selected_team": "Notre Dame",
-      "sport": "CFB",
-      "start_time": "2027-01-01T17:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
       "edge_pp": 27.36621877,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
@@ -95,31 +80,16 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 10.05937455,
+      "edge_pp": 8.55937455,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397739",
       "matchup": "Baylor at Missouri",
       "model_probability": 0.5255937454777678,
-      "price": 0.425,
+      "price": 0.44,
       "selected_team": "Missouri",
       "sport": "CFB",
       "start_time": "2027-01-01T00:30:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 8.81498188,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397740",
-      "matchup": "Oklahoma at Wisconsin",
-      "model_probability": 0.5181498188278886,
-      "price": 0.43,
-      "selected_team": "Oklahoma",
-      "sport": "CFB",
-      "start_time": "2027-01-02T17:00:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -140,13 +110,28 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 8.19144523,
+      "edge_pp": 8.31498188,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397740",
+      "matchup": "Oklahoma at Wisconsin",
+      "model_probability": 0.5181498188278886,
+      "price": 0.435,
+      "selected_team": "Oklahoma",
+      "sport": "CFB",
+      "start_time": "2027-01-02T17:00:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 7.69144523,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397733",
       "matchup": "Florida at Nebraska",
       "model_probability": 0.5319144522590411,
-      "price": 0.45,
+      "price": 0.455,
       "selected_team": "Florida",
       "sport": "CFB",
       "start_time": "2026-12-31T17:00:00+00:00",
@@ -170,10 +155,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-31T13:00:04.971538+00:00",
+  "source_feed_generated_at": "2026-12-31T14:01:19.195762+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 11
+    "buy": 10
   }
 }
