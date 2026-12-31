@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:58:39.771540+00:00",
+  "generated_at": "2026-12-31T11:59:59.339022+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -124,6 +124,21 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
+      "contract_side": "YES",
+      "edge_pp": 8.35524178,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397737",
+      "matchup": "USC at Ole Miss",
+      "model_probability": 0.45855241778203326,
+      "price": 0.375,
+      "selected_team": "Ole Miss",
+      "sport": "CFB",
+      "start_time": "2026-12-31T20:45:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
       "edge_pp": 8.19144523,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
@@ -135,21 +150,6 @@
       "selected_team": "Florida",
       "sport": "CFB",
       "start_time": "2026-12-31T17:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 7.35524178,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397737",
-      "matchup": "USC at Ole Miss",
-      "model_probability": 0.45855241778203326,
-      "price": 0.385,
-      "selected_team": "Ole Miss",
-      "sport": "CFB",
-      "start_time": "2026-12-31T20:45:00+00:00",
       "venue": "POLYMARKET"
     },
     {
@@ -170,7 +170,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-31T10:58:11.265937+00:00",
+  "source_feed_generated_at": "2026-12-31T11:59:08.151092+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
