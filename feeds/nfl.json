@@ -1,22 +1,7 @@
 {
-  "generated_at": "2027-01-01T03:40:57.978286+00:00",
+  "generated_at": "2027-01-01T03:45:15.132962+00:00",
   "lane": "NFL",
   "plays": [
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 15.63756862,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "4001009",
-      "matchup": "KC at LAC",
-      "model_probability": 0.37937568615030814,
-      "price": 0.223,
-      "selected_team": "Los Angeles Chargers",
-      "sport": "NFL",
-      "start_time": "2027-01-03T01:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
@@ -31,11 +16,26 @@
       "sport": "NFL",
       "start_time": "2027-01-03T18:00:00+00:00",
       "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 15.63756862,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "4001009",
+      "matchup": "KC at LAC",
+      "model_probability": 0.37937568615030814,
+      "price": 0.223,
+      "selected_team": "Los Angeles Chargers",
+      "sport": "NFL",
+      "start_time": "2027-01-03T01:00:00+00:00",
+      "venue": "POLYMARKET"
     }
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2027-01-01T03:40:46.623155+00:00",
+  "source_feed_generated_at": "2027-01-01T03:45:11.434500+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
