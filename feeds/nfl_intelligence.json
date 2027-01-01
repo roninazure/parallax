@@ -19,54 +19,6 @@
       "status": "WITHHELD_INELIGIBLE"
     },
     {
-      "away_team": "NYG",
-      "game_id": "2026_17_NYG_DAL",
-      "home_team": "DAL",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2027-01-03T18:00:00+00:00",
-      "status": "NO_MARKET"
-    },
-    {
-      "away_team": "PIT",
-      "game_id": "2026_17_PIT_TEN",
-      "home_team": "TEN",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2027-01-03T18:00:00+00:00",
-      "status": "NO_MARKET"
-    },
-    {
-      "away_team": "SEA",
-      "game_id": "2026_17_SEA_CAR",
-      "home_team": "CAR",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2027-01-03T18:00:00+00:00",
-      "status": "NO_MARKET"
-    },
-    {
-      "away_team": "LV",
-      "game_id": "2026_17_LV_ARI",
-      "home_team": "ARI",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2027-01-03T21:05:00+00:00",
-      "status": "NO_MARKET"
-    },
-    {
-      "away_team": "DET",
-      "game_id": "2026_17_DET_CHI",
-      "home_team": "CHI",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2027-01-03T21:25:00+00:00",
-      "status": "NO_MARKET"
-    },
-    {
-      "away_team": "PHI",
-      "game_id": "2026_17_PHI_SF",
-      "home_team": "SF",
-      "schedule_status": "SCHEDULED",
-      "start_time": "2027-01-03T21:25:00+00:00",
-      "status": "NO_MARKET"
-    },
-    {
       "away_team": "DEN",
       "game_id": "2026_17_DEN_NE",
       "home_team": "NE",
@@ -80,6 +32,14 @@
       "home_team": "MIA",
       "schedule_status": "SCHEDULED",
       "start_time": "2027-01-03T18:00:00+00:00",
+      "status": "WITHHELD_INELIGIBLE"
+    },
+    {
+      "away_team": "DET",
+      "game_id": "2026_17_DET_CHI",
+      "home_team": "CHI",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2027-01-03T21:25:00+00:00",
       "status": "WITHHELD_INELIGIBLE"
     },
     {
@@ -99,6 +59,14 @@
       "status": "WITHHELD_INELIGIBLE"
     },
     {
+      "away_team": "LV",
+      "game_id": "2026_17_LV_ARI",
+      "home_team": "ARI",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2027-01-03T21:05:00+00:00",
+      "status": "WITHHELD_INELIGIBLE"
+    },
+    {
       "away_team": "MIN",
       "game_id": "2026_17_MIN_NYJ",
       "home_team": "NYJ",
@@ -115,6 +83,38 @@
       "status": "WITHHELD_INELIGIBLE"
     },
     {
+      "away_team": "NYG",
+      "game_id": "2026_17_NYG_DAL",
+      "home_team": "DAL",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2027-01-03T18:00:00+00:00",
+      "status": "WITHHELD_INELIGIBLE"
+    },
+    {
+      "away_team": "PIT",
+      "game_id": "2026_17_PIT_TEN",
+      "home_team": "TEN",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2027-01-03T18:00:00+00:00",
+      "status": "WITHHELD_INELIGIBLE"
+    },
+    {
+      "away_team": "SEA",
+      "game_id": "2026_17_SEA_CAR",
+      "home_team": "CAR",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2027-01-03T18:00:00+00:00",
+      "status": "WITHHELD_INELIGIBLE"
+    },
+    {
+      "away_team": "PHI",
+      "game_id": "2026_17_PHI_SF",
+      "home_team": "SF",
+      "schedule_status": "SCHEDULED",
+      "start_time": "2027-01-03T21:25:00+00:00",
+      "status": "WITHHELD_INELIGIBLE"
+    },
+    {
       "away_team": "HOU",
       "game_id": "2026_17_HOU_GB",
       "home_team": "GB",
@@ -123,7 +123,7 @@
       "status": "NO_MARKET"
     }
   ],
-  "generated_at": "2027-01-01T03:38:49.882192+00:00",
+  "generated_at": "2027-01-01T03:39:53.992309+00:00",
   "lane": "NFL",
   "market_coverage": {},
   "read_only": true,
@@ -146,7 +146,7 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2027-01-01T03:38:49.392349+00:00",
+  "source_feed_generated_at": "2027-01-01T03:39:50.601643+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 1,
