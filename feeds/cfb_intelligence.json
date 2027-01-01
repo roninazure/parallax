@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2027-01-01T17:00:27.714941+00:00",
+  "generated_at": "2027-01-01T17:21:51.032460+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -96,20 +96,6 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-27JAN01TEXWAKE-TEX",
-      "matchup": "Texas at Wake Forest",
-      "resolution_time": "2027-01-02T01:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
       "contract_side": "YES",
       "failed_gates": [
         "fees_unknown",
@@ -118,6 +104,20 @@
       "fees_status": "UNCERTIFIED",
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "KXNCAAFGAME-27JAN01TEXWAKE-WAKE",
+      "matchup": "Texas at Wake Forest",
+      "resolution_time": "2027-01-02T01:00:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
+    },
+    {
+      "contract_side": "NO",
+      "failed_gates": [
+        "fees_unknown",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-27JAN01TEXWAKE-TEX",
       "matchup": "Texas at Wake Forest",
       "resolution_time": "2027-01-02T01:00:00+00:00",
       "sport": "CFB",
@@ -186,13 +186,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2027-01-01T16:21:11.747171+00:00",
+  "source_feed_generated_at": "2027-01-01T17:21:49.312356+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
     "games": 0,
-    "pass": 15,
+    "pass": 12,
     "research_candidates": 12,
-    "watch": 15
+    "watch": 12
   }
 }
