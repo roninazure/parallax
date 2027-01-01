@@ -1,104 +1,13 @@
 {
-  "generated_at": "2027-01-01T05:14:06.772883+00:00",
+  "generated_at": "2027-01-01T06:15:05.210010+00:00",
   "lane": "CFB",
-  "plays": [
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 40.15368252,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3668686",
-      "matchup": "BYU at Georgia",
-      "model_probability": 0.5265368252184208,
-      "price": 0.125,
-      "selected_team": "Georgia",
-      "sport": "CFB",
-      "start_time": "2027-01-01T21:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 30.33259767,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397742",
-      "matchup": "Ohio at North Dakota State",
-      "model_probability": 0.5383259767319976,
-      "price": 0.235,
-      "selected_team": "North Dakota State",
-      "sport": "CFB",
-      "start_time": "2027-01-02T21:30:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 28.3976535,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3697113",
-      "matchup": "Iowa at Notre Dame",
-      "model_probability": 0.5139765349754848,
-      "price": 0.23,
-      "selected_team": "Notre Dame",
-      "sport": "CFB",
-      "start_time": "2027-01-01T17:00:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 27.36621877,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397741",
-      "matchup": "Memphis at Louisiana Tech",
-      "model_probability": 0.47866218768027113,
-      "price": 0.205,
-      "selected_team": "Memphis",
-      "sport": "CFB",
-      "start_time": "2027-01-02T20:30:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "YES",
-      "edge_pp": 21.98679519,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3397743",
-      "matchup": "Iowa State at LSU",
-      "model_probability": 0.524867951863796,
-      "price": 0.305,
-      "selected_team": "LSU",
-      "sport": "CFB",
-      "start_time": "2027-01-03T00:30:00+00:00",
-      "venue": "POLYMARKET"
-    },
-    {
-      "account_specific_costs": "UNKNOWN",
-      "contract_side": "NO",
-      "edge_pp": 7.88869567,
-      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
-      "intermediary_costs": "UNKNOWN",
-      "market_id": "3697114",
-      "matchup": "Texas at Wake Forest",
-      "model_probability": 0.46388695671756786,
-      "price": 0.385,
-      "selected_team": "Texas",
-      "sport": "CFB",
-      "start_time": "2027-01-02T01:00:00+00:00",
-      "venue": "POLYMARKET"
-    }
-  ],
+  "plays": [],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2027-01-01T05:13:30.756416+00:00",
+  "source_feed_generated_at": "2027-01-01T06:14:14.875915+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 6
+    "buy": 0
   }
 }
