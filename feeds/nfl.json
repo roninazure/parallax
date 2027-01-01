@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:21:41.460841+00:00",
+  "generated_at": "2027-01-01T00:37:45.013033+00:00",
   "lane": "NFL",
   "plays": [
     {
@@ -35,7 +35,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2027-01-01T00:21:36.375370+00:00",
+  "source_feed_generated_at": "2027-01-01T00:37:42.130559+00:00",
   "source_schedule_state": "INCOMPLETE",
   "state": "LIVE",
   "summary": {
