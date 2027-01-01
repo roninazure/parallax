@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:09:52.320012+00:00",
+  "generated_at": "2027-01-01T00:09:54.392671+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -49,6 +49,21 @@
     },
     {
       "account_specific_costs": "UNKNOWN",
+      "contract_side": "NO",
+      "edge_pp": 27.86621877,
+      "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
+      "intermediary_costs": "UNKNOWN",
+      "market_id": "3397741",
+      "matchup": "Memphis at Louisiana Tech",
+      "model_probability": 0.47866218768027113,
+      "price": 0.2,
+      "selected_team": "Memphis",
+      "sport": "CFB",
+      "start_time": "2027-01-02T20:30:00+00:00",
+      "venue": "POLYMARKET"
+    },
+    {
+      "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
       "edge_pp": 21.98679519,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
@@ -65,13 +80,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 13.55937455,
+      "edge_pp": 13.05937455,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397739",
       "matchup": "Baylor at Missouri",
       "model_probability": 0.5255937454777678,
-      "price": 0.39,
+      "price": 0.395,
       "selected_team": "Missouri",
       "sport": "CFB",
       "start_time": "2027-01-01T00:30:00+00:00",
@@ -95,10 +110,10 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2026-12-31T23:09:01.381661+00:00",
+  "source_feed_generated_at": "2027-01-01T00:09:49.291589+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
-    "buy": 6
+    "buy": 7
   }
 }
