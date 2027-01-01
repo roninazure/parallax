@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:13:03.211641+00:00",
+  "generated_at": "2027-01-01T04:13:01.624818+00:00",
   "lane": "CFB",
   "plays": [
     {
@@ -35,13 +35,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "YES",
-      "edge_pp": 28.8976535,
+      "edge_pp": 28.3976535,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3697113",
       "matchup": "Iowa at Notre Dame",
       "model_probability": 0.5139765349754848,
-      "price": 0.225,
+      "price": 0.23,
       "selected_team": "Notre Dame",
       "sport": "CFB",
       "start_time": "2027-01-01T17:00:00+00:00",
@@ -50,13 +50,13 @@
     {
       "account_specific_costs": "UNKNOWN",
       "contract_side": "NO",
-      "edge_pp": 27.86621877,
+      "edge_pp": 27.36621877,
       "fee_scope": "STANDARD_DIRECT_EXCHANGE_TAKER",
       "intermediary_costs": "UNKNOWN",
       "market_id": "3397741",
       "matchup": "Memphis at Louisiana Tech",
       "model_probability": 0.47866218768027113,
-      "price": 0.2,
+      "price": 0.205,
       "selected_team": "Memphis",
       "sport": "CFB",
       "start_time": "2027-01-02T20:30:00+00:00",
@@ -95,7 +95,7 @@
   ],
   "read_only": true,
   "schema_version": "parallax.customer.v1",
-  "source_feed_generated_at": "2027-01-01T03:12:01.076087+00:00",
+  "source_feed_generated_at": "2027-01-01T04:12:46.794533+00:00",
   "source_schedule_state": "UNVERIFIED",
   "state": "LIVE",
   "summary": {
