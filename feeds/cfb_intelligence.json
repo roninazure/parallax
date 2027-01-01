@@ -2,7 +2,7 @@
   "fees_status": "SEE_CERTIFIED_BUY_FEED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2027-01-01T00:09:54.392671+00:00",
+  "generated_at": "2027-01-01T00:30:16.490714+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -69,34 +69,6 @@
     {
       "contract_side": "NO",
       "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC31BAYMIZZ-MIZZ",
-      "matchup": "Baylor at Missouri",
-      "resolution_time": "2027-01-01T00:30:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-26DEC31BAYMIZZ-BAY",
-      "matchup": "Baylor at Missouri",
-      "resolution_time": "2027-01-01T00:30:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
         "cfb_calibration_safety"
       ],
       "fees_status": "NOT_BUY_CERTIFIED",
@@ -147,7 +119,7 @@
     "buy": 7,
     "games": 0,
     "pass": 16,
-    "research_candidates": 9,
+    "research_candidates": 7,
     "watch": 9
   }
 }
