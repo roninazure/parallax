@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2027-01-01T23:25:56.218507+00:00",
+  "generated_at": "2027-01-02T00:26:53.667684+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -20,7 +20,7 @@
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "KXNCAAFGAME-27JAN02MEMLT-MEM",
       "matchup": "Memphis at Louisiana Tech",
-      "resolution_time": "2027-01-02T20:30:00+00:00",
+      "resolution_time": "2027-01-02T21:00:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
     },
@@ -34,14 +34,13 @@
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "KXNCAAFGAME-27JAN02MEMLT-LT",
       "matchup": "Memphis at Louisiana Tech",
-      "resolution_time": "2027-01-02T20:30:00+00:00",
+      "resolution_time": "2027-01-02T21:00:00+00:00",
       "sport": "CFB",
       "venue": "KALSHI"
     },
     {
       "contract_side": "YES",
       "failed_gates": [
-        "liquidity",
         "fees_unknown",
         "risk_reward"
       ],
@@ -63,7 +62,7 @@
       "label": "RESEARCH ONLY \u2014 NOT A BUY",
       "market_id": "3397741",
       "matchup": "Memphis at Louisiana Tech",
-      "resolution_time": "2027-01-02T20:30:00+00:00",
+      "resolution_time": "2027-01-02T21:00:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
     },
@@ -126,22 +125,6 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "edge",
-        "cfb_calibration_safety",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-27JAN02OKLAWIS-WIS",
-      "matchup": "Oklahoma at Wisconsin",
-      "resolution_time": "2027-01-02T17:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
       "contract_side": "NO",
       "failed_gates": [
         "fees_unknown",
@@ -159,13 +142,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2027-01-01T23:25:19.899354+00:00",
+  "source_feed_generated_at": "2027-01-02T00:25:53.102628+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
     "games": 0,
-    "pass": 10,
-    "research_candidates": 10,
-    "watch": 10
+    "pass": 11,
+    "research_candidates": 9,
+    "watch": 9
   }
 }
