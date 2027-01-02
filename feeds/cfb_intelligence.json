@@ -2,7 +2,7 @@
   "fees_status": "UNCERTIFIED",
   "freshness_seconds": 5400,
   "games": [],
-  "generated_at": "2027-01-02T03:27:39.454209+00:00",
+  "generated_at": "2027-01-02T04:28:40.380218+00:00",
   "lane": "CFB",
   "market_coverage": {
     "KALSHI": "PARTIAL",
@@ -81,34 +81,6 @@
       "venue": "PMUS"
     },
     {
-      "contract_side": "YES",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-27JAN01TEXWAKE-WAKE",
-      "matchup": "Texas at Wake Forest",
-      "resolution_time": "2027-01-02T21:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
-      "contract_side": "NO",
-      "failed_gates": [
-        "fees_unknown",
-        "risk_reward"
-      ],
-      "fees_status": "UNCERTIFIED",
-      "label": "RESEARCH ONLY \u2014 NOT A BUY",
-      "market_id": "KXNCAAFGAME-27JAN01TEXWAKE-TEX",
-      "matchup": "Texas at Wake Forest",
-      "resolution_time": "2027-01-02T21:00:00+00:00",
-      "sport": "CFB",
-      "venue": "KALSHI"
-    },
-    {
       "contract_side": "NO",
       "failed_gates": [
         "fees_unknown",
@@ -123,6 +95,22 @@
       "resolution_time": "2027-01-02T17:00:00+00:00",
       "sport": "CFB",
       "venue": "PMUS"
+    },
+    {
+      "contract_side": "YES",
+      "failed_gates": [
+        "fees_unknown",
+        "edge",
+        "cfb_calibration_safety",
+        "risk_reward"
+      ],
+      "fees_status": "UNCERTIFIED",
+      "label": "RESEARCH ONLY \u2014 NOT A BUY",
+      "market_id": "KXNCAAFGAME-27JAN02OKLAWIS-WIS",
+      "matchup": "Oklahoma at Wisconsin",
+      "resolution_time": "2027-01-02T17:00:00+00:00",
+      "sport": "CFB",
+      "venue": "KALSHI"
     },
     {
       "contract_side": "NO",
@@ -142,13 +130,13 @@
     }
   ],
   "schema_version": "parallax.intelligence.v1",
-  "source_feed_generated_at": "2027-01-02T03:27:32.850536+00:00",
+  "source_feed_generated_at": "2027-01-02T04:28:05.928440+00:00",
   "state": "LIVE",
   "summary": {
     "buy": 0,
     "games": 0,
-    "pass": 11,
-    "research_candidates": 9,
-    "watch": 9
+    "pass": 12,
+    "research_candidates": 8,
+    "watch": 8
   }
 }
